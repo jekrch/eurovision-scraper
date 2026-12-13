@@ -1,0 +1,71 @@
+1956 held edition=1 participants=14 winners=ch f=14/0pts votes=0
+1957 held edition=2 participants=10 winners=nl f=10/100pts votes=90
+1958 held edition=3 participants=10 winners=fr f=10/100pts votes=90
+1959 held edition=4 participants=11 winners=nl f=11/110pts votes=110
+1960 held edition=5 participants=13 winners=fr f=13/130pts votes=156
+1961 held edition=6 participants=16 winners=lu f=16/160pts votes=240
+1962 held edition=7 participants=16 winners=fr f=16/96pts votes=240
+1963 held edition=8 participants=16 winners=dk f=16/240pts votes=240
+1964 held edition=9 participants=16 winners=it f=16/144pts votes=240
+1965 held edition=10 participants=18 winners=lu f=18/162pts votes=306
+1966 held edition=11 participants=18 winners=at f=18/162pts votes=306
+1967 held edition=12 participants=17 winners=gb f=17/170pts votes=272
+1968 held edition=13 participants=17 winners=es f=17/170pts votes=272
+1969 held edition=14 participants=16 winners=es|gb|nl|fr f=16/160pts votes=240
+1970 held edition=15 participants=12 winners=ie f=12/120pts votes=132
+1971 held edition=16 participants=18 winners=mc f=18/1498pts votes=306
+1972 held edition=17 participants=18 winners=lu f=18/1542pts votes=306
+1973 held edition=18 participants=17 winners=lu f=17/1490pts votes=272
+1974 held edition=19 participants=17 winners=se f=17/170pts votes=272
+1975 held edition=20 participants=19 winners=nl f=19/1102pts votes=342
+1976 held edition=21 participants=18 winners=gb f=18/1044pts votes=306
+1977 held edition=22 participants=18 winners=fr f=18/1044pts votes=306
+1978 held edition=23 participants=20 winners=il f=20/1160pts votes=380
+1979 held edition=24 participants=19 winners=il f=19/1102pts votes=342
+1980 held edition=25 participants=19 winners=ie f=19/1102pts votes=342
+1981 held edition=26 participants=20 winners=gb f=20/1160pts votes=380
+1982 held edition=27 participants=18 winners=de f=18/1044pts votes=306
+1983 held edition=28 participants=20 winners=lu f=20/1160pts votes=380
+1984 held edition=29 participants=19 winners=se f=19/1102pts votes=342
+1985 held edition=30 participants=19 winners=no f=19/1102pts votes=342
+1986 held edition=31 participants=20 winners=be f=20/1160pts votes=380
+1987 held edition=32 participants=22 winners=ie f=22/1276pts votes=462
+1988 held edition=33 participants=21 winners=ch f=21/1218pts votes=420
+1989 held edition=34 participants=22 winners=yu f=22/1276pts votes=462
+1990 held edition=35 participants=22 winners=it f=22/1276pts votes=462
+1991 held edition=36 participants=22 winners=se f=22/1276pts votes=462
+1992 held edition=37 participants=23 winners=ie f=23/1334pts votes=506
+1993 held edition=38 participants=25 winners=ie f=25/1450pts votes=600
+1994 held edition=39 participants=25 winners=ie f=25/1450pts votes=600
+1995 held edition=40 participants=23 winners=no f=23/1334pts votes=506
+1996 held edition=41 participants=30 winners=ie q=29/1740pts f=23/1334pts votes=1347
+1997 held edition=42 participants=25 winners=gb f=25/1450pts votes=600
+1998 held edition=43 participants=25 winners=il f=25/1450pts votes=600
+1999 held edition=44 participants=23 winners=se f=23/1334pts votes=506
+2000 held edition=45 participants=24 winners=dk f=24/1392pts votes=552
+2001 held edition=46 participants=23 winners=ee f=23/1334pts votes=506
+2002 held edition=47 participants=24 winners=lv f=24/1392pts votes=552
+2003 held edition=48 participants=26 winners=tr f=26/1508pts votes=650
+2004 held edition=49 participants=36 winners=ua sf=22/1914pts f=24/2088pts votes=1544
+2005 held edition=50 participants=39 winners=gr sf=25/2262pts f=24/2262pts votes=1862
+2006 held edition=51 participants=37 winners=fi sf=23/2204pts f=24/2204pts votes=1739
+2007 held edition=52 participants=42 winners=rs sf=28/2436pts f=24/2436pts votes=2132
+2008 held edition=53 participants=43 winners=ru sf1=19/1218pts sf2=19/1276pts f=25/2494pts votes=1829
+2009 held edition=54 participants=42 winners=no sf1=18/1160pts sf2=19/1276pts f=25/2436pts votes=1766
+2010 held edition=55 participants=39 winners=de sf1=17/1160pts sf2=17/1102pts f=25/2262pts votes=1579
+2011 held edition=56 participants=43 winners=az sf1=19/1218pts sf2=19/1276pts f=25/2494pts votes=1829
+2012 held edition=57 participants=42 winners=se sf1=18/1218pts sf2=18/1218pts f=26/2436pts votes=1786
+2013 held edition=58 participants=39 winners=dk sf1=16/1102pts sf2=17/1160pts f=26/2262pts votes=1599
+2014 held edition=59 participants=37 winners=at sf1=16/1102pts sf2=15/1044pts f=26/2146pts votes=1479
+2015 held edition=60 participants=40 winners=se sf1=16/1160pts sf2=17/1218pts f=27/2320pts votes=1697
+2016 held edition=61 participants=42 winners=ua sf1=18/2436pts sf2=18/2436pts f=26/4872pts votes=1786
+2017 held edition=62 participants=42 winners=pt sf1=18/2436pts sf2=18/2436pts f=26/4872pts votes=1786
+2018 held edition=63 participants=43 winners=il sf1=19/2552pts sf2=18/2436pts f=26/4988pts votes=1851
+2019 held edition=64 participants=41 winners=nl sf1=17/2320pts sf2=18/2436pts f=26/4756pts votes=1723
+2020 cancelled edition=0 participants=41 winners= votes=0
+2021 held edition=65 participants=39 winners=it sf1=16/2204pts sf2=17/2320pts f=26/4524pts votes=1599
+2022 held edition=66 participants=40 winners=ua sf1=17/2204pts sf2=18/2436pts f=25/4640pts votes=1641
+2023 held edition=67 participants=37 winners=se sf1=15/1102pts sf2=16/1160pts f=26/4350pts votes=1536
+2024 held edition=68 participants=37 winners=ch sf1=15/1102pts sf2=16/1160pts f=26/4350pts votes=1499
+2025 held edition=69 participants=37 winners=at sf1=15/1102pts sf2=16/1160pts f=26/4350pts votes=1536
+2026 held edition=70 participants=35 winners=bg sf1=15/2030pts sf2=15/2146pts f=25/4118pts votes=1400

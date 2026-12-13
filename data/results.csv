@@ -1,0 +1,2219 @@
+year,round,running_order,country_id,country,artist,song,points,place,jury_points,tele_points,qualified
+1956,f,1,nl,Netherlands,Jetty Paerl,De vogels van Holland,,,,,
+1956,f,2,ch,Switzerland,Lys Assia,Das alte Karussell,,,,,
+1956,f,3,be,Belgium,Fud Leclerc,Messieurs les noyés de la Seine,,,,,
+1956,f,4,de,Germany,Walter Andreas Schwarz,Im Wartesaal zum großen Glück,,,,,
+1956,f,5,fr,France,Mathé Altéry,Le Temps perdu,,,,,
+1956,f,6,lu,Luxembourg,Michèle Arnaud,Ne crois pas,,,,,
+1956,f,7,it,Italy,Franca Raimondi,Aprite le finestre,,,,,
+1956,f,8,nl,Netherlands,Corry Brokken,Voorgoed voorbij,,,,,
+1956,f,9,ch,Switzerland,Lys Assia,Refrain,,1,,,
+1956,f,10,be,Belgium,Mony Marc,Le Plus Beau Jour de ma vie,,,,,
+1956,f,11,de,Germany,Freddy Quinn,So geht das jede Nacht,,,,,
+1956,f,12,fr,France,Dany Dauberson,Il est là,,,,,
+1956,f,13,lu,Luxembourg,Michèle Arnaud,Les Amants de minuit,,,,,
+1956,f,14,it,Italy,Tonina Torrielli,Amami se vuoi,,,,,
+1957,f,1,be,Belgium,Bobbejaan Schoepen,Straatdeuntje,5,8,,,
+1957,f,2,lu,Luxembourg,Danièle Dupré,Tant de peine,8,4,,,
+1957,f,3,gb,United Kingdom,Patricia Bredin,All,6,7,,,
+1957,f,4,it,Italy,Nunzio Gallo,Corde della mia chitarra,7,6,,,
+1957,f,5,at,Austria,Bob Martin,"Wohin, kleines Pony?",3,10,,,
+1957,f,6,nl,Netherlands,Corry Brokken,Net als toen,31,1,,,
+1957,f,7,de,Germany,Margot Hielscher,"Telefon, Telefon",8,4,,,
+1957,f,8,fr,France,Paule Desjardins,La Belle Amour,17,2,,,
+1957,f,9,dk,Denmark,Birthe Wilke and Gustav Winckler,Skibet skal sejle i nat,10,3,,,
+1957,f,10,ch,Switzerland,Lys Assia,L'Enfant que j'étais,5,8,,,
+1958,f,1,it,Italy,Domenico Modugno,"Nel blu, dipinto di blu",13,3,,,
+1958,f,2,nl,Netherlands,Corry Brokken,Heel de wereld,1,9,,,
+1958,f,3,fr,France,André Claveau,Dors mon amour,27,1,,,
+1958,f,4,lu,Luxembourg,Solange Berry,Un grand amour,1,9,,,
+1958,f,5,se,Sweden,Alice Babs,Lilla stjärna,10,4,,,
+1958,f,6,dk,Denmark,Raquel Rastenni,Jeg rev et blad ud af min dagbog,3,8,,,
+1958,f,7,be,Belgium,Fud Leclerc,Ma petite chatte,8,5,,,
+1958,f,8,de,Germany,Margot Hielscher,Für zwei Groschen Musik,5,7,,,
+1958,f,9,at,Austria,Liane Augustin,Die ganze Welt braucht Liebe,8,5,,,
+1958,f,10,ch,Switzerland,Lys Assia,Giorgio,24,2,,,
+1959,f,1,fr,France,Jean Philippe,Oui oui oui oui,15,3,,,
+1959,f,2,dk,Denmark,Birthe Wilke,"Uh, jeg ville ønske jeg var dig",12,5,,,
+1959,f,3,it,Italy,Domenico Modugno,Piove,9,6,,,
+1959,f,4,mc,Monaco,Jacques Pills,Mon ami Pierrot,1,11,,,
+1959,f,5,nl,Netherlands,Teddy Scholten,Een beetje,21,1,,,
+1959,f,6,de,Germany,Alice and Ellen Kessler,Heut' woll'n wir tanzen geh'n,5,8,,,
+1959,f,7,se,Sweden,Brita Borg,Augustin,4,9,,,
+1959,f,8,ch,Switzerland,Christa Williams,Irgendwoher,14,4,,,
+1959,f,9,at,Austria,Ferry Graf,Der K. und K. Kalypso aus Wien,4,9,,,
+1959,f,10,gb,United Kingdom,Pearl Carr and Teddy Johnson,Sing Little Birdie,16,2,,,
+1959,f,11,be,Belgium,Bob Benny,Hou toch van mij,9,6,,,
+1960,f,1,gb,United Kingdom,Bryan Johnson,"Looking High, High, High",25,2,,,
+1960,f,2,se,Sweden,Siw Malmkvist,Alla andra får varann,4,10,,,
+1960,f,3,lu,Luxembourg,Camillo Felgen,So laang we's du do bast,1,13,,,
+1960,f,4,dk,Denmark,Katy Bødtger,Det var en yndig tid,4,10,,,
+1960,f,5,be,Belgium,Fud Leclerc,Mon amour pour toi,9,6,,,
+1960,f,6,no,Norway,Nora Brockstedt,Voi-voi,11,4,,,
+1960,f,7,at,Austria,Harry Winter,Du hast mich so fasziniert,6,7,,,
+1960,f,8,mc,Monaco,François Deguelt,Ce soir-là,15,3,,,
+1960,f,9,ch,Switzerland,Anita Traversi,Cielo e terra,5,8,,,
+1960,f,10,nl,Netherlands,Rudi Carrell,Wat een geluk,2,12,,,
+1960,f,11,de,Germany,Wyn Hoop,Bonne nuit ma chérie,11,4,,,
+1960,f,12,it,Italy,Renato Rascel,Romantica,5,8,,,
+1960,f,13,fr,France,Jacqueline Boyer,Tom Pillibi,32,1,,,
+1961,f,1,es,Spain,Conchita Bautista,Estando contigo,8,9,,,
+1961,f,2,mc,Monaco,Colette Deréal,"Allons, allons les enfants",6,10,,,
+1961,f,3,at,Austria,Jimmy Makulis,Sehnsucht,1,15,,,
+1961,f,4,fi,Finland,Laila Kinnunen,Valoa ikkunassa,6,10,,,
+1961,f,5,yu,Yugoslavia,Ljiljana Petrović,Neke davne zvezde,9,8,,,
+1961,f,6,nl,Netherlands,Greetje Kauffeld,Wat een dag,6,10,,,
+1961,f,7,se,Sweden,Lill-Babs,"April, april",2,14,,,
+1961,f,8,de,Germany,Lale Andersen,Einmal sehen wir uns wieder,3,13,,,
+1961,f,9,fr,France,Jean-Paul Mauric,Printemps (avril carillonne),13,4,,,
+1961,f,10,ch,Switzerland,Franca di Rienzo,Nous aurons demain,16,3,,,
+1961,f,11,be,Belgium,Bob Benny,"September, gouden roos",1,15,,,
+1961,f,12,no,Norway,Nora Brockstedt,Sommer i Palma,10,7,,,
+1961,f,13,dk,Denmark,Dario Campeotto,Angelique,12,5,,,
+1961,f,14,lu,Luxembourg,Jean-Claude Pascal,Nous les amoureux,31,1,,,
+1961,f,15,gb,United Kingdom,The Allisons,Are You Sure?,24,2,,,
+1961,f,16,it,Italy,Betty Curtis,Al di là,12,5,,,
+1962,f,1,fi,Finland,Marion Rung,Tipi-tii,4,7,,,
+1962,f,2,be,Belgium,Fud Leclerc,Ton nom,0,13,,,
+1962,f,3,es,Spain,Victor Balaguer,Llámame,0,13,,,
+1962,f,4,at,Austria,Eleonore Schwarz,Nur in der Wiener Luft,0,13,,,
+1962,f,5,dk,Denmark,Ellen Winther,Vuggevise,2,10,,,
+1962,f,6,se,Sweden,Inger Berggren,Sol och vår,4,7,,,
+1962,f,7,de,Germany,Conny Froboess,Zwei kleine Italiener,9,6,,,
+1962,f,8,nl,Netherlands,De Spelbrekers,Katinka,0,13,,,
+1962,f,9,fr,France,Isabelle Aubret,Un premier amour,26,1,,,
+1962,f,10,no,Norway,Inger Jacobsen,"Kom sol, kom regn",2,10,,,
+1962,f,11,ch,Switzerland,Jean Philippe,Le Retour,2,10,,,
+1962,f,12,yu,Yugoslavia,Lola Novaković,Ne pali svetla u sumrak,10,4,,,
+1962,f,13,gb,United Kingdom,Ronnie Carroll,Ring-A-Ding Girl,10,4,,,
+1962,f,14,lu,Luxembourg,Camillo Felgen,Petit bonhomme,11,3,,,
+1962,f,15,it,Italy,Claudio Villa,"Addio, addio",3,9,,,
+1962,f,16,mc,Monaco,François Deguelt,Dis rien,13,2,,,
+1963,f,1,gb,United Kingdom,Ronnie Carroll,Say Wonderful Things,28,4,,,
+1963,f,2,nl,Netherlands,Annie Palmen,Een speeldoos,0,13,,,
+1963,f,3,de,Germany,Heidi Brühl,Marcel,5,9,,,
+1963,f,4,at,Austria,Carmela Corren,Vielleicht geschieht ein Wunder,16,7,,,
+1963,f,5,no,Norway,Anita Thallaug,Solhverv,0,13,,,
+1963,f,6,it,Italy,Emilio Pericoli,Uno per tutte,37,3,,,
+1963,f,7,fi,Finland,Laila Halme,Muistojeni laulu,0,13,,,
+1963,f,8,dk,Denmark,Grethe and Jørgen Ingmann,Dansevise,42,1,,,
+1963,f,9,yu,Yugoslavia,Vice Vukov,Brodovi,3,11,,,
+1963,f,10,ch,Switzerland,Esther Ofarim,T'en va pas,40,2,,,
+1963,f,11,fr,France,Alain Barrière,Elle était si jolie,25,5,,,
+1963,f,12,es,Spain,José Guardiola,Algo prodigioso,2,12,,,
+1963,f,13,se,Sweden,Monica Zetterlund,En gång i Stockholm,0,13,,,
+1963,f,14,be,Belgium,Jacques Raymond,Waarom?,4,10,,,
+1963,f,15,mc,Monaco,Françoise Hardy,L'amour s'en va,25,5,,,
+1963,f,16,lu,Luxembourg,Nana Mouskouri,À force de prier,13,8,,,
+1964,f,1,lu,Luxembourg,Hugues Aufray,Dès que le printemps revient,14,4,,,
+1964,f,2,nl,Netherlands,Anneke Grönloh,Jij bent mijn leven,2,10,,,
+1964,f,3,no,Norway,Arne Bendiksen,Spiral,6,8,,,
+1964,f,4,dk,Denmark,Bjørn Tidmand,Sangen om dig,4,9,,,
+1964,f,5,fi,Finland,Lasse Mårtenson,Laiskotellen,9,7,,,
+1964,f,6,at,Austria,Udo Jürgens,"Warum nur, warum?",11,6,,,
+1964,f,7,fr,France,Rachel,Le Chant de Mallory,14,4,,,
+1964,f,8,gb,United Kingdom,Matt Monro,I Love the Little Things,17,2,,,
+1964,f,9,de,Germany,Nora Nova,Man gewöhnt sich so schnell an das Schöne,0,13,,,
+1964,f,10,mc,Monaco,Romuald,Où sont-elles passées ?,15,3,,,
+1964,f,11,pt,Portugal,António Calvário,Oração,0,13,,,
+1964,f,12,it,Italy,Gigliola Cinquetti,Non ho l'età,49,1,,,
+1964,f,13,yu,Yugoslavia,Sabahudin Kurt,Život je sklopio krug,0,13,,,
+1964,f,14,ch,Switzerland,Anita Traversi,I miei pensieri,0,13,,,
+1964,f,15,be,Belgium,Robert Cogoi,Près de ma rivière,2,10,,,
+1964,f,16,es,Spain,Nelly with Tim and Tony,Caracola,1,12,,,
+1965,f,1,nl,Netherlands,Conny Vandenbos,Het is genoeg,5,11,,,
+1965,f,2,gb,United Kingdom,Kathy Kirby,I Belong,26,2,,,
+1965,f,3,es,Spain,Conchita Bautista,"Qué bueno, qué bueno",0,15,,,
+1965,f,4,ie,Ireland,Butch Moore,I'm Walking the Streets in the Rain,11,6,,,
+1965,f,5,de,Germany,Ulla Wiesner,"Paradies, wo bist du?",0,15,,,
+1965,f,6,at,Austria,Udo Jürgens,"Sag ihr, ich lass sie grüßen",16,4,,,
+1965,f,7,no,Norway,Kirsti Sparboe,Karusell,1,13,,,
+1965,f,8,be,Belgium,Lize Marke,Als het weer lente is,0,15,,,
+1965,f,9,mc,Monaco,Marjorie Noël,Va dire à l'amour,7,9,,,
+1965,f,10,se,Sweden,Ingvar Wixell,Absent Friend,6,10,,,
+1965,f,11,fr,France,Guy Mardel,N'avoue jamais,22,3,,,
+1965,f,12,pt,Portugal,Simone de Oliveira,Sol de inverno,1,13,,,
+1965,f,13,it,Italy,Bobby Solo,"Se piangi, se ridi",15,5,,,
+1965,f,14,dk,Denmark,Birgit Brüel,For din skyld,10,7,,,
+1965,f,15,lu,Luxembourg,France Gall,"Poupée de cire, poupée de son",32,1,,,
+1965,f,16,fi,Finland,Viktor Klimenko,Aurinko laskee länteen,0,15,,,
+1965,f,17,yu,Yugoslavia,Vice Vukov,Čežnja,2,12,,,
+1965,f,18,ch,Switzerland,Yovanna,"Non, à jamais sans toi",8,8,,,
+1966,f,1,de,Germany,Margot Eskens,Die Zeiger der Uhr,7,10,,,
+1966,f,2,dk,Denmark,Ulla Pia,Stop – mens legen er go',4,14,,,
+1966,f,3,be,Belgium,Tonia,"Un peu de poivre, un peu de sel",14,4,,,
+1966,f,4,lu,Luxembourg,Michèle Torr,Ce soir je t'attendais,7,10,,,
+1966,f,5,yu,Yugoslavia,Berta Ambrož,Brez besed,9,7,,,
+1966,f,6,no,Norway,Åse Kleveland,Intet er nytt under solen,15,3,,,
+1966,f,7,fi,Finland,Ann-Christine,Playboy,7,10,,,
+1966,f,8,pt,Portugal,Madalena Iglésias,Ele e ela,6,13,,,
+1966,f,9,at,Austria,Udo Jürgens,"Merci, Chérie",31,1,,,
+1966,f,10,se,Sweden,Lill Lindfors and Svante Thuresson,Nygammal vals,16,2,,,
+1966,f,11,es,Spain,Raphael,Yo soy aquél,9,7,,,
+1966,f,12,ch,Switzerland,Madeleine Pascal,Ne vois-tu pas ?,12,6,,,
+1966,f,13,mc,Monaco,Téréza,Bien plus fort,0,17,,,
+1966,f,14,it,Italy,Domenico Modugno,"Dio, come ti amo",0,17,,,
+1966,f,15,fr,France,Dominique Walter,Chez nous,1,16,,,
+1966,f,16,nl,Netherlands,Milly Scott,Fernando en Philippo,2,15,,,
+1966,f,17,ie,Ireland,Dickie Rock,Come Back to Stay,14,4,,,
+1966,f,18,gb,United Kingdom,Kenneth McKellar,A Man Without Love,8,9,,,
+1967,f,1,nl,Netherlands,Thérèse Steinmetz,Ringe-dinge,2,14,,,
+1967,f,2,lu,Luxembourg,Vicky,L'amour est bleu,17,4,,,
+1967,f,3,at,Austria,Peter Horton,Warum es hunderttausend Sterne gibt,2,14,,,
+1967,f,4,fr,France,Noëlle Cordier,Il doit faire beau là-bas,20,3,,,
+1967,f,5,pt,Portugal,Eduardo Nascimento,O vento mudou,3,12,,,
+1967,f,6,ch,Switzerland,Géraldine,Quel cœur vas-tu briser ?,0,17,,,
+1967,f,7,se,Sweden,Östen Warnerbring,Som en dröm,7,8,,,
+1967,f,8,fi,Finland,Fredi,Varjoon – suojaan,3,12,,,
+1967,f,9,de,Germany,Inge Brück,Anouschka,7,8,,,
+1967,f,10,be,Belgium,Louis Neefs,Ik heb zorgen,8,7,,,
+1967,f,11,gb,United Kingdom,Sandie Shaw,Puppet on a String,47,1,,,
+1967,f,12,es,Spain,Raphael,Hablemos del amor,9,6,,,
+1967,f,13,no,Norway,Kirsti Sparboe,Dukkemann,2,14,,,
+1967,f,14,mc,Monaco,Minouche Barelli,Boum-Badaboum,10,5,,,
+1967,f,15,yu,Yugoslavia,Lado Leskovar,Vse rože sveta,7,8,,,
+1967,f,16,it,Italy,Claudio Villa,Non andare più lontano,4,11,,,
+1967,f,17,ie,Ireland,Sean Dunphy,If I Could Choose,22,2,,,
+1968,f,1,pt,Portugal,Carlos Mendes,Verão,5,11,,,
+1968,f,2,nl,Netherlands,Ronnie Tober,Morgen,1,16,,,
+1968,f,3,be,Belgium,Claude Lombard,Quand tu reviendras,8,7,,,
+1968,f,4,at,Austria,Karel Gott,Tausend Fenster,2,13,,,
+1968,f,5,lu,Luxembourg,Chris Baldo and Sophie Garel,Nous vivrons d'amour,5,11,,,
+1968,f,6,ch,Switzerland,Gianni Mascolo,Guardando il sole,2,13,,,
+1968,f,7,mc,Monaco,Line and Willy,À chacun sa chanson,8,7,,,
+1968,f,8,se,Sweden,Claes-Göran Hederström,"Det börjar verka kärlek, banne mej",15,5,,,
+1968,f,9,fi,Finland,Kristina Hautala,Kun kello käy,1,16,,,
+1968,f,10,fr,France,Isabelle Aubret,La Source,20,3,,,
+1968,f,11,it,Italy,Sergio Endrigo,Marianne,7,10,,,
+1968,f,12,gb,United Kingdom,Cliff Richard,Congratulations,28,2,,,
+1968,f,13,no,Norway,Odd Børre,Stress,2,13,,,
+1968,f,14,ie,Ireland,Pat McGeegan,Chance of a Lifetime,18,4,,,
+1968,f,15,es,Spain,Massiel,La La La,29,1,,,
+1968,f,16,de,Germany,Wencke Myhre,Ein Hoch der Liebe,11,6,,,
+1968,f,17,yu,Yugoslavia,Lući Kapurso and Hamo Hajdarhodžić,Jedan dan,8,7,,,
+1969,f,1,yu,Yugoslavia,Ivan,Pozdrav svijetu,5,13,,,
+1969,f,2,lu,Luxembourg,Romuald,Catherine,7,11,,,
+1969,f,3,es,Spain,Salomé,Vivo cantando,18,1,,,
+1969,f,4,mc,Monaco,Jean-Jacques,"Maman, Maman",11,6,,,
+1969,f,5,ie,Ireland,Muriel Day,The Wages of Love,10,7,,,
+1969,f,6,it,Italy,Iva Zanicchi,Due grosse lacrime bianche,5,13,,,
+1969,f,7,gb,United Kingdom,Lulu,Boom Bang-a-Bang,18,1,,,
+1969,f,8,nl,Netherlands,Lenny Kuhr,De troubadour,18,1,,,
+1969,f,9,se,Sweden,Tommy Körberg,"Judy, min vän",8,9,,,
+1969,f,10,be,Belgium,Louis Neefs,Jennifer Jennings,10,7,,,
+1969,f,11,ch,Switzerland,Paola,"Bonjour, Bonjour",13,5,,,
+1969,f,12,no,Norway,Kirsti Sparboe,"Oj, oj, oj, så glad jeg skal bli",1,16,,,
+1969,f,13,de,Germany,Siw Malmkvist,Primaballerina,8,9,,,
+1969,f,14,fr,France,Frida Boccara,"Un jour, un enfant",18,1,,,
+1969,f,15,pt,Portugal,Simone de Oliveira,Desfolhada portuguesa,4,15,,,
+1969,f,16,fi,Finland,Jarkko and Laura,Kuin silloin ennen,6,12,,,
+1970,f,1,nl,Netherlands,Patricia and Hearts of Soul,Waterman,7,7,,,
+1970,f,2,ch,Switzerland,Henri Dès,Retour,8,4,,,
+1970,f,3,it,Italy,Gianni Morandi,Occhi di ragazza,5,8,,,
+1970,f,4,yu,Yugoslavia,Eva Sršen,"Pridi, dala ti bom cvet",4,11,,,
+1970,f,5,be,Belgium,Jean Vallée,Viens l'oublier,5,8,,,
+1970,f,6,fr,France,Guy Bonnet,Marie-Blanche,8,4,,,
+1970,f,7,gb,United Kingdom,Mary Hopkin,"Knock, Knock (Who's There?)",26,2,,,
+1970,f,8,lu,Luxembourg,David Alexandre Winter,Je suis tombé du ciel,0,12,,,
+1970,f,9,es,Spain,Julio Iglesias,Gwendolyne,8,4,,,
+1970,f,10,mc,Monaco,Dominique Dussault,Marlène,5,8,,,
+1970,f,11,de,Germany,Katja Ebstein,Wunder gibt es immer wieder,12,3,,,
+1970,f,12,ie,Ireland,Dana,All Kinds of Everything,32,1,,,
+1971,f,1,at,Austria,Marianne Mendt,Musik,66,16,,,
+1971,f,2,mt,Malta,Joe Grech,Marija l-Maltija,52,18,,,
+1971,f,3,mc,Monaco,Séverine,"Un banc, un arbre, une rue",128,1,,,
+1971,f,4,ch,Switzerland,"Peter, Sue and Marc",Les Illusions de nos vingt ans,78,12,,,
+1971,f,5,de,Germany,Katja Ebstein,Diese Welt,100,3,,,
+1971,f,6,es,Spain,Karina,En un mundo nuevo,116,2,,,
+1971,f,7,fr,France,Serge Lama,Un jardin sur la terre,82,10,,,
+1971,f,8,lu,Luxembourg,Monique Melsen,"Pomme, pomme, pomme",70,13,,,
+1971,f,9,gb,United Kingdom,Clodagh Rodgers,Jack in the Box,98,4,,,
+1971,f,10,be,Belgium,Jacques Raymond and Lily Castel,"Goeiemorgen, morgen",68,14,,,
+1971,f,11,it,Italy,Massimo Ranieri,L'amore è un attimo,91,5,,,
+1971,f,12,se,Sweden,The Family Four,Vita vidder,85,6,,,
+1971,f,13,ie,Ireland,Angela Farrell,One Day Love,79,11,,,
+1971,f,14,nl,Netherlands,Saskia and Serge,Tijd,85,6,,,
+1971,f,15,pt,Portugal,Tonicha,Menina do alto da serra,83,9,,,
+1971,f,16,yu,Yugoslavia,Krunoslav Slabinac,Tvoj dječak je tužan,68,14,,,
+1971,f,17,fi,Finland,Markku Aro and Koivisto Sisters,Tie uuteen päivään,84,8,,,
+1971,f,18,no,Norway,Hanne Krogh,Lykken er...,65,17,,,
+1972,f,1,de,Germany,Mary Roos,Nur die Liebe läßt uns leben,107,3,,,
+1972,f,2,fr,France,Betty Mars,Comé-comédie,81,11,,,
+1972,f,3,ie,Ireland,Sandie Jones,Ceol an Ghrá,72,15,,,
+1972,f,4,es,Spain,Jaime Morey,Amanece,83,10,,,
+1972,f,5,gb,United Kingdom,The New Seekers,"Beg, Steal or Borrow",114,2,,,
+1972,f,6,no,Norway,Grethe Kausland and Benny Borg,Småting,73,14,,,
+1972,f,7,pt,Portugal,Carlos Mendes,A festa da vida,90,7,,,
+1972,f,8,ch,Switzerland,Véronique Müller,C'est la chanson de mon amour,88,8,,,
+1972,f,9,mt,Malta,Helen and Joseph,L-imħabba,48,18,,,
+1972,f,10,fi,Finland,Päivi Paunu and Kim Floor,Muistathan,78,12,,,
+1972,f,11,at,Austria,The Milestones,Falter im Wind,100,5,,,
+1972,f,12,it,Italy,Nicola Di Bari,I giorni dell'arcobaleno,92,6,,,
+1972,f,13,yu,Yugoslavia,Tereza,Muzika i ti,87,9,,,
+1972,f,14,se,Sweden,The Family Four,Härliga sommardag,75,13,,,
+1972,f,15,mc,Monaco,Anne-Marie Godart and Peter MacLane,Comme on s'aime,65,16,,,
+1972,f,16,be,Belgium,Serge and Christine Ghisoland,À la folie ou pas du tout,55,17,,,
+1972,f,17,lu,Luxembourg,Vicky Leandros,Après toi,128,1,,,
+1972,f,18,nl,Netherlands,Sandra and Andres,Als het om de liefde gaat,106,4,,,
+1973,f,1,fi,Finland,Marion Rung,Tom Tom Tom,93,6,,,
+1973,f,2,be,Belgium,Nicole and Hugo,Baby Baby,58,17,,,
+1973,f,3,pt,Portugal,Fernando Tordo,Tourada,80,10,,,
+1973,f,4,de,Germany,Gitte,Junger Tag,85,8,,,
+1973,f,5,no,Norway,Bendik Singers,It's Just a Game,89,7,,,
+1973,f,6,mc,Monaco,Marie,Un train qui part,85,8,,,
+1973,f,7,es,Spain,Mocedades,Eres tú,125,2,,,
+1973,f,8,ch,Switzerland,Patrick Juvet,"Je vais me marier, Marie",79,12,,,
+1973,f,9,yu,Yugoslavia,Zdravko Čolić,Gori vatra,65,15,,,
+1973,f,10,it,Italy,Massimo Ranieri,Chi sarà con te,74,13,,,
+1973,f,11,lu,Luxembourg,Anne-Marie David,Tu te reconnaîtras,129,1,,,
+1973,f,12,se,Sweden,The Nova,You're Summer,94,5,,,
+1973,f,13,nl,Netherlands,Ben Cramer,De oude muzikant,69,14,,,
+1973,f,14,ie,Ireland,Maxi,Do I Dream,80,10,,,
+1973,f,15,gb,United Kingdom,Cliff Richard,Power to All Our Friends,123,3,,,
+1973,f,16,fr,France,Martine Clémenceau,Sans toi,65,15,,,
+1973,f,17,il,Israel,Ilanit,Ey Sham,97,4,,,
+1974,f,1,fi,Finland,Carita,Keep Me Warm,4,13,,,
+1974,f,2,gb,United Kingdom,Olivia Newton-John,Long Live Love,14,4,,,
+1974,f,3,es,Spain,Peret,Canta y sé feliz,10,9,,,
+1974,f,4,no,Norway,Anne-Karine and the Bendik Singers,The First Day of Love,3,14,,,
+1974,f,5,gr,Greece,Marinella,"Krassi, thalassa ke t' agori mou",7,11,,,
+1974,f,6,il,Israel,Poogy,Natati La Khaiai,11,7,,,
+1974,f,7,yu,Yugoslavia,Korni Grupa,Generacija '42,6,12,,,
+1974,f,8,se,Sweden,ABBA,Waterloo,24,1,,,
+1974,f,9,lu,Luxembourg,Ireen Sheer,Bye Bye I Love You,14,4,,,
+1974,f,10,mc,Monaco,Romuald,Celui qui reste et celui qui s'en va,14,4,,,
+1974,f,11,be,Belgium,Jacques Hustin,Fleur de liberté,10,9,,,
+1974,f,12,nl,Netherlands,Mouth and MacNeal,I See a Star,15,3,,,
+1974,f,13,ie,Ireland,Tina Reynolds,Cross Your Heart,11,7,,,
+1974,f,14,de,Germany,Cindy and Bert,Die Sommermelodie,3,14,,,
+1974,f,15,ch,Switzerland,Piera Martell,Mein Ruf nach dir,3,14,,,
+1974,f,16,pt,Portugal,Paulo de Carvalho,E depois do adeus,3,14,,,
+1974,f,17,it,Italy,Gigliola Cinquetti,Sì,18,2,,,
+1975,f,1,nl,Netherlands,Teach-In,Ding-a-dong,152,1,,,
+1975,f,2,ie,Ireland,The Swarbriggs,That's What Friends Are For,68,9,,,
+1975,f,3,fr,France,Nicole,Et bonjour à toi l'artiste,91,4,,,
+1975,f,4,de,Germany,Joy Fleming,Ein Lied kann eine Brücke sein,15,17,,,
+1975,f,5,lu,Luxembourg,Géraldine,Toi,84,5,,,
+1975,f,6,no,Norway,Ellen Nikolaysen,Touch My Life with Summer,11,18,,,
+1975,f,7,ch,Switzerland,Simone Drexel,Mikado,77,6,,,
+1975,f,8,yu,Yugoslavia,Pepel in kri,Dan ljubezni,22,13,,,
+1975,f,9,gb,United Kingdom,The Shadows,Let Me Be the One,138,2,,,
+1975,f,10,mt,Malta,Renato,Singing This Song,32,12,,,
+1975,f,11,be,Belgium,Ann Christy,Gelukkig zijn,17,15,,,
+1975,f,12,il,Israel,Shlomo Artzi,At Ve'Ani,40,11,,,
+1975,f,13,tr,Turkey,Semiha Yankı,Seninle Bir Dakika,3,19,,,
+1975,f,14,mc,Monaco,Sophie,Une chanson c'est une lettre,22,13,,,
+1975,f,15,fi,Finland,Pihasoittajat,Old Man Fiddle,74,7,,,
+1975,f,16,pt,Portugal,Duarte Mendes,Madrugada,16,16,,,
+1975,f,17,es,Spain,Sergio and Estíbaliz,Tú volverás,53,10,,,
+1975,f,18,se,Sweden,Lars Berghagen,"Jennie, Jennie",72,8,,,
+1975,f,19,it,Italy,Wess and Dori Ghezzi,Era,115,3,,,
+1976,f,1,gb,United Kingdom,Brotherhood of Man,Save Your Kisses for Me,164,1,,,
+1976,f,2,ch,Switzerland,"Peter, Sue and Marc",Djambo Djambo,91,4,,,
+1976,f,3,de,Germany,Les Humphries Singers,"Sing, Sang, Song",12,15,,,
+1976,f,4,il,Israel,"Chocolate, Menta, Mastik",Emor Shalom,77,6,,,
+1976,f,5,lu,Luxembourg,Jürgen Marcus,Chansons pour ceux qui s'aiment,17,14,,,
+1976,f,6,be,Belgium,Pierre Rapsat,Judy et Cie,68,8,,,
+1976,f,7,ie,Ireland,Red Hurley,When,54,10,,,
+1976,f,8,nl,Netherlands,Sandra Reemer,The Party Is Over Now,56,9,,,
+1976,f,9,no,Norway,Anne-Karine Strøm,Mata Hari,7,18,,,
+1976,f,10,gr,Greece,Mariza Koch,"Panaghia mou, panaghia mou",20,13,,,
+1976,f,11,fi,Finland,Fredi and the Friends,Pump-Pump,44,11,,,
+1976,f,12,es,Spain,Braulio,Sobran las palabras,11,16,,,
+1976,f,13,it,Italy,Romina and Al Bano,We'll Live It All Again,69,7,,,
+1976,f,14,at,Austria,Waterloo and Robinson,My Little World,80,5,,,
+1976,f,15,pt,Portugal,Carlos do Carmo,Uma flor de verde pinho,24,12,,,
+1976,f,16,mc,Monaco,Mary Christy,"Toi, la musique et moi",93,3,,,
+1976,f,17,fr,France,Catherine Ferry,"Un, deux, trois",147,2,,,
+1976,f,18,yu,Yugoslavia,Ambasadori,Ne mogu skriti svoju bol,10,17,,,
+1977,f,1,ie,Ireland,The Swarbriggs Plus Two,It's Nice to Be in Love Again,119,3,,,
+1977,f,2,mc,Monaco,Michèle Torr,Une petite française,96,4,,,
+1977,f,3,nl,Netherlands,Heddy Lester,De mallemolen,35,12,,,
+1977,f,4,at,Austria,Schmetterlinge,Boom Boom Boomerang,11,17,,,
+1977,f,5,no,Norway,Anita Skorgan,Casanova,18,14,,,
+1977,f,6,de,Germany,Silver Convention,Telegram,55,8,,,
+1977,f,7,lu,Luxembourg,Anne-Marie B,Frère Jacques,17,16,,,
+1977,f,8,pt,Portugal,Os Amigos,Portugal no coração,18,14,,,
+1977,f,9,gb,United Kingdom,Lynsey de Paul and Mike Moran,Rock Bottom,121,2,,,
+1977,f,10,gr,Greece,"Pascalis, Marianna, Robert and Bessy",Mathema solfege,92,5,,,
+1977,f,11,il,Israel,Ilanit,Ahava Hi Shir Lishnayim,49,11,,,
+1977,f,12,ch,Switzerland,Pepe Lienhard Band,Swiss Lady,71,6,,,
+1977,f,13,se,Sweden,Forbes,Beatles,2,18,,,
+1977,f,14,es,Spain,Micky,Enséñame a cantar,52,9,,,
+1977,f,15,it,Italy,Mia Martini,Libera,33,13,,,
+1977,f,16,fi,Finland,Monica Aspelund,Lapponia,50,10,,,
+1977,f,17,be,Belgium,Dream Express,"A Million in One, Two, Three",69,7,,,
+1977,f,18,fr,France,Marie Myriam,L'Oiseau et l'Enfant,136,1,,,
+1978,f,1,ie,Ireland,Colm C. T. Wilkinson,Born to Sing,86,5,,,
+1978,f,2,no,Norway,Jahn Teigen,Mil etter mil,0,20,,,
+1978,f,3,it,Italy,Ricchi e Poveri,Questo amore,53,12,,,
+1978,f,4,fi,Finland,Seija Simola,Anna rakkaudelle tilaisuus,2,18,,,
+1978,f,5,pt,Portugal,Gemini,Dai li dou,5,17,,,
+1978,f,6,fr,France,Joël Prévost,Il y aura toujours des violons,119,3,,,
+1978,f,7,es,Spain,José Vélez,Bailemos un vals,65,9,,,
+1978,f,8,gb,United Kingdom,Co-Co,The Bad Old Days,61,11,,,
+1978,f,9,ch,Switzerland,Carole Vinci,Vivre,65,9,,,
+1978,f,10,be,Belgium,Jean Vallée,L'amour ça fait chanter la vie,125,2,,,
+1978,f,11,nl,Netherlands,Harmony,'t Is OK,37,13,,,
+1978,f,12,tr,Turkey,Nilüfer and Nazar,Sevince,2,18,,,
+1978,f,13,de,Germany,Ireen Sheer,Feuer,84,6,,,
+1978,f,14,mc,Monaco,Caline and Olivier Toussaint,Les Jardins de Monaco,107,4,,,
+1978,f,15,gr,Greece,Tania Tsanaklidou,Charlie Chaplin,66,8,,,
+1978,f,16,dk,Denmark,Mabel,Boom Boom,13,16,,,
+1978,f,17,lu,Luxembourg,Baccara,Parlez-vous français ?,73,7,,,
+1978,f,18,il,Israel,Izhar Cohen and the Alphabeta,A-Ba-Ni-Bi,157,1,,,
+1978,f,19,at,Austria,Springtime,Mrs. Caroline Robinson,14,15,,,
+1978,f,20,se,Sweden,Björn Skifs,Det blir alltid värre framåt natten,26,14,,,
+1979,f,1,pt,Portugal,Manuela Bravo,"Sobe, sobe, balão sobe",64,9,,,
+1979,f,2,it,Italy,Matia Bazar,Raggio di luna,27,15,,,
+1979,f,3,dk,Denmark,Tommy Seebach,Disco Tango,76,6,,,
+1979,f,4,ie,Ireland,Cathal Dunne,Happy Man,80,5,,,
+1979,f,5,fi,Finland,Katri Helena,Katson sineen taivaan,38,14,,,
+1979,f,6,mc,Monaco,Laurent Vaguener,Notre vie c'est la musique,12,16,,,
+1979,f,7,gr,Greece,Elpida,Socrates,69,8,,,
+1979,f,8,ch,Switzerland,"Peter, Sue and Marc, Pfuri, Gorps and Kniri",Trödler und Co.,60,10,,,
+1979,f,9,de,Germany,Dschinghis Khan,Dschinghis Khan,86,4,,,
+1979,f,10,il,Israel,Milk and Honey,Hallelujah,125,1,,,
+1979,f,11,fr,France,Anne-Marie David,Je suis l'enfant soleil,106,3,,,
+1979,f,12,be,Belgium,Micha Marah,Hey Nana,5,18,,,
+1979,f,13,lu,Luxembourg,Jeane Manson,J'ai déjà vu ça dans tes yeux,44,13,,,
+1979,f,14,nl,Netherlands,Xandra,Colorado,51,12,,,
+1979,f,15,se,Sweden,Ted Gärdestad,Satellit,8,17,,,
+1979,f,16,no,Norway,Anita Skorgan,Oliver,57,11,,,
+1979,f,17,gb,United Kingdom,Black Lace,Mary Ann,73,7,,,
+1979,f,18,at,Austria,Christina Simon,Heute in Jerusalem,5,18,,,
+1979,f,19,es,Spain,Betty Missiego,Su canción,116,2,,,
+1980,f,1,at,Austria,Blue Danube,Du bist Musik,64,8,,,
+1980,f,2,tr,Turkey,Ajda Pekkan,Pet'r Oil,23,15,,,
+1980,f,3,gr,Greece,Anna Vissi and the Epikouri,Autostop,30,13,,,
+1980,f,4,lu,Luxembourg,Sophie and Magaly,Papa Pingouin,56,9,,,
+1980,f,5,ma,Morocco,Samira Bensaïd,Bitakat Hob,7,18,,,
+1980,f,6,it,Italy,Alan Sorrenti,Non so che darei,87,6,,,
+1980,f,7,dk,Denmark,Bamses Venner,Tænker altid på dig,25,14,,,
+1980,f,8,se,Sweden,Tomas Ledin,Just nu,47,10,,,
+1980,f,9,ch,Switzerland,Paola,Cinéma,104,4,,,
+1980,f,10,fi,Finland,Vesa-Matti Loiri,Huilumies,6,19,,,
+1980,f,11,no,Norway,Sverre Kjelsberg and Mattis Hætta,Sámiid ædnan,15,16,,,
+1980,f,12,de,Germany,Katja Ebstein,Theater,128,2,,,
+1980,f,13,gb,United Kingdom,Prima Donna,Love Enough for Two,106,3,,,
+1980,f,14,pt,Portugal,José Cid,"Um grande, grande amor",71,7,,,
+1980,f,15,nl,Netherlands,Maggie MacNeal,Amsterdam,93,5,,,
+1980,f,16,fr,France,Profil,"Hé, hé m'sieurs dames",45,11,,,
+1980,f,17,ie,Ireland,Johnny Logan,What's Another Year,143,1,,,
+1980,f,18,es,Spain,Trigo Limpio,Quédate esta noche,38,12,,,
+1980,f,19,be,Belgium,Telex,Euro-Vision,14,17,,,
+1981,f,1,at,Austria,Marty Brem,Wenn du da bist,20,17,,,
+1981,f,2,tr,Turkey,Modern Folk Trio and Ayşegül,Dönme Dolap,9,18,,,
+1981,f,3,de,Germany,Lena Valaitis,Johnny Blue,132,2,,,
+1981,f,4,lu,Luxembourg,Jean-Claude Pascal,C'est peut-être pas l'Amérique,41,11,,,
+1981,f,5,il,Israel,Habibi,Halayla,56,7,,,
+1981,f,6,dk,Denmark,Tommy Seebach and Debbie Cameron,Krøller eller ej,41,11,,,
+1981,f,7,yu,Yugoslavia,Seid Memić Vajta,Lejla,35,15,,,
+1981,f,8,fi,Finland,Riki Sorsa,Reggae O.K.,27,16,,,
+1981,f,9,fr,France,Jean Gabilou,Humanahum,125,3,,,
+1981,f,10,es,Spain,Bacchelli,Y sólo tú,38,14,,,
+1981,f,11,nl,Netherlands,Linda Williams,Het is een wonder,51,9,,,
+1981,f,12,ie,Ireland,Sheeba,Horoscopes,105,5,,,
+1981,f,13,no,Norway,Finn Kalvik,Aldri i livet,0,20,,,
+1981,f,14,gb,United Kingdom,Bucks Fizz,Making Your Mind Up,136,1,,,
+1981,f,15,pt,Portugal,Carlos Paião,Playback,9,18,,,
+1981,f,16,be,Belgium,Emly Starr,Samson,40,13,,,
+1981,f,17,gr,Greece,Yiannis Dimitras,Feggari kalokerino,55,8,,,
+1981,f,18,cy,Cyprus,Island,Monika,69,6,,,
+1981,f,19,ch,Switzerland,"Peter, Sue and Marc",Io senza te,121,4,,,
+1981,f,20,se,Sweden,Björn Skifs,Fångad i en dröm,50,10,,,
+1982,f,1,pt,Portugal,Doce,Bem bom,32,13,,,
+1982,f,2,lu,Luxembourg,Svetlana,Cours après le temps,78,6,,,
+1982,f,3,no,Norway,Jahn Teigen and Anita Skorgan,Adieu,40,12,,,
+1982,f,4,gb,United Kingdom,Bardo,One Step Further,76,7,,,
+1982,f,5,tr,Turkey,Neco,Hani?,20,15,,,
+1982,f,6,fi,Finland,Kojo,Nuku pommiin,0,18,,,
+1982,f,7,ch,Switzerland,Arlette Zola,Amour on t'aime,97,3,,,
+1982,f,8,cy,Cyprus,Anna Vissi,Mono i agapi,85,5,,,
+1982,f,9,se,Sweden,Chips,Dag efter dag,67,8,,,
+1982,f,10,at,Austria,Mess,Sonntag,57,9,,,
+1982,f,11,be,Belgium,Stella,Si tu aimes ma musique,96,4,,,
+1982,f,12,es,Spain,Lucía,Él,52,10,,,
+1982,f,13,dk,Denmark,Brixx,Video-Video,5,17,,,
+1982,f,14,yu,Yugoslavia,Aska,"Halo, halo",21,14,,,
+1982,f,15,il,Israel,Avi Toledano,Hora,100,2,,,
+1982,f,16,nl,Netherlands,Bill van Dijk,Jij en ik,8,16,,,
+1982,f,17,ie,Ireland,The Duskeys,"Here Today, Gone Tomorrow",49,11,,,
+1982,f,18,de,Germany,Nicole,Ein bißchen Frieden,161,1,,,
+1983,f,1,fr,France,Guy Bonnet,Vivre,56,8,,,
+1983,f,2,no,Norway,Jahn Teigen,Do Re Mi,53,9,,,
+1983,f,3,gb,United Kingdom,Sweet Dreams,I'm Never Giving Up,79,6,,,
+1983,f,4,se,Sweden,Carola Häggkvist,Främling,126,3,,,
+1983,f,5,it,Italy,Riccardo Fogli,Per Lucia,41,11,,,
+1983,f,6,tr,Turkey,Çetin Alp and the Short Wave,Opera,0,19,,,
+1983,f,7,es,Spain,Remedios Amaya,Quién maneja mi barca,0,19,,,
+1983,f,8,ch,Switzerland,Mariella Farré,Io così non ci sto,28,15,,,
+1983,f,9,fi,Finland,Ami Aspelund,Fantasiaa,41,11,,,
+1983,f,10,gr,Greece,Christie,Mou les,32,14,,,
+1983,f,11,nl,Netherlands,Bernadette,Sing Me a Song,66,7,,,
+1983,f,12,yu,Yugoslavia,Daniel,Džuli,125,4,,,
+1983,f,13,cy,Cyprus,Stavros and Constantina,I agapi akoma zi,26,16,,,
+1983,f,14,de,Germany,Hoffmann and Hoffmann,Rücksicht,94,5,,,
+1983,f,15,dk,Denmark,Gry Johansen,Kloden drejer,16,17,,,
+1983,f,16,il,Israel,Ofra Haza,Chai,136,2,,,
+1983,f,17,pt,Portugal,Armando Gama,Esta balada que te dou,33,13,,,
+1983,f,18,at,Austria,Westend,Hurricane,53,9,,,
+1983,f,19,be,Belgium,Pas de Deux,Rendez-vous,13,18,,,
+1983,f,20,lu,Luxembourg,Corinne Hermès,Si la vie est cadeau,142,1,,,
+1984,f,1,se,Sweden,Herreys,Diggi-Loo Diggi-Ley,145,1,,,
+1984,f,2,lu,Luxembourg,Sophie Carle,100% d'amour,39,10,,,
+1984,f,3,fr,France,Annick Thoumazeau,Autant d'amoureux que d'étoiles,61,8,,,
+1984,f,4,es,Spain,Bravo,"Lady, Lady",106,3,,,
+1984,f,5,no,Norway,Dollie de Luxe,Lenge leve livet,29,17,,,
+1984,f,6,gb,United Kingdom,Belle and the Devotions,Love Games,63,7,,,
+1984,f,7,cy,Cyprus,Andy Paul,Anna Maria-Lena,31,15,,,
+1984,f,8,be,Belgium,Jacques Zegers,Avanti la vie,70,5,,,
+1984,f,9,ie,Ireland,Linda Martin,Terminal 3,137,2,,,
+1984,f,10,dk,Denmark,Hot Eyes,Det' lige det,101,4,,,
+1984,f,11,nl,Netherlands,Maribelle,Ik hou van jou,34,13,,,
+1984,f,12,yu,Yugoslavia,Ida and Vlado,"Ciao, amore",26,18,,,
+1984,f,13,at,Austria,Anita,Einfach weg,5,19,,,
+1984,f,14,de,Germany,Mary Roos,Aufrecht geh'n,34,13,,,
+1984,f,15,tr,Turkey,"Beş Yıl Önce, On Yıl Sonra",Halay,37,12,,,
+1984,f,16,fi,Finland,Kirka,Hengaillaan,46,9,,,
+1984,f,17,ch,Switzerland,Rainy Day,Welche Farbe hat der Sonnenschein,30,16,,,
+1984,f,18,it,Italy,Alice and Franco Battiato,I treni di Tozeur,70,5,,,
+1984,f,19,pt,Portugal,Maria Guinot,Silêncio e tanta gente,38,11,,,
+1985,f,1,ie,Ireland,Maria Christian,Wait Until the Weekend Comes,91,6,,,
+1985,f,2,fi,Finland,Sonja Lumme,Eläköön elämä,58,9,,,
+1985,f,3,cy,Cyprus,Lia Vissi,To katalava arga,15,16,,,
+1985,f,4,dk,Denmark,Hot Eyes,Sku' du spørg' fra no'en,41,11,,,
+1985,f,5,es,Spain,Paloma San Basilio,La fiesta terminó,36,14,,,
+1985,f,6,fr,France,Roger Bens,Femme dans ses rêves aussi,56,10,,,
+1985,f,7,tr,Turkey,MFÖ,Didai didai dai,36,14,,,
+1985,f,8,be,Belgium,Linda Lepomme,Laat me nu gaan,7,19,,,
+1985,f,9,pt,Portugal,Adelaide,"Penso em ti, eu sei",9,18,,,
+1985,f,10,de,Germany,Wind,Für alle,105,2,,,
+1985,f,11,il,Israel,Izhar Cohen,"Olé, Olé",93,5,,,
+1985,f,12,it,Italy,Al Bano and Romina Power,"Magic, Oh Magic",78,7,,,
+1985,f,13,no,Norway,Bobbysocks,La det swinge,123,1,,,
+1985,f,14,gb,United Kingdom,Vikki,Love Is,100,4,,,
+1985,f,15,ch,Switzerland,Mariella Farré and Pino Gasparini,"Piano, piano",39,12,,,
+1985,f,16,se,Sweden,Kikki Danielsson,Bra vibrationer,103,3,,,
+1985,f,17,at,Austria,Gary Lux,Kinder dieser Welt,60,8,,,
+1985,f,18,lu,Luxembourg,"Margo, Franck Olivier, Chris Roberts, Malcolm Roberts, Ireen Sheer and Diane Solomon","Children, Kinder, Enfants",37,13,,,
+1985,f,19,gr,Greece,Takis Biniaris,Miazoume,15,16,,,
+1986,f,1,lu,Luxembourg,Sherisse Laurence,L'Amour de ma vie,117,3,,,
+1986,f,2,yu,Yugoslavia,Doris Dragović,Željo moja,49,11,,,
+1986,f,3,fr,France,Cocktail Chic,Européennes,13,17,,,
+1986,f,4,no,Norway,Ketil Stokkan,Romeo,44,12,,,
+1986,f,5,gb,United Kingdom,Ryder,Runner in the Night,72,7,,,
+1986,f,6,is,Iceland,ICY,Gleðibankinn,19,16,,,
+1986,f,7,nl,Netherlands,Frizzle Sizzle,Alles heeft ritme,40,13,,,
+1986,f,8,tr,Turkey,Klips ve Onlar,Halley,53,9,,,
+1986,f,9,es,Spain,Cadillac,Valentino,51,10,,,
+1986,f,10,ch,Switzerland,Daniela Simons,Pas pour moi,140,2,,,
+1986,f,11,il,Israel,Moti Giladi and Sarai Tzuriel,Yavo Yom,7,19,,,
+1986,f,12,ie,Ireland,Luv Bug,You Can Count On Me,96,4,,,
+1986,f,13,be,Belgium,Sandra Kim,J'aime la vie,176,1,,,
+1986,f,14,de,Germany,Ingrid Peters,Über die Brücke geh'n,62,8,,,
+1986,f,15,cy,Cyprus,Elpida,Tora zo,4,20,,,
+1986,f,16,at,Austria,Timna Brauer,Die Zeit ist einsam,12,18,,,
+1986,f,17,se,Sweden,Lasse Holm and Monica Törnell,E' de' det här du kallar kärlek,78,5,,,
+1986,f,18,dk,Denmark,Lise Haavik,Du er fuld af løgn,77,6,,,
+1986,f,19,fi,Finland,Kari,Never the End,22,15,,,
+1986,f,20,pt,Portugal,Dora,Não sejas mau p'ra mim,28,14,,,
+1987,f,1,no,Norway,Kate Gulbrandsen,Mitt liv,65,9,,,
+1987,f,2,il,Israel,Datner and Kushnir,Shir Habatlanim,73,8,,,
+1987,f,3,at,Austria,Gary Lux,Nur noch Gefühl,8,20,,,
+1987,f,4,is,Iceland,Halla Margrét,Hægt og hljótt,28,16,,,
+1987,f,5,be,Belgium,Liliane Saint-Pierre,Soldiers of Love,56,11,,,
+1987,f,6,se,Sweden,Lotta Engberg,Boogaloo,50,12,,,
+1987,f,7,it,Italy,Umberto Tozzi and Raf,Gente di mare,103,3,,,
+1987,f,8,pt,Portugal,Nevada,Neste barco à vela,15,18,,,
+1987,f,9,es,Spain,Patricia Kraus,No estás solo,10,19,,,
+1987,f,10,tr,Turkey,Seyyal Taner and Grup Lokomotif,Şarkım Sevgi Üstüne,0,22,,,
+1987,f,11,gr,Greece,Bang,Stop,64,10,,,
+1987,f,12,nl,Netherlands,Marcha,Rechtop in de wind,83,5,,,
+1987,f,13,lu,Luxembourg,Plastic Bertrand,Amour amour,4,21,,,
+1987,f,14,gb,United Kingdom,Rikki,Only the Light,47,13,,,
+1987,f,15,fr,France,Christine Minier,Les mots d'amour n'ont pas de dimanche,44,14,,,
+1987,f,16,de,Germany,Wind,Laß die Sonne in dein Herz,141,2,,,
+1987,f,17,cy,Cyprus,Alexia,Aspro mavro,80,7,,,
+1987,f,18,fi,Finland,Vicky Rosti,Sata salamaa,32,15,,,
+1987,f,19,dk,Denmark,Bandjo with Anne-Cathrine Herdorf,En lille melodi,83,5,,,
+1987,f,20,ie,Ireland,Johnny Logan,Hold Me Now,172,1,,,
+1987,f,21,yu,Yugoslavia,Novi fosili,Ja sam za ples,92,4,,,
+1987,f,22,ch,Switzerland,Carol Rich,Moitié moitié,26,17,,,
+1988,f,1,is,Iceland,Beathoven,Sókrates,20,16,,,
+1988,f,2,se,Sweden,Tommy Körberg,Stad i ljus,52,12,,,
+1988,f,3,fi,Finland,Boulevard,Nauravat silmät muistetaan,3,20,,,
+1988,f,4,gb,United Kingdom,Scott Fitzgerald,Go,136,2,,,
+1988,f,5,tr,Turkey,MFÖ,Sufi (Hey Ya Hey),37,15,,,
+1988,f,6,es,Spain,La Década,La chica que yo quiero (Made in Spain),58,11,,,
+1988,f,7,nl,Netherlands,Gerard Joling,Shangri-La,70,9,,,
+1988,f,8,il,Israel,Yardena Arazi,Ben Adam,85,7,,,
+1988,f,9,ch,Switzerland,Céline Dion,Ne partez pas sans moi,137,1,,,
+1988,f,10,ie,Ireland,Jump the Gun,Take Him Home,79,8,,,
+1988,f,11,de,Germany,Maxi & Chris Garden,Lied für einen Freund,48,14,,,
+1988,f,12,at,Austria,Wilfried,Lisa Mona Lisa,0,21,,,
+1988,f,13,dk,Denmark,Hot Eyes,Ka' du se hva' jeg sa',92,3,,,
+1988,f,14,gr,Greece,Afroditi Fryda,Clown,10,17,,,
+1988,f,15,no,Norway,Karoline Krüger,For vår jord,88,5,,,
+1988,f,16,be,Belgium,Reynaert,Laissez briller le soleil,5,18,,,
+1988,f,17,lu,Luxembourg,Lara Fabian,Croire,90,4,,,
+1988,f,18,it,Italy,Luca Barbarossa,Ti scrivo,52,12,,,
+1988,f,19,fr,France,Gérard Lenorman,Chanteur de charme,64,10,,,
+1988,f,20,pt,Portugal,Dora,Voltarei,5,18,,,
+1988,f,21,yu,Yugoslavia,Srebrna krila,Mangup,87,6,,,
+1989,f,1,it,Italy,Anna Oxa and Fausto Leali,Avrei voluto,56,9,,,
+1989,f,2,il,Israel,Gili and Galit,Derekh Hamelekh,50,12,,,
+1989,f,3,ie,Ireland,Kiev Connolly and the Missing Passengers,The Real Me,21,18,,,
+1989,f,4,nl,Netherlands,Justine Pelmelay,Blijf zoals je bent,45,15,,,
+1989,f,5,tr,Turkey,Pan,Bana Bana,5,21,,,
+1989,f,6,be,Belgium,Ingeborg,Door de wind,13,19,,,
+1989,f,7,gb,United Kingdom,Live Report,Why Do I Always Get It Wrong,130,2,,,
+1989,f,8,no,Norway,Britt Synnøve Johansen,Venners nærhet,30,17,,,
+1989,f,9,pt,Portugal,Da Vinci,Conquistador,39,16,,,
+1989,f,10,se,Sweden,Tommy Nilsson,En dag,110,4,,,
+1989,f,11,lu,Luxembourg,Park Café,Monsieur,8,20,,,
+1989,f,12,dk,Denmark,Birthe Kjær,Vi maler byen rød,111,3,,,
+1989,f,13,at,Austria,Thomas Forstner,Nur ein Lied,97,5,,,
+1989,f,14,fi,Finland,Anneli Saaristo,La dolce vita,76,7,,,
+1989,f,15,fr,France,Nathalie Pâque,J'ai volé la vie,60,8,,,
+1989,f,16,es,Spain,Nina,Nacida para amar,88,6,,,
+1989,f,17,cy,Cyprus,Fanny Polymeri and Yiannis Savvidakis,Apopse as vrethoume,51,11,,,
+1989,f,18,ch,Switzerland,Furbaz,Viver senza tei,47,13,,,
+1989,f,19,gr,Greece,Marianna,To diko sou asteri,56,9,,,
+1989,f,20,is,Iceland,Daníel,Það sem enginn sér,0,22,,,
+1989,f,21,de,Germany,Nino de Angelo,Flieger,46,14,,,
+1989,f,22,yu,Yugoslavia,Riva,Rock Me,137,1,,,
+1990,f,1,es,Spain,Azúcar Moreno,Bandido,96,5,,,
+1990,f,2,gr,Greece,Christos Callow,Horis skopo,11,19,,,
+1990,f,3,be,Belgium,Philippe Lafontaine,Macédomienne,46,12,,,
+1990,f,4,tr,Turkey,Kayahan,Gözlerinin Hapsindeyim,21,17,,,
+1990,f,5,nl,Netherlands,Maywood,Ik wil alles met je delen,25,15,,,
+1990,f,6,lu,Luxembourg,Céline Carzo,Quand je te rêve,38,13,,,
+1990,f,7,gb,United Kingdom,Emma,Give a Little Love Back to the World,87,6,,,
+1990,f,8,is,Iceland,Stjórnin,Eitt lag enn,124,4,,,
+1990,f,9,no,Norway,Ketil Stokkan,Brandenburger Tor,8,21,,,
+1990,f,10,il,Israel,Rita,Shara Barkhovot,16,18,,,
+1990,f,11,dk,Denmark,Lonnie Devantier,Hallo Hallo,64,8,,,
+1990,f,12,ch,Switzerland,Egon Egemann,Musik klingt in die Welt hinaus,51,11,,,
+1990,f,13,de,Germany,Chris Kempers and Daniel Kovac,Frei zu leben,60,9,,,
+1990,f,14,fr,France,Joëlle Ursull,White and Black Blues,132,2,,,
+1990,f,15,yu,Yugoslavia,Tajči,Hajde da ludujemo,81,7,,,
+1990,f,16,pt,Portugal,Nucha,Há sempre alguém,9,20,,,
+1990,f,17,ie,Ireland,Liam Reilly,Somewhere in Europe,132,2,,,
+1990,f,18,se,Sweden,Edin-Ådahl,Som en vind,24,16,,,
+1990,f,19,it,Italy,Toto Cutugno,Insieme: 1992,149,1,,,
+1990,f,20,at,Austria,Simone,Keine Mauern mehr,58,10,,,
+1990,f,21,cy,Cyprus,Anastasiou,Milas poli,36,14,,,
+1990,f,22,fi,Finland,Beat,Fri?,8,21,,,
+1991,f,1,yu,Yugoslavia,Baby Doll,Brazil,1,21,,,
+1991,f,2,is,Iceland,Stefán and Eyfi,Nína,26,15,,,
+1991,f,3,mt,Malta,Paul Giordimaina and Georgina,Could It Be,106,6,,,
+1991,f,4,gr,Greece,Sophia Vossou,Anixi,36,13,,,
+1991,f,5,ch,Switzerland,Sandra Simó,Canzone per te,118,5,,,
+1991,f,6,at,Austria,Thomas Forstner,Venedig im Regen,0,22,,,
+1991,f,7,lu,Luxembourg,Sarah Bray,Un baiser volé,29,14,,,
+1991,f,8,se,Sweden,Carola,Fångad av en stormvind,146,1,,,
+1991,f,9,fr,France,Amina,C'est le dernier qui a parlé qui a raison,146,2,,,
+1991,f,10,tr,Turkey,"Can Uğurluer, İzel Çeliköz and Reyhan Karaca",İki Dakika,44,12,,,
+1991,f,11,ie,Ireland,Kim Jackson,Could It Be That I'm in Love,47,10,,,
+1991,f,12,pt,Portugal,Dulce,Lusitana paixão,62,8,,,
+1991,f,13,dk,Denmark,Anders Frandsen,Lige der hvor hjertet slår,8,19,,,
+1991,f,14,no,Norway,Just 4 Fun,Mrs. Thompson,14,17,,,
+1991,f,15,il,Israel,Duo Datz,Kan,139,3,,,
+1991,f,16,fi,Finland,Kaija,Hullu yö,6,20,,,
+1991,f,17,de,Germany,Atlantis 2000,Dieser Traum darf niemals sterben,10,18,,,
+1991,f,18,be,Belgium,Clouseau,Geef het op,23,16,,,
+1991,f,19,es,Spain,Sergio Dalma,Bailar pegados,119,4,,,
+1991,f,20,gb,United Kingdom,Samantha Janus,A Message to Your Heart,47,10,,,
+1991,f,21,cy,Cyprus,Elena Patroklou,S.O.S.,60,9,,,
+1991,f,22,it,Italy,Peppino di Capri,Comme è ddoce 'o mare,89,7,,,
+1992,f,1,es,Spain,Serafín,Todo esto es la música,37,14,,,
+1992,f,2,be,Belgium,Morgane,Nous on veut des violons,11,20,,,
+1992,f,3,il,Israel,Dafna,Ze Rak Sport,85,6,,,
+1992,f,4,tr,Turkey,Aylin Vatankoş,Yaz Bitti,17,19,,,
+1992,f,5,gr,Greece,Cleopatra,Olou tou kosmou i elpida,94,5,,,
+1992,f,6,fr,France,Kali,Monté la riviè,73,8,,,
+1992,f,7,se,Sweden,Christer Björkman,I morgon är en annan dag,9,22,,,
+1992,f,8,pt,Portugal,Dina,Amor d'água fresca,26,17,,,
+1992,f,9,cy,Cyprus,Evridiki,Teriazoume,57,11,,,
+1992,f,10,mt,Malta,Mary Spiteri,Little Child,123,3,,,
+1992,f,11,is,Iceland,Heart 2 Heart,Nei eða já,80,7,,,
+1992,f,12,fi,Finland,Pave,Yamma Yamma,4,23,,,
+1992,f,13,ch,Switzerland,Daisy Auvray,Mister Music Man,32,15,,,
+1992,f,14,lu,Luxembourg,Marion Welter and Kontinent,Sou fräi,10,21,,,
+1992,f,15,at,Austria,Tony Wegas,Zusammen geh'n,63,10,,,
+1992,f,16,gb,United Kingdom,Michael Ball,One Step Out of Time,139,2,,,
+1992,f,17,ie,Ireland,Linda Martin,Why Me,155,1,,,
+1992,f,18,dk,Denmark,Lotte Nilsson and Kenny Lübcke,Alt det som ingen ser,47,12,,,
+1992,f,19,it,Italy,Mia Martini,Rapsodia,111,4,,,
+1992,f,20,yu,Yugoslavia,Extra Nena,Ljubim te pesmama,44,13,,,
+1992,f,21,no,Norway,Merethe Trøan,Visjoner,23,18,,,
+1992,f,22,de,Germany,Wind,Träume sind für alle da,27,16,,,
+1992,f,23,nl,Netherlands,Humphrey Campbell,Wijs me de weg,67,9,,,
+1993,f,1,it,Italy,Enrico Ruggeri,Sole d'Europa,45,12,,,
+1993,f,2,tr,Turkey,"Burak Aydos, Öztürk Baybora and Serter",Esmer Yarim,10,21,,,
+1993,f,3,de,Germany,Münchener Freiheit,Viel zu weit,18,18,,,
+1993,f,4,ch,Switzerland,Annie Cotton,"Moi, tout simplement",148,3,,,
+1993,f,5,dk,Denmark,Seebach Band,Under stjernerne på himlen,9,22,,,
+1993,f,6,gr,Greece,Katerina Garbi,"Ellada, hora tou fotos",64,9,,,
+1993,f,7,be,Belgium,Barbara,Iemand als jij,3,25,,,
+1993,f,8,mt,Malta,William Mangion,This Time,69,8,,,
+1993,f,9,is,Iceland,Inga,Þá veistu svarið,42,13,,,
+1993,f,10,at,Austria,Tony Wegas,Maria Magdalena,32,14,,,
+1993,f,11,pt,Portugal,Anabela,A cidade até ser dia,60,10,,,
+1993,f,12,fr,France,Patrick Fiori,Mama Corsica,121,4,,,
+1993,f,13,se,Sweden,Arvingarna,Eloise,89,7,,,
+1993,f,14,ie,Ireland,Niamh Kavanagh,In Your Eyes,187,1,,,
+1993,f,15,lu,Luxembourg,Modern Times,Donne-moi une chance,11,20,,,
+1993,f,16,si,Slovenia,1X Band,Tih deževen dan,9,22,,,
+1993,f,17,fi,Finland,Katri Helena,Tule luo,20,17,,,
+1993,f,18,ba,Bosnia and Herzegovina,Fazla,Sva bol svijeta,27,16,,,
+1993,f,19,gb,United Kingdom,Sonia,Better the Devil You Know,164,2,,,
+1993,f,20,nl,Netherlands,Ruth Jacott,Vrede,92,6,,,
+1993,f,21,hr,Croatia,Put,Don't Ever Cry,31,15,,,
+1993,f,22,es,Spain,Eva Santamaría,Hombres,58,11,,,
+1993,f,23,cy,Cyprus,Zymboulakis and Van Beke,Mi stamatas,17,19,,,
+1993,f,24,il,Israel,Lehakat Shiru,Shiru,4,24,,,
+1993,f,25,no,Norway,Silje Vige,Alle mine tankar,120,5,,,
+1994,f,1,se,Sweden,Marie Bergman and Roger Pontare,Stjärnorna,48,13,,,
+1994,f,2,fi,Finland,CatCat,Bye Bye Baby,11,22,,,
+1994,f,3,ie,Ireland,Paul Harrington and Charlie McGettigan,Rock 'n' Roll Kids,226,1,,,
+1994,f,4,cy,Cyprus,Evridiki,Ime anthropos ki ego,51,11,,,
+1994,f,5,is,Iceland,Sigga,Nætur,49,12,,,
+1994,f,6,gb,United Kingdom,Frances Ruffelle,We Will Be Free (Lonely Symphony),63,10,,,
+1994,f,7,hr,Croatia,Tony Cetinski,Nek' ti bude ljubav sva,27,16,,,
+1994,f,8,pt,Portugal,Sara,Chamar a música,73,8,,,
+1994,f,9,ch,Switzerland,Duilio,Sto pregando,15,19,,,
+1994,f,10,ee,Estonia,Silvi Vrait,Nagu merelaine,2,24,,,
+1994,f,11,ro,Romania,Dan Bittman,Dincolo de nori,14,21,,,
+1994,f,12,mt,Malta,Moira Stafrace and Christopher Scicluna,More than Love,97,5,,,
+1994,f,13,nl,Netherlands,Willeke Alberti,Waar is de zon,4,23,,,
+1994,f,14,de,Germany,Mekado,Wir geben 'ne Party,128,3,,,
+1994,f,15,sk,Slovakia,Martin Ďurinda and Tublatanka,Nekonečná pieseň,15,19,,,
+1994,f,16,lt,Lithuania,Ovidijus Vyšniauskas,Lopšinė mylimai,0,25,,,
+1994,f,17,no,Norway,Elisabeth Andreasson and Jan Werner Danielsen,Duett,76,6,,,
+1994,f,18,ba,Bosnia and Herzegovina,Alma and Dejan,Ostani kraj mene,39,15,,,
+1994,f,19,gr,Greece,Kostas Bigalis and the Sea Lovers,To trehandiri (Diri Diri),44,14,,,
+1994,f,20,at,Austria,Petra Frey,Für den Frieden der Welt,19,17,,,
+1994,f,21,es,Spain,Alejandro Abad,Ella no es ella,17,18,,,
+1994,f,22,hu,Hungary,Friderika,Kinek mondjam el vétkeimet?,122,4,,,
+1994,f,23,ru,Russia,Youddiph,Vechny strannik,70,9,,,
+1994,f,24,pl,Poland,Edyta Górniak,To nie ja!,166,2,,,
+1994,f,25,fr,France,Nina Morato,Je suis un vrai garçon,74,7,,,
+1995,f,1,pl,Poland,Justyna,Sama,15,18,,,
+1995,f,2,ie,Ireland,Eddie Friel,Dreamin',44,14,,,
+1995,f,3,de,Germany,Stone & Stone,Verliebt in Dich,1,23,,,
+1995,f,4,ba,Bosnia and Herzegovina,Davor Popović,Dvadeset prvi vijek,14,19,,,
+1995,f,5,no,Norway,Secret Garden,Nocturne,148,1,,,
+1995,f,6,ru,Russia,Philipp Kirkorov,Kolybelnaya dlya vulkana,17,17,,,
+1995,f,7,is,Iceland,Bo Halldórsson,Núna,31,15,,,
+1995,f,8,at,Austria,Stella Jones,Die Welt dreht sich verkehrt,67,13,,,
+1995,f,9,es,Spain,Anabel Conde,Vuelve conmigo,119,2,,,
+1995,f,10,tr,Turkey,Arzu Ece,Sev!,21,16,,,
+1995,f,11,hr,Croatia,Magazin and Lidija,Nostalgija,91,6,,,
+1995,f,12,fr,France,Nathalie Santamaria,Il me donne rendez-vous,94,4,,,
+1995,f,13,hu,Hungary,Csaba Szigeti,Új név egy régi ház falán,3,22,,,
+1995,f,14,be,Belgium,Frédéric Etherlinck,La voix est libre,8,20,,,
+1995,f,15,gb,United Kingdom,Love City Groove,Love City Groove,76,10,,,
+1995,f,16,pt,Portugal,Tó Cruz,Baunilha e chocolate,5,21,,,
+1995,f,17,cy,Cyprus,Alexandros Panayi,Sti fotia,79,9,,,
+1995,f,18,se,Sweden,Jan Johansen,Se på mej,100,3,,,
+1995,f,19,dk,Denmark,Aud Wilken,Fra Mols til Skagen,92,5,,,
+1995,f,20,si,Slovenia,Darja Švajger,Prisluhni mi,84,7,,,
+1995,f,21,il,Israel,Liora,Amen,81,8,,,
+1995,f,22,mt,Malta,Mike Spiteri,Keep Me in Mind,76,10,,,
+1995,f,23,gr,Greece,Elina Konstantopoulou,Pia prosefhi,68,12,,,
+1996,q,1,at,Austria,George Nussbaumer,Weil's dr guat got,80,6,,,true
+1996,q,2,ba,Bosnia and Herzegovina,Amila Glamočak,Za našu ljubav,29,21,,,true
+1996,q,3,be,Belgium,Lisa del Bo,Liefde is een kaartspel,45,12,,,true
+1996,q,4,ch,Switzerland,Kathy Leander,Mon cœur l'aime,67,8,,,true
+1996,q,5,cy,Cyprus,Constantinos,Mono gia mas,42,15,,,true
+1996,q,6,de,Germany,Leon,Planet of Blue,24,24,,,false
+1996,q,7,dk,Denmark,Dorthe Andersen and Martin Loft,Kun med dig,22,25,,,false
+1996,q,8,ee,Estonia,Maarja-Liis Ilus and Ivo Linna,Kaelakee hääl,106,5,,,true
+1996,q,9,es,Spain,Antonio Carbonell,"Ay, qué deseo",43,14,,,true
+1996,q,10,fi,Finland,Jasmine,Niin kaunis on taivas,26,22,,,true
+1996,q,11,fr,France,Dan Ar Braz and l'Héritage des Celtes,Diwanit bugale,55,11,,,true
+1996,q,12,gb,United Kingdom,Gina G,Ooh Aah... Just a Little Bit,153,3,,,true
+1996,q,13,gr,Greece,Marianna Efstratiou,Emis forame to himona anixiatika,45,12,,,true
+1996,q,14,hr,Croatia,Maja Blagdan,Sveta ljubav,30,19,,,true
+1996,q,15,hu,Hungary,Gjon Delhusa,Fortuna,26,22,,,false
+1996,q,16,ie,Ireland,Eimear Quinn,The Voice,198,2,,,true
+1996,q,17,il,Israel,Galit Bell,Shalom Olam,12,28,,,false
+1996,q,18,is,Iceland,Anna Mjöll,Sjúbídú,59,10,,,true
+1996,q,19,mk,North Macedonia,Kaliopi,Samo ti,14,26,,,false
+1996,q,20,mt,Malta,Miriam Christine,In a Woman's Heart,138,4,,,true
+1996,q,21,nl,Netherlands,Maxine and Franklin Brown,De eerste keer,63,9,,,true
+1996,q,22,pl,Poland,Kasia Kowalska,Chcę znać swój grzech,42,15,,,true
+1996,q,23,pt,Portugal,Lúcia Moniz,O meu coração não tem cor,32,18,,,true
+1996,q,24,ro,Romania,Monica Anghel and Sincron,Rugă pentru pacea lumii,11,29,,,false
+1996,q,25,ru,Russia,Andrey Kosinskiy,Ya eto ya,14,26,,,false
+1996,q,26,se,Sweden,One More Time,Den vilda,227,1,,,true
+1996,q,27,si,Slovenia,Regina,Dan najlepših sanj,30,19,,,true
+1996,q,28,sk,Slovakia,Marcel Palonder,Kým nás máš,38,17,,,true
+1996,q,29,tr,Turkey,Şebnem Paker,Beşinci Mevsim,69,7,,,true
+1996,f,1,tr,Turkey,Şebnem Paker,Beşinci Mevsim,57,12,,,
+1996,f,2,gb,United Kingdom,Gina G,Ooh Aah... Just a Little Bit,77,8,,,
+1996,f,3,es,Spain,Antonio Carbonell,"Ay, qué deseo",17,20,,,
+1996,f,4,pt,Portugal,Lúcia Moniz,O meu coração não tem cor,92,6,,,
+1996,f,5,cy,Cyprus,Constantinos,Mono gia mas,72,9,,,
+1996,f,6,mt,Malta,Miriam Christine,In a Woman's Heart,68,10,,,
+1996,f,7,hr,Croatia,Maja Blagdan,Sveta ljubav,98,4,,,
+1996,f,8,at,Austria,George Nussbaumer,Weil's dr guat got,68,10,,,
+1996,f,9,ch,Switzerland,Kathy Leander,Mon cœur l'aime,22,16,,,
+1996,f,10,gr,Greece,Marianna Efstratiou,Emis forame to himona anixiatika,36,14,,,
+1996,f,11,ee,Estonia,Maarja-Liis Ilus and Ivo Linna,Kaelakee hääl,94,5,,,
+1996,f,12,no,Norway,Elisabeth Andreassen,I evighet,114,2,,,
+1996,f,13,fr,France,Dan Ar Braz and l'Héritage des Celtes,Diwanit bugale,18,19,,,
+1996,f,14,si,Slovenia,Regina,Dan najlepših sanj,16,21,,,
+1996,f,15,nl,Netherlands,Maxine and Franklin Brown,De eerste keer,78,7,,,
+1996,f,16,be,Belgium,Lisa del Bo,Liefde is een kaartspel,22,16,,,
+1996,f,17,ie,Ireland,Eimear Quinn,The Voice,162,1,,,
+1996,f,18,fi,Finland,Jasmine,Niin kaunis on taivas,9,23,,,
+1996,f,19,is,Iceland,Anna Mjöll,Sjúbídú,51,13,,,
+1996,f,20,pl,Poland,Kasia Kowalska,Chcę znać swój grzech,31,15,,,
+1996,f,21,ba,Bosnia and Herzegovina,Amila Glamočak,Za našu ljubav,13,22,,,
+1996,f,22,sk,Slovakia,Marcel Palonder,Kým nás máš,19,18,,,
+1996,f,23,se,Sweden,One More Time,Den vilda,100,3,,,
+1997,f,1,cy,Cyprus,Hara and Andreas Konstantinou,Mana mou,98,5,,,
+1997,f,2,tr,Turkey,Şebnem Paker and Grup Ethnic,Dinle,121,3,,,
+1997,f,3,no,Norway,Tor Endresen,San Francisco,0,24,,,
+1997,f,4,at,Austria,Bettina Soriat,One Step,12,21,,,
+1997,f,5,ie,Ireland,Marc Roberts,Mysterious Woman,157,2,,,
+1997,f,6,si,Slovenia,Tanja Ribič,Zbudi se,60,10,,,
+1997,f,7,ch,Switzerland,Barbara Berta,Dentro di me,5,22,,,
+1997,f,8,nl,Netherlands,Mrs. Einstein,Niemand heeft nog tijd,5,22,,,
+1997,f,9,it,Italy,Jalisse,Fiumi di parole,114,4,,,
+1997,f,10,es,Spain,Marcos Llunas,Sin rencor,96,6,,,
+1997,f,11,de,Germany,Bianca Shomburg,Zeit,22,18,,,
+1997,f,12,pl,Poland,Anna Maria Jopek,Ale jestem,54,11,,,
+1997,f,13,ee,Estonia,Maarja,Keelatud maa,82,8,,,
+1997,f,14,ba,Bosnia and Herzegovina,Alma Čardžić,Goodbye,22,18,,,
+1997,f,15,pt,Portugal,Célia Lawson,Antes do adeus,0,24,,,
+1997,f,16,se,Sweden,Blond,Bara hon älskar mig,36,14,,,
+1997,f,17,gr,Greece,Marianna Zorba,Horepse,39,12,,,
+1997,f,18,mt,Malta,Debbie Scerri,Let Me Fly,66,9,,,
+1997,f,19,hu,Hungary,V.I.P.,"Miért kell, hogy elmenj?",39,12,,,
+1997,f,20,ru,Russia,Alla Pugacheva,Primadonna,33,15,,,
+1997,f,21,dk,Denmark,Kølig Kaj,Stemmen i mit liv,25,16,,,
+1997,f,22,fr,France,Fanny,Sentiments songes,95,7,,,
+1997,f,23,hr,Croatia,E.N.I.,Probudi me,24,17,,,
+1997,f,24,gb,United Kingdom,Katrina and the Waves,Love Shine a Light,227,1,,,
+1997,f,25,is,Iceland,Paul Oscar,Minn hinsti dans,18,20,,,
+1998,f,1,hr,Croatia,Danijela,Neka mi ne svane,131,5,,,
+1998,f,2,gr,Greece,Thalassa,Mia krifi evaisthisia,12,20,,,
+1998,f,3,fr,France,Marie Line,Où aller,3,24,,,
+1998,f,4,es,Spain,Mikel Herzog,¿Qué voy a hacer sin ti?,21,16,,,
+1998,f,5,ch,Switzerland,Gunvor,Lass ihn,0,25,,,
+1998,f,6,sk,Slovakia,Katarína Hasprová,Modlitba,8,21,,,
+1998,f,7,pl,Poland,Sixteen,To takie proste,19,17,,,
+1998,f,8,il,Israel,Dana International,Diva,172,1,,,
+1998,f,9,de,Germany,Guildo Horn,Guildo hat euch lieb,86,7,,,
+1998,f,10,mt,Malta,Chiara,The One That I Love,165,3,,,
+1998,f,11,hu,Hungary,Charlie,A holnap már nem lesz szomorú,4,23,,,
+1998,f,12,si,Slovenia,Vili Resnik,Naj bogovi slišijo,17,18,,,
+1998,f,13,ie,Ireland,Dawn Martin,Is Always Over Now,64,9,,,
+1998,f,14,pt,Portugal,Alma Lusa,Se eu te pudesse abraçar,36,12,,,
+1998,f,15,ro,Romania,Mălina Olinescu,Eu cred,6,22,,,
+1998,f,16,gb,United Kingdom,Imaani,Where Are You?,166,2,,,
+1998,f,17,cy,Cyprus,Michael Hajiyanni,Genesis,37,11,,,
+1998,f,18,nl,Netherlands,Edsilia,Hemel en aarde,150,4,,,
+1998,f,19,se,Sweden,Jill Johnson,Kärleken är,53,10,,,
+1998,f,20,be,Belgium,Mélanie Cohl,Dis oui,122,6,,,
+1998,f,21,fi,Finland,Edea,Aava,22,15,,,
+1998,f,22,no,Norway,Lars A. Fredriksen,Alltid sommer,79,8,,,
+1998,f,23,ee,Estonia,Koit Toome,Mere lapsed,36,12,,,
+1998,f,24,tr,Turkey,Tüzmen,Unutamazsın,25,14,,,
+1998,f,25,mk,North Macedonia,Vlado Janevski,"Ne zori, zoro",16,19,,,
+1999,f,1,lt,Lithuania,Aistė,Strazdas,13,20,,,
+1999,f,2,be,Belgium,Vanessa Chinitor,Like the Wind,38,12,,,
+1999,f,3,es,Spain,Lydia,No quiero escuchar,1,23,,,
+1999,f,4,hr,Croatia,Doris,Marija Magdalena,118,4,,,
+1999,f,5,gb,United Kingdom,Precious,Say It Again,38,12,,,
+1999,f,6,si,Slovenia,Darja Švajger,For a Thousand Years,50,11,,,
+1999,f,7,tr,Turkey,Tuba Önal and Grup Mistik,Dön Artık,21,16,,,
+1999,f,8,no,Norway,Van Eijk,Living My Life Without You,35,14,,,
+1999,f,9,dk,Denmark,Trine Jepsen and Michael Teschl,This Time I Mean It,71,8,,,
+1999,f,10,fr,France,Nayah,Je veux donner ma voix,14,19,,,
+1999,f,11,nl,Netherlands,Marlayne,One Good Reason,71,8,,,
+1999,f,12,pl,Poland,Mietek Szcześniak,Przytul mnie mocno,17,18,,,
+1999,f,13,is,Iceland,Selma,All Out of Luck,146,2,,,
+1999,f,14,cy,Cyprus,Marlain,Tha'ne erotas,2,22,,,
+1999,f,15,se,Sweden,Charlotte Nilsson,Take Me to Your Heaven,163,1,,,
+1999,f,16,pt,Portugal,Rui Bandeira,Como tudo começou,12,21,,,
+1999,f,17,ie,Ireland,The Mullans,When You Need Me,18,17,,,
+1999,f,18,at,Austria,Bobbie Singer,Reflection,65,10,,,
+1999,f,19,il,Israel,Eden,Happy Birthday,93,5,,,
+1999,f,20,mt,Malta,Times Three,Believe 'n Peace,32,15,,,
+1999,f,21,de,Germany,Sürpriz,Journey to Jerusalem – Kudüs'e Seyahat,140,3,,,
+1999,f,22,ba,Bosnia and Herzegovina,Dino and Béatrice,Putnici,86,7,,,
+1999,f,23,ee,Estonia,Evelin Samuel and Camille,Diamond of Night,90,6,,,
+2000,f,1,il,Israel,PingPong,Sameach,7,22,,,
+2000,f,2,nl,Netherlands,Linda,No Goodbyes,40,13,,,
+2000,f,3,gb,United Kingdom,Nicki French,Don't Play That Song Again,28,16,,,
+2000,f,4,ee,Estonia,Ines,Once in a Lifetime,98,4,,,
+2000,f,5,fr,France,Sofia Mestari,On aura le ciel,5,23,,,
+2000,f,6,ro,Romania,Taxi,The Moon,25,17,,,
+2000,f,7,mt,Malta,Claudette Pace,Desire,73,8,,,
+2000,f,8,no,Norway,Charmed,My Heart Goes Boom,57,11,,,
+2000,f,9,ru,Russia,Alsou,Solo,155,2,,,
+2000,f,10,be,Belgium,Nathalie Sorce,Envie de vivre,2,24,,,
+2000,f,11,cy,Cyprus,Voice,Nomiza,8,21,,,
+2000,f,12,is,Iceland,August and Telma,Tell Me!,45,12,,,
+2000,f,13,es,Spain,Serafín Zubiri,Colgado de un sueño,18,18,,,
+2000,f,14,dk,Denmark,Olsen Brothers,Fly on the Wings of Love,195,1,,,
+2000,f,15,de,Germany,Stefan Raab,Wadde hadde dudde da?,96,5,,,
+2000,f,16,ch,Switzerland,Jane Bogaert,La vita cos'è?,14,20,,,
+2000,f,17,hr,Croatia,Goran Karan,Kad zaspu anđeli,70,9,,,
+2000,f,18,se,Sweden,Roger Pontare,When Spirits Are Calling My Name,88,7,,,
+2000,f,19,mk,North Macedonia,XXL,100% te ljubam,29,15,,,
+2000,f,20,fi,Finland,Nina Åström,A Little Bit,18,18,,,
+2000,f,21,lv,Latvia,Brainstorm,My Star,136,3,,,
+2000,f,22,tr,Turkey,Pınar and the SOS,Yorgunum Anla,59,10,,,
+2000,f,23,ie,Ireland,Eamonn Toal,Millennium of Love,92,6,,,
+2000,f,24,at,Austria,The Rounder Girls,All to You,34,14,,,
+2001,f,1,nl,Netherlands,Michelle,Out on My Own,16,18,,,
+2001,f,2,is,Iceland,Two Tricky,Angel,3,22,,,
+2001,f,3,ba,Bosnia and Herzegovina,Nino,Hano,29,14,,,
+2001,f,4,no,Norway,Haldor Lægreid,On My Own,3,22,,,
+2001,f,5,il,Israel,Tal Sondak,Ein Davar,25,16,,,
+2001,f,6,ru,Russia,Mumiy Troll,Lady Alpine Blue,37,12,,,
+2001,f,7,se,Sweden,Friends,Listen to Your Heartbeat,100,5,,,
+2001,f,8,lt,Lithuania,Skamp,You Got Style,35,13,,,
+2001,f,9,lv,Latvia,Arnis Mednis,Too Much,16,18,,,
+2001,f,10,hr,Croatia,Vanna,Strings of My Heart,42,10,,,
+2001,f,11,pt,Portugal,MTM,Só sei ser feliz assim,18,17,,,
+2001,f,12,ie,Ireland,Gary O'Shaughnessy,Without Your Love,6,21,,,
+2001,f,13,es,Spain,David Civera,Dile que la quiero,76,6,,,
+2001,f,14,fr,France,Natasha St-Pier,Je n'ai que mon âme,142,4,,,
+2001,f,15,tr,Turkey,Sedat Yüce,Sevgiliye Son,41,11,,,
+2001,f,16,gb,United Kingdom,Lindsay Dracass,No Dream Impossible,28,15,,,
+2001,f,17,si,Slovenia,Nuša Derenda,Energy,70,7,,,
+2001,f,18,pl,Poland,Piasek,2 Long,11,20,,,
+2001,f,19,de,Germany,Michelle,Wer Liebe lebt,66,8,,,
+2001,f,20,ee,Estonia,"Tanel Padar, Dave Benton and 2XL",Everybody,198,1,,,
+2001,f,21,mt,Malta,Fabrizio Faniello,Another Summer Night,48,9,,,
+2001,f,22,gr,Greece,Antique,Die for You,147,3,,,
+2001,f,23,dk,Denmark,Rollo & King,Never Ever Let You Go,177,2,,,
+2002,f,1,cy,Cyprus,One,Gimme,85,6,,,
+2002,f,2,gb,United Kingdom,Jessica Garlick,Come Back,111,3,,,
+2002,f,3,at,Austria,Manuel Ortega,Say a Word,26,18,,,
+2002,f,4,gr,Greece,Michalis Rakintzis,S.A.G.A.P.O.,27,17,,,
+2002,f,5,es,Spain,Rosa,Europe's Living a Celebration,81,7,,,
+2002,f,6,hr,Croatia,Vesna Pisarović,Everything I Want,44,11,,,
+2002,f,7,ru,Russia,Prime Minister,Northern Girl,55,10,,,
+2002,f,8,ee,Estonia,Sahlene,Runaway,111,3,,,
+2002,f,9,mk,North Macedonia,Karolina,Od nas zavisi,25,19,,,
+2002,f,10,il,Israel,Sarit Hadad,Light a Candle,37,12,,,
+2002,f,11,ch,Switzerland,Francine Jordi,Dans le jardin de mon âme,15,22,,,
+2002,f,12,se,Sweden,Afro-dite,Never Let It Go,72,8,,,
+2002,f,13,fi,Finland,Laura,Addicted to You,24,20,,,
+2002,f,14,dk,Denmark,Malene,Tell Me Who You Are,7,24,,,
+2002,f,15,ba,Bosnia and Herzegovina,Maja,Na jastuku za dvoje,33,13,,,
+2002,f,16,be,Belgium,Sergio and the Ladies,Sister,33,13,,,
+2002,f,17,fr,France,Sandrine François,Il faut du temps,104,5,,,
+2002,f,18,de,Germany,Corinna May,I Can't Live Without Music,17,21,,,
+2002,f,19,tr,Turkey,Buket Bengisu and Group Safir,Leylaklar Soldu Kalbinde,29,16,,,
+2002,f,20,mt,Malta,Ira Losco,7th Wonder,164,2,,,
+2002,f,21,ro,Romania,Monica Anghel and Marcel Pavel,Tell Me Why,71,9,,,
+2002,f,22,si,Slovenia,Sestre,Samo ljubezen,33,13,,,
+2002,f,23,lv,Latvia,Marie N,I Wanna,176,1,,,
+2002,f,24,lt,Lithuania,Aivaras,Happy You,12,23,,,
+2003,f,1,is,Iceland,Birgitta,Open Your Heart,81,8,,,
+2003,f,2,at,Austria,Alf Poier,Weil der Mensch zählt,101,6,,,
+2003,f,3,ie,Ireland,Mickey Harte,We've Got the World,53,11,,,
+2003,f,4,tr,Turkey,Sertab Erener,Everyway That I Can,167,1,,,
+2003,f,5,mt,Malta,Lynn Chircop,To Dream Again,4,25,,,
+2003,f,6,ba,Bosnia and Herzegovina,Mija Martina,Ne brini,27,16,,,
+2003,f,7,pt,Portugal,Rita Guerra,Deixa-me sonhar,13,22,,,
+2003,f,8,hr,Croatia,Claudia Beni,Više nisam tvoja,29,15,,,
+2003,f,9,cy,Cyprus,Stelios Constantas,Feeling Alive,15,20,,,
+2003,f,10,de,Germany,Lou,Let's Get Happy,53,11,,,
+2003,f,11,ru,Russia,t.A.T.u.,"Ne ver', ne boisia",164,3,,,
+2003,f,12,es,Spain,Beth,Dime,81,8,,,
+2003,f,13,il,Israel,Lior Narkis,Words for Love,17,19,,,
+2003,f,14,nl,Netherlands,Esther Hart,One More Night,45,13,,,
+2003,f,15,gb,United Kingdom,Jemini,Cry Baby,0,26,,,
+2003,f,16,ua,Ukraine,Olexandr,Hasta la vista,30,14,,,
+2003,f,17,gr,Greece,Mando,Never Let You Go,25,17,,,
+2003,f,18,no,Norway,Jostein Hasselgård,I'm Not Afraid to Move On,123,4,,,
+2003,f,19,fr,France,Louisa Baïleche,Monts et merveilles,19,18,,,
+2003,f,20,pl,Poland,Ich Troje,Keine Grenzen – Żadnych granic,90,7,,,
+2003,f,21,lv,Latvia,F.L.Y.,Hello from Mars,5,24,,,
+2003,f,22,be,Belgium,Urban Trad,Sanomi,165,2,,,
+2003,f,23,ee,Estonia,Ruffus,Eighties Coming Back,14,21,,,
+2003,f,24,ro,Romania,Nicola,Don't Break My Heart,73,10,,,
+2003,f,25,se,Sweden,Fame,Give Me Your Love,107,5,,,
+2003,f,26,si,Slovenia,Karmen,Nanana,7,23,,,
+2004,sf,1,fi,Finland,Jari Sillanpää,Takes 2 to Tango,51,14,,,false
+2004,sf,2,by,Belarus,Aleksandra and Konstantin,My Galileo,10,19,,,false
+2004,sf,3,ch,Switzerland,Piero and the MusicStars,Celebrate,0,22,,,false
+2004,sf,4,lv,Latvia,Fomins and Kleins,Dziesma par laimi,23,17,,,false
+2004,sf,5,il,Israel,David D'Or,Leha'amin,57,11,,,false
+2004,sf,6,ad,Andorra,Marta Roure,Jugarem a estimar-nos,12,18,,,false
+2004,sf,7,pt,Portugal,Sofia Vitória,Foi magia,38,15,,,false
+2004,sf,8,mt,Malta,Julie and Ludwig,On Again... Off Again,74,8,,,true
+2004,sf,9,mc,Monaco,Maryon,Notre planète,10,19,,,false
+2004,sf,10,gr,Greece,Sakis Rouvas,Shake It,238,3,,,true
+2004,sf,11,ua,Ukraine,Ruslana,Wild Dances,256,2,,,true
+2004,sf,12,lt,Lithuania,Linas and Simona,What's Happened to Your Love,26,16,,,false
+2004,sf,13,al,Albania,Anjeza Shahini,The Image of You,167,4,,,true
+2004,sf,14,cy,Cyprus,Lisa Andreas,Stronger Every Minute,149,5,,,true
+2004,sf,15,mk,North Macedonia,Toše Proeski,Life,71,10,,,true
+2004,sf,16,si,Slovenia,Platin,Stay Forever,5,21,,,false
+2004,sf,17,ee,Estonia,Neiokõsõ,Tii,57,11,,,false
+2004,sf,18,hr,Croatia,Ivan Mikulić,You Are the Only One,72,9,,,true
+2004,sf,19,dk,Denmark,Tomas Thordarson,Shame on You,56,13,,,false
+2004,sf,20,cs,Serbia and Montenegro,Željko Joksimović and Ad-Hoc Orchestra,Lane moje,263,1,,,true
+2004,sf,21,ba,Bosnia and Herzegovina,Deen,In the Disco,133,7,,,true
+2004,sf,22,nl,Netherlands,Re-union,Without You,146,6,,,true
+2004,f,1,es,Spain,Ramón,Para llenarme de ti,87,10,,,
+2004,f,2,at,Austria,Tie Break,Du bist,9,21,,,
+2004,f,3,no,Norway,Knut Anders Sørum,High,3,24,,,
+2004,f,4,fr,France,Jonatan Cerrada,À chaque pas,40,15,,,
+2004,f,5,cs,Serbia and Montenegro,Željko Joksimović and Ad-Hoc Orchestra,Lane moje,263,2,,,
+2004,f,6,mt,Malta,Julie and Ludwig,On Again... Off Again,50,12,,,
+2004,f,7,nl,Netherlands,Re-union,Without You,11,20,,,
+2004,f,8,de,Germany,Max,Can't Wait Until Tonight,93,8,,,
+2004,f,9,al,Albania,Anjeza Shahini,The Image of You,106,7,,,
+2004,f,10,ua,Ukraine,Ruslana,Wild Dances,280,1,,,
+2004,f,11,hr,Croatia,Ivan Mikulić,You Are the Only One,50,12,,,
+2004,f,12,ba,Bosnia and Herzegovina,Deen,In the Disco,91,9,,,
+2004,f,13,be,Belgium,Xandee,1 Life,7,22,,,
+2004,f,14,ru,Russia,Julia Savicheva,Believe Me,67,11,,,
+2004,f,15,mk,North Macedonia,Toše Proeski,Life,47,14,,,
+2004,f,16,gr,Greece,Sakis Rouvas,Shake It,252,3,,,
+2004,f,17,is,Iceland,Jónsi,Heaven,16,19,,,
+2004,f,18,ie,Ireland,Chris Doran,If My World Stopped Turning,7,22,,,
+2004,f,19,pl,Poland,Blue Café,Love Song,27,17,,,
+2004,f,20,gb,United Kingdom,James Fox,Hold On to Our Love,29,16,,,
+2004,f,21,cy,Cyprus,Lisa Andreas,Stronger Every Minute,170,5,,,
+2004,f,22,tr,Turkey,Athena,For Real,195,4,,,
+2004,f,23,ro,Romania,Sanda,I Admit,18,18,,,
+2004,f,24,se,Sweden,Lena Philipsson,It Hurts,170,5,,,
+2005,sf,1,at,Austria,Global.Kryner,Y así,30,21,,,false
+2005,sf,2,lt,Lithuania,Laura and the Lovers,Little by Little,17,25,,,false
+2005,sf,3,pt,Portugal,2B,Amar,51,17,,,false
+2005,sf,4,md,Moldova,Zdob și Zdub,Boonika bate doba,207,2,,,true
+2005,sf,5,lv,Latvia,Walters and Kazha,The War Is Not Over,85,10,,,true
+2005,sf,6,mc,Monaco,Lise Darly,Tout de moi,22,24,,,false
+2005,sf,7,il,Israel,Shiri Maimon,HaSheket SheNish'ar,158,7,,,true
+2005,sf,8,by,Belarus,Angelica Agurbash,Love Me Tonight,67,13,,,false
+2005,sf,9,nl,Netherlands,Glennis Grace,My Impossible Dream,53,14,,,false
+2005,sf,10,is,Iceland,Selma,If I Had Your Love,52,16,,,false
+2005,sf,11,be,Belgium,Nuno Resende,Le Grand Soir,29,22,,,false
+2005,sf,12,ee,Estonia,Suntribe,Let's Get Loud,31,20,,,false
+2005,sf,13,no,Norway,Wig Wam,In My Dreams,164,6,,,true
+2005,sf,14,ro,Romania,Luminița Anghel and Sistem,Let Me Try,235,1,,,true
+2005,sf,15,hu,Hungary,Nox,"Forogj, világ",167,5,,,true
+2005,sf,16,fi,Finland,Geir Rönning,Why,50,18,,,false
+2005,sf,17,mk,North Macedonia,Martin Vučić,Make My Day,97,9,,,true
+2005,sf,18,ad,Andorra,Marian van de Wal,La mirada interior,27,23,,,false
+2005,sf,19,ch,Switzerland,Vanilla Ninja,Cool Vibes,114,8,,,true
+2005,sf,20,hr,Croatia,Boris Novković feat. Lado members,Vukovi umiru sami,169,4,,,true
+2005,sf,21,bg,Bulgaria,Kaffe,Lorraine,49,19,,,false
+2005,sf,22,ie,Ireland,Donna and Joe,Love?,53,14,,,false
+2005,sf,23,si,Slovenia,Omar Naber,Stop,69,12,,,false
+2005,sf,24,dk,Denmark,Jakob Sveistrup,Talking to You,185,3,,,true
+2005,sf,25,pl,Poland,Ivan and Delfin,Czarna dziewczyna,81,11,,,false
+2005,f,1,hu,Hungary,Nox,"Forogj, világ",97,12,,,
+2005,f,2,gb,United Kingdom,Javine,Touch My Fire,18,22,,,
+2005,f,3,mt,Malta,Chiara,Angel,192,2,,,
+2005,f,4,ro,Romania,Luminița Anghel and Sistem,Let Me Try,158,3,,,
+2005,f,5,no,Norway,Wig Wam,In My Dreams,125,9,,,
+2005,f,6,tr,Turkey,Gülseren,Rimi Rimi Ley,92,13,,,
+2005,f,7,md,Moldova,Zdob și Zdub,Boonika bate doba,148,6,,,
+2005,f,8,al,Albania,Ledina Çelo,Tomorrow I Go,53,16,,,
+2005,f,9,cy,Cyprus,Constantinos Christoforou,Ela Ela,46,18,,,
+2005,f,10,es,Spain,Son de Sol,Brujería,28,21,,,
+2005,f,11,il,Israel,Shiri Maimon,HaSheket SheNish'ar,154,4,,,
+2005,f,12,cs,Serbia and Montenegro,No Name,Zauvijek moja,137,7,,,
+2005,f,13,dk,Denmark,Jakob Sveistrup,Talking to You,125,9,,,
+2005,f,14,se,Sweden,Martin Stenmarck,Las Vegas,30,19,,,
+2005,f,15,mk,North Macedonia,Martin Vučić,Make My Day,52,17,,,
+2005,f,16,ua,Ukraine,GreenJolly,Razom nas bahato,30,19,,,
+2005,f,17,de,Germany,Gracia,Run & Hide,4,24,,,
+2005,f,18,hr,Croatia,Boris Novković feat. Lado members,Vukovi umiru sami,115,11,,,
+2005,f,19,gr,Greece,Helena Paparizou,My Number One,230,1,,,
+2005,f,20,ru,Russia,Natalia Podolskaya,Nobody Hurt No One,57,15,,,
+2005,f,21,ba,Bosnia and Herzegovina,Feminnem,Call Me,79,14,,,
+2005,f,22,ch,Switzerland,Vanilla Ninja,Cool Vibes,128,8,,,
+2005,f,23,lv,Latvia,Walters and Kazha,The War Is Not Over,153,5,,,
+2005,f,24,fr,France,Ortal,Chacun pense à soi,11,23,,,
+2006,sf,1,am,Armenia,André,Without Your Love,150,6,,,true
+2006,sf,2,bg,Bulgaria,Mariana Popova,Let Me Cry,36,17,,,false
+2006,sf,3,si,Slovenia,Anžej Dežan,Mr Nobody,49,16,,,false
+2006,sf,4,ad,Andorra,Jenny,Sense tu,8,23,,,false
+2006,sf,5,by,Belarus,Polina Smolova,Mum,10,22,,,false
+2006,sf,6,al,Albania,Luiz Ejlli,Zjarr e ftohtë,58,14,,,false
+2006,sf,7,be,Belgium,Kate Ryan,Je t'adore,69,12,,,false
+2006,sf,8,ie,Ireland,Brian Kennedy,Every Song Is a Cry for Love,79,9,,,true
+2006,sf,9,cy,Cyprus,Annet Artani,Why Angels Cry,57,15,,,false
+2006,sf,10,mc,Monaco,Séverine Ferrer,La Coco-Dance,14,21,,,false
+2006,sf,11,mk,North Macedonia,Elena Risteska,Ninanajna,76,10,,,true
+2006,sf,12,pl,Poland,Ich Troje,Follow My Heart,70,11,,,false
+2006,sf,13,ru,Russia,Dima Bilan,Never Let You Go,217,3,,,true
+2006,sf,14,tr,Turkey,Sibel Tüzün,Süper Star,91,8,,,true
+2006,sf,15,ua,Ukraine,Tina Karol,Show Me Your Love,146,7,,,true
+2006,sf,16,fi,Finland,Lordi,Hard Rock Hallelujah,292,1,,,true
+2006,sf,17,nl,Netherlands,Treble,Amambanda,22,20,,,false
+2006,sf,18,lt,Lithuania,LT United,We Are the Winners,163,5,,,true
+2006,sf,19,pt,Portugal,Nonstop,Coisas de nada,26,19,,,false
+2006,sf,20,se,Sweden,Carola,Invincible,214,4,,,true
+2006,sf,21,ee,Estonia,Sandra,Through My Window,28,18,,,false
+2006,sf,22,ba,Bosnia and Herzegovina,Hari Mata Hari,Lejla,267,2,,,true
+2006,sf,23,is,Iceland,Silvía Night,Congratulations,62,13,,,false
+2006,f,1,ch,Switzerland,six4one,If We All Give a Little,30,16,,,
+2006,f,2,md,Moldova,Arsenium feat. Natalia Gordienko and Connect-R,Loca,22,20,,,
+2006,f,3,il,Israel,Eddie Butler,Together We Are One,4,23,,,
+2006,f,4,lv,Latvia,Vocal Group Cosmos,I Hear Your Heart,30,16,,,
+2006,f,5,no,Norway,Christine Guldbrandsen,Alvedansen,36,14,,,
+2006,f,6,es,Spain,Las Ketchup,Bloody Mary,18,21,,,
+2006,f,7,mt,Malta,Fabrizio Faniello,I Do,1,24,,,
+2006,f,8,de,Germany,Texas Lightning,No No Never,36,14,,,
+2006,f,9,dk,Denmark,Sidsel Ben Semmane,Twist of Love,26,18,,,
+2006,f,10,ru,Russia,Dima Bilan,Never Let You Go,248,2,,,
+2006,f,11,mk,North Macedonia,Elena Risteska,Ninanajna,56,12,,,
+2006,f,12,ro,Romania,Mihai Trăistariu,Tornerò,172,4,,,
+2006,f,13,ba,Bosnia and Herzegovina,Hari Mata Hari,Lejla,229,3,,,
+2006,f,14,lt,Lithuania,LT United,We Are the Winners,162,6,,,
+2006,f,15,gb,United Kingdom,Daz Sampson,Teenage Life,25,19,,,
+2006,f,16,gr,Greece,Anna Vissi,Everything,128,9,,,
+2006,f,17,fi,Finland,Lordi,Hard Rock Hallelujah,292,1,,,
+2006,f,18,ua,Ukraine,Tina Karol,Show Me Your Love,145,7,,,
+2006,f,19,fr,France,Virginie Pouchain,Il était temps,5,22,,,
+2006,f,20,hr,Croatia,Severina,Moja štikla,56,12,,,
+2006,f,21,ie,Ireland,Brian Kennedy,Every Song Is a Cry for Love,93,10,,,
+2006,f,22,se,Sweden,Carola,Invincible,170,5,,,
+2006,f,23,tr,Turkey,Sibel Tüzün,Süper Star,91,11,,,
+2006,f,24,am,Armenia,André,Without Your Love,129,8,,,
+2007,sf,1,bg,Bulgaria,Elitsa Todorova and Stoyan Yankoulov,Water,146,6,,,true
+2007,sf,2,il,Israel,Teapacks,Push the Button,17,24,,,false
+2007,sf,3,cy,Cyprus,Evridiki,"Comme ci, comme ça",65,15,,,false
+2007,sf,4,by,Belarus,Koldun,Work Your Magic,176,4,,,true
+2007,sf,5,is,Iceland,Eiríkur Hauksson,Valentine Lost,77,13,,,false
+2007,sf,6,ge,Georgia,Sopho,Visionary Dream,123,8,,,true
+2007,sf,7,me,Montenegro,Stevan Faddy,"'Ajde, kroči",33,22,,,false
+2007,sf,8,ch,Switzerland,DJ BoBo,Vampires Are Alive,40,20,,,false
+2007,sf,9,md,Moldova,Natalia Barbu,Fight,91,10,,,true
+2007,sf,10,nl,Netherlands,Edsilia Rombley,On Top of the World,38,21,,,false
+2007,sf,11,al,Albania,Frederik Ndoci,Hear My Plea,49,17,,,false
+2007,sf,12,dk,Denmark,DQ,Drama Queen,45,19,,,false
+2007,sf,13,hr,Croatia,Dragonfly feat. Dado Topić,Vjerujem u ljubav,54,16,,,false
+2007,sf,14,pl,Poland,The Jet Set,Time to Party,75,14,,,false
+2007,sf,15,rs,Serbia,Marija Šerifović,Molitva,298,1,,,true
+2007,sf,16,cz,Czechia,Kabát,Malá dáma,1,28,,,false
+2007,sf,17,pt,Portugal,Sabrina,Dança comigo,88,11,,,false
+2007,sf,18,mk,North Macedonia,Karolina,Mojot svet,97,9,,,true
+2007,sf,19,no,Norway,Guri Schanke,Ven a bailar conmigo,48,18,,,false
+2007,sf,20,mt,Malta,Olivia Lewis,Vertigo,15,25,,,false
+2007,sf,21,ad,Andorra,Anonymous,Salvem el món,80,12,,,false
+2007,sf,22,hu,Hungary,Magdi Rúzsa,Unsubstantial Blues,224,2,,,true
+2007,sf,23,ee,Estonia,Gerli Padar,Partners in Crime,33,22,,,false
+2007,sf,24,be,Belgium,The KMG's,LovePower,14,26,,,false
+2007,sf,25,si,Slovenia,Alenka Gotar,Cvet z juga,140,7,,,true
+2007,sf,26,tr,Turkey,Kenan Doğulu,Shake It Up Şekerim,197,3,,,true
+2007,sf,27,at,Austria,Eric Papilaya,Get a Life – Get Alive,4,27,,,false
+2007,sf,28,lv,Latvia,Bonaparti.lv,Questa notte,168,5,,,true
+2007,f,1,ba,Bosnia and Herzegovina,Marija Šestić,Rijeka bez imena,106,11,,,
+2007,f,2,es,Spain,D'Nash,I Love You Mi Vida,43,20,,,
+2007,f,3,by,Belarus,Koldun,Work Your Magic,145,6,,,
+2007,f,4,ie,Ireland,Dervish,They Can't Stop the Spring,5,24,,,
+2007,f,5,fi,Finland,Hanna Pakarinen,Leave Me Alone,53,17,,,
+2007,f,6,mk,North Macedonia,Karolina,Mojot svet,73,14,,,
+2007,f,7,si,Slovenia,Alenka Gotar,Cvet z juga,66,15,,,
+2007,f,8,hu,Hungary,Magdi Rúzsa,Unsubstantial Blues,128,9,,,
+2007,f,9,lt,Lithuania,4Fun,Love or Leave,28,21,,,
+2007,f,10,gr,Greece,Sarbel,Yassou Maria,139,7,,,
+2007,f,11,ge,Georgia,Sopho,Visionary Dream,97,12,,,
+2007,f,12,se,Sweden,The Ark,The Worrying Kind,51,18,,,
+2007,f,13,fr,France,Les Fatals Picards,L'Amour à la française,19,22,,,
+2007,f,14,lv,Latvia,Bonaparti.lv,Questa notte,54,16,,,
+2007,f,15,ru,Russia,Serebro,Song #1,207,3,,,
+2007,f,16,de,Germany,Roger Cicero,Frauen regier'n die Welt,49,19,,,
+2007,f,17,rs,Serbia,Marija Šerifović,Molitva,268,1,,,
+2007,f,18,ua,Ukraine,Verka Serduchka,Dancing Lasha Tumbai,235,2,,,
+2007,f,19,gb,United Kingdom,Scooch,Flying the Flag (For You),19,22,,,
+2007,f,20,ro,Romania,Todomondo,"Liubi, Liubi, I Love You",84,13,,,
+2007,f,21,bg,Bulgaria,Elitsa Todorova and Stoyan Yankoulov,Water,157,5,,,
+2007,f,22,tr,Turkey,Kenan Doğulu,Shake It Up Şekerim,163,4,,,
+2007,f,23,am,Armenia,Hayko,Anytime You Need,138,8,,,
+2007,f,24,md,Moldova,Natalia Barbu,Fight,109,10,,,
+2008,sf1,1,me,Montenegro,Stefan Filipović,Zauvijek volim te,23,14,,,false
+2008,sf1,2,il,Israel,Boaz,The Fire in Your Eyes,104,5,,,true
+2008,sf1,3,ee,Estonia,Kreisiraadio,Leto svet,8,18,,,false
+2008,sf1,4,md,Moldova,Geta Burlacu,A Century of Love,36,11,,,false
+2008,sf1,5,sm,San Marino,Miodio,Complice,5,19,,,false
+2008,sf1,6,be,Belgium,Ishtar,O Julissi,16,17,,,false
+2008,sf1,7,az,Azerbaijan,Elnur and Samir,Day After Day,96,6,,,true
+2008,sf1,8,si,Slovenia,Rebeka Dremelj,Vrag naj vzame,36,11,,,false
+2008,sf1,9,no,Norway,Maria,Hold On Be Strong,106,4,,,true
+2008,sf1,10,pl,Poland,Isis Gee,For Life,42,10,,,true
+2008,sf1,11,ie,Ireland,Dustin the Turkey,Irelande Douze Pointe,22,15,,,false
+2008,sf1,12,ad,Andorra,Gisela,Casanova,22,16,,,false
+2008,sf1,13,ba,Bosnia and Herzegovina,Laka,Pokušaj,72,9,,,true
+2008,sf1,14,am,Armenia,Sirusho,"Qélé, Qélé",139,2,,,true
+2008,sf1,15,nl,Netherlands,Hind,Your Heart Belongs to Me,27,13,,,false
+2008,sf1,16,fi,Finland,Teräsbetoni,Missä miehet ratsastaa,79,8,,,true
+2008,sf1,17,ro,Romania,Nico and Vlad,Pe-o margine de lume,94,7,,,true
+2008,sf1,18,ru,Russia,Dima Bilan,Believe,135,3,,,true
+2008,sf1,19,gr,Greece,Kalomira,Secret Combination,156,1,,,true
+2008,sf2,1,is,Iceland,Euroband,This Is My Life,68,8,,,true
+2008,sf2,2,se,Sweden,Charlotte Perrelli,Hero,54,12,,,true
+2008,sf2,3,tr,Turkey,Mor ve Ötesi,Deli,85,7,,,true
+2008,sf2,4,ua,Ukraine,Ani Lorak,Shady Lady,152,1,,,true
+2008,sf2,5,lt,Lithuania,Jeronimas Milius,Nomads in the Night,30,16,,,false
+2008,sf2,6,al,Albania,Olta Boka,Zemrën e lamë peng,67,9,,,true
+2008,sf2,7,ch,Switzerland,Paolo Meneguzzi,Era stupendo,47,13,,,false
+2008,sf2,8,cz,Czechia,Tereza Kerndlová,Have Some Fun,9,18,,,false
+2008,sf2,9,by,Belarus,Ruslan Alehno,Hasta la vista,27,17,,,false
+2008,sf2,10,lv,Latvia,Pirates of the Sea,Wolves of the Sea,86,6,,,true
+2008,sf2,11,hr,Croatia,Kraljevi ulice and 75 Cents,Romanca,112,4,,,true
+2008,sf2,12,bg,Bulgaria,Deep Zone and Balthazar,"DJ, Take Me Away",56,11,,,false
+2008,sf2,13,dk,Denmark,Simon Mathew,All Night Long,112,3,,,true
+2008,sf2,14,ge,Georgia,Diana Gurtskaya,Peace Will Come,107,5,,,true
+2008,sf2,15,hu,Hungary,Csézy,Candlelight,6,19,,,false
+2008,sf2,16,mt,Malta,Morena,Vodka,38,14,,,false
+2008,sf2,17,cy,Cyprus,Evdokia Kadi,Femme Fatale,36,15,,,false
+2008,sf2,18,mk,North Macedonia,"Tamara, Vrčak and Adrijan",Let Me Love You,64,10,,,false
+2008,sf2,19,pt,Portugal,Vânia Fernandes,Senhora do mar (negras águas),120,2,,,true
+2008,f,1,ro,Romania,Nico and Vlad,Pe-o margine de lume,45,20,,,
+2008,f,2,gb,United Kingdom,Andy Abraham,Even If,14,23,,,
+2008,f,3,al,Albania,Olta Boka,Zemrën e lamë peng,55,16,,,
+2008,f,4,de,Germany,No Angels,Disappear,14,23,,,
+2008,f,5,am,Armenia,Sirusho,"Qélé, Qélé",199,4,,,
+2008,f,6,ba,Bosnia and Herzegovina,Laka,Pokušaj,110,10,,,
+2008,f,7,il,Israel,Boaz,The Fire in Your Eyes,124,9,,,
+2008,f,8,fi,Finland,Teräsbetoni,Missä miehet ratsastaa,35,22,,,
+2008,f,9,hr,Croatia,Kraljevi ulice and 75 Cents,Romanca,44,21,,,
+2008,f,10,pl,Poland,Isis Gee,For Life,14,23,,,
+2008,f,11,is,Iceland,Euroband,This Is My Life,64,14,,,
+2008,f,12,tr,Turkey,Mor ve Ötesi,Deli,138,7,,,
+2008,f,13,pt,Portugal,Vânia Fernandes,Senhora do mar (negras águas),69,13,,,
+2008,f,14,lv,Latvia,Pirates of the Sea,Wolves of the Sea,83,11,,,
+2008,f,15,se,Sweden,Charlotte Perrelli,Hero,47,18,,,
+2008,f,16,dk,Denmark,Simon Mathew,All Night Long,60,15,,,
+2008,f,17,ge,Georgia,Diana Gurtskaya,Peace Will Come,83,11,,,
+2008,f,18,ua,Ukraine,Ani Lorak,Shady Lady,230,2,,,
+2008,f,19,fr,France,Sébastien Tellier,Divine,47,18,,,
+2008,f,20,az,Azerbaijan,Elnur and Samir,Day After Day,132,8,,,
+2008,f,21,gr,Greece,Kalomira,Secret Combination,218,3,,,
+2008,f,22,es,Spain,Rodolfo Chikilicuatre,Baila el Chiki Chiki,55,16,,,
+2008,f,23,rs,Serbia,Jelena Tomašević feat. Bora Dugić,Oro,160,6,,,
+2008,f,24,ru,Russia,Dima Bilan,Believe,272,1,,,
+2008,f,25,no,Norway,Maria,Hold On Be Strong,182,5,,,
+2009,sf1,1,me,Montenegro,Andrea Demirović,Just Get Out of My Life,44,11,,,false
+2009,sf1,2,cz,Czechia,Gipsy.cz,Aven Romale,0,18,,,false
+2009,sf1,3,be,Belgium,Copycat,Copycat,1,17,,,false
+2009,sf1,4,by,Belarus,Petr Elfimov,Eyes That Never Lie,25,13,,,false
+2009,sf1,5,se,Sweden,Malena Ernman,La Voix,105,4,,,true
+2009,sf1,6,am,Armenia,Inga and Anush,Jan Jan,99,5,,,true
+2009,sf1,7,ad,Andorra,Susanne Georgi,La teva decisió (Get a Life),8,15,,,false
+2009,sf1,8,ch,Switzerland,Lovebugs,The Highest Heights,15,14,,,false
+2009,sf1,9,tr,Turkey,Hadise,Düm Tek Tek,172,2,,,true
+2009,sf1,10,il,Israel,Noa and Mira Awad,There Must Be Another Way,75,7,,,true
+2009,sf1,11,bg,Bulgaria,Krassimir Avramov,Illusion,7,16,,,false
+2009,sf1,12,is,Iceland,Yohanna,Is It True?,174,1,,,true
+2009,sf1,13,mk,North Macedonia,Next Time,Nešto što kje ostane,45,10,,,false
+2009,sf1,14,ro,Romania,Elena,The Balkan Girls,67,9,,,true
+2009,sf1,15,fi,Finland,Waldo's People,Lose Control,42,12,,,true
+2009,sf1,16,pt,Portugal,Flor-de-Lis,Todas as ruas do amor,70,8,,,true
+2009,sf1,17,mt,Malta,Chiara,What If We,86,6,,,true
+2009,sf1,18,ba,Bosnia and Herzegovina,Regina,Bistra voda,125,3,,,true
+2009,sf2,1,hr,Croatia,Igor Cukrov feat. Andrea,Lijepa Tena,33,13,,,true
+2009,sf2,2,ie,Ireland,Sinéad Mulvey and Black Daisy,Et Cetera,52,11,,,false
+2009,sf2,3,lv,Latvia,Intars Busulis,Probka,7,19,,,false
+2009,sf2,4,rs,Serbia,Marko Kon and Milaan,Cipela,60,10,,,false
+2009,sf2,5,pl,Poland,Lidia Kopania,I Don't Wanna Leave,43,12,,,false
+2009,sf2,6,no,Norway,Alexander Rybak,Fairytale,201,1,,,true
+2009,sf2,7,cy,Cyprus,Christina Metaxa,Firefly,32,14,,,false
+2009,sf2,8,sk,Slovakia,Kamil Mikulčík and Nela Pocisková,Leť tmou,8,18,,,false
+2009,sf2,9,dk,Denmark,Brinck,Believe Again,69,8,,,true
+2009,sf2,10,si,Slovenia,Quartissimo feat. Martina,Love Symphony,14,16,,,false
+2009,sf2,11,hu,Hungary,Zoli Ádok,Dance with Me,16,15,,,false
+2009,sf2,12,az,Azerbaijan,Aysel and Arash,Always,180,2,,,true
+2009,sf2,13,gr,Greece,Sakis Rouvas,This Is Our Night,110,4,,,true
+2009,sf2,14,lt,Lithuania,Sasha Son,Love,66,9,,,true
+2009,sf2,15,md,Moldova,Nelly Ciobanu,Hora din Moldova,106,5,,,true
+2009,sf2,16,al,Albania,Kejsi Tola,Carry Me in Your Dreams,73,7,,,true
+2009,sf2,17,ua,Ukraine,Svetlana Loboda,Be My Valentine! (Anti-Crisis Girl),80,6,,,true
+2009,sf2,18,ee,Estonia,Urban Symphony,Rändajad,115,3,,,true
+2009,sf2,19,nl,Netherlands,The Toppers,Shine,11,17,,,false
+2009,f,1,lt,Lithuania,Sasha Son,Love,23,23,,,
+2009,f,2,il,Israel,Noa and Mira Awad,There Must Be Another Way,53,16,,,
+2009,f,3,fr,France,Patricia Kaas,Et s'il fallait le faire,107,8,,,
+2009,f,4,se,Sweden,Malena Ernman,La Voix,33,21,,,
+2009,f,5,hr,Croatia,Igor Cukrov feat. Andrea,Lijepa Tena,45,18,,,
+2009,f,6,pt,Portugal,Flor-de-Lis,Todas as ruas do amor,57,15,,,
+2009,f,7,is,Iceland,Yohanna,Is It True?,218,2,,,
+2009,f,8,gr,Greece,Sakis Rouvas,This Is Our Night,120,7,,,
+2009,f,9,am,Armenia,Inga and Anush,Jan Jan,92,10,,,
+2009,f,10,ru,Russia,Anastasia Prikhodko,Mamo,91,11,,,
+2009,f,11,az,Azerbaijan,Aysel and Arash,Always,207,3,,,
+2009,f,12,ba,Bosnia and Herzegovina,Regina,Bistra voda,106,9,,,
+2009,f,13,md,Moldova,Nelly Ciobanu,Hora din Moldova,69,14,,,
+2009,f,14,mt,Malta,Chiara,What If We,31,22,,,
+2009,f,15,ee,Estonia,Urban Symphony,Rändajad,129,6,,,
+2009,f,16,dk,Denmark,Brinck,Believe Again,74,13,,,
+2009,f,17,de,Germany,Alex Swings Oscar Sings!,Miss Kiss Kiss Bang,35,20,,,
+2009,f,18,tr,Turkey,Hadise,Düm Tek Tek,177,4,,,
+2009,f,19,al,Albania,Kejsi Tola,Carry Me in Your Dreams,48,17,,,
+2009,f,20,no,Norway,Alexander Rybak,Fairytale,387,1,,,
+2009,f,21,ua,Ukraine,Svetlana Loboda,Be My Valentine! (Anti-Crisis Girl),76,12,,,
+2009,f,22,ro,Romania,Elena,The Balkan Girls,40,19,,,
+2009,f,23,gb,United Kingdom,Jade Ewen,It's My Time,173,5,,,
+2009,f,24,fi,Finland,Waldo's People,Lose Control,22,25,,,
+2009,f,25,es,Spain,Soraya Arnelas,La noche es para mí,23,24,,,
+2010,sf1,1,md,Moldova,SunStroke Project and Olia Tira,Run Away,52,10,,,true
+2010,sf1,2,ru,Russia,Peter Nalitch and Friends,Lost and Forgotten,74,7,,,true
+2010,sf1,3,ee,Estonia,Malcolm Lincoln,Siren,39,14,,,false
+2010,sf1,4,sk,Slovakia,Kristína,Horehronie,24,16,,,false
+2010,sf1,5,fi,Finland,Kuunkuiskaajat,Työlki ellää,49,11,,,false
+2010,sf1,6,lv,Latvia,Aisha,What For?,11,17,,,false
+2010,sf1,7,rs,Serbia,Milan Stanković,Ovo je Balkan,79,5,,,true
+2010,sf1,8,ba,Bosnia and Herzegovina,Vukašin Brajić,Thunder and Lightning,59,8,,,true
+2010,sf1,9,pl,Poland,Marcin Mroziński,Legenda,44,13,,,false
+2010,sf1,10,be,Belgium,Tom Dice,Me and My Guitar,167,1,,,true
+2010,sf1,11,mt,Malta,Thea Garrett,My Dream,45,12,,,false
+2010,sf1,12,al,Albania,Juliana Pasha,It's All About You,76,6,,,true
+2010,sf1,13,gr,Greece,Giorgos Alkaios and Friends,Opa,133,2,,,true
+2010,sf1,14,pt,Portugal,Filipa Azevedo,Há dias assim,89,4,,,true
+2010,sf1,15,mk,North Macedonia,Gjoko Taneski,Jas ja imam silata,37,15,,,false
+2010,sf1,16,by,Belarus,3+2 feat. Robert Wells,Butterflies,59,9,,,true
+2010,sf1,17,is,Iceland,Hera Björk,Je ne sais quoi,123,3,,,true
+2010,sf2,1,lt,Lithuania,InCulto,Eastern European Funk,44,12,,,false
+2010,sf2,2,am,Armenia,Eva Rivas,Apricot Stone,83,6,,,true
+2010,sf2,3,il,Israel,Harel Skaat,Milim,71,8,,,true
+2010,sf2,4,dk,Denmark,Chanée and N'evergreen,In a Moment like This,101,5,,,true
+2010,sf2,5,ch,Switzerland,Michael von der Heide,Il pleut de l'or,2,17,,,false
+2010,sf2,6,se,Sweden,Anna Bergendahl,This Is My Life,62,11,,,false
+2010,sf2,7,az,Azerbaijan,Safura,Drip Drop,113,2,,,true
+2010,sf2,8,ua,Ukraine,Alyosha,Sweet People,77,7,,,true
+2010,sf2,9,nl,Netherlands,Sieneke,Ik ben verliefd (Sha-la-lie),29,14,,,false
+2010,sf2,10,ro,Romania,Paula Seling and Ovi,Playing with Fire,104,4,,,true
+2010,sf2,11,si,Slovenia,Ansambel Žlindra and Kalamari,Narodnozabavni rock,6,16,,,false
+2010,sf2,12,ie,Ireland,Niamh Kavanagh,It's for You,67,9,,,true
+2010,sf2,13,bg,Bulgaria,Miro,Angel si ti,19,15,,,false
+2010,sf2,14,cy,Cyprus,Jon Lilygreen and the Islanders,Life Looks Better in Spring,67,10,,,true
+2010,sf2,15,hr,Croatia,Feminnem,Lako je sve,33,13,,,false
+2010,sf2,16,ge,Georgia,Sofia Nizharadze,Shine,106,3,,,true
+2010,sf2,17,tr,Turkey,Manga,We Could Be the Same,118,1,,,true
+2010,f,1,az,Azerbaijan,Safura,Drip Drop,145,5,,,
+2010,f,2,es,Spain,Daniel Diges,Algo pequeñito,68,15,,,
+2010,f,3,no,Norway,Didrik Solli-Tangen,My Heart Is Yours,35,20,,,
+2010,f,4,md,Moldova,SunStroke Project and Olia Tira,Run Away,27,22,,,
+2010,f,5,cy,Cyprus,Jon Lilygreen and the Islanders,Life Looks Better in Spring,27,21,,,
+2010,f,6,ba,Bosnia and Herzegovina,Vukašin Brajić,Thunder and Lightning,51,17,,,
+2010,f,7,be,Belgium,Tom Dice,Me and My Guitar,143,6,,,
+2010,f,8,rs,Serbia,Milan Stanković,Ovo je Balkan,72,13,,,
+2010,f,9,by,Belarus,3+2 feat. Robert Wells,Butterflies,18,24,,,
+2010,f,10,ie,Ireland,Niamh Kavanagh,It's for You,25,23,,,
+2010,f,11,gr,Greece,Giorgos Alkaios and Friends,Opa,140,8,,,
+2010,f,12,gb,United Kingdom,Josh Dubovie,That Sounds Good to Me,10,25,,,
+2010,f,13,ge,Georgia,Sofia Nizharadze,Shine,136,9,,,
+2010,f,14,tr,Turkey,Manga,We Could Be the Same,170,2,,,
+2010,f,15,al,Albania,Juliana Pasha,It's All About You,62,16,,,
+2010,f,16,is,Iceland,Hera Björk,Je ne sais quoi,41,19,,,
+2010,f,17,ua,Ukraine,Alyosha,Sweet People,108,10,,,
+2010,f,18,fr,France,Jessy Matador,Allez Ola Olé,82,12,,,
+2010,f,19,ro,Romania,Paula Seling and Ovi,Playing with Fire,162,3,,,
+2010,f,20,ru,Russia,Peter Nalitch and Friends,Lost and Forgotten,90,11,,,
+2010,f,21,am,Armenia,Eva Rivas,Apricot Stone,141,7,,,
+2010,f,22,de,Germany,Lena,Satellite,246,1,,,
+2010,f,23,pt,Portugal,Filipa Azevedo,Há dias assim,43,18,,,
+2010,f,24,il,Israel,Harel Skaat,Milim,71,14,,,
+2010,f,25,dk,Denmark,Chanée and N'evergreen,In a Moment like This,149,4,,,
+2011,sf1,1,pl,Poland,Magdalena Tul,Jestem,18,19,,,false
+2011,sf1,2,no,Norway,Stella Mwangi,Haba Haba,30,17,,,false
+2011,sf1,3,al,Albania,Aurela Gaçe,Feel the Passion,47,14,,,false
+2011,sf1,4,am,Armenia,Emmy,Boom Boom,54,12,,,false
+2011,sf1,5,tr,Turkey,Yüksek Sadakat,Live It Up,47,13,,,false
+2011,sf1,6,rs,Serbia,Nina,Čaroban,67,8,,,true
+2011,sf1,7,ru,Russia,Alexey Vorobyov,Get You,64,9,,,true
+2011,sf1,8,ch,Switzerland,Anna Rossinelli,In Love for a While,55,10,,,true
+2011,sf1,9,ge,Georgia,Eldrine,One More Day,74,6,,,true
+2011,sf1,10,fi,Finland,Paradise Oskar,Da Da Dam,103,3,,,true
+2011,sf1,11,mt,Malta,Glen Vella,One Life,54,11,,,false
+2011,sf1,12,sm,San Marino,Senit,Stand By,34,16,,,false
+2011,sf1,13,hr,Croatia,Daria,Celebrate,41,15,,,false
+2011,sf1,14,is,Iceland,Sjonni's Friends,Coming Home,100,4,,,true
+2011,sf1,15,hu,Hungary,Kati Wolf,What About My Dreams?,72,7,,,true
+2011,sf1,16,pt,Portugal,Homens da Luta,A luta é alegria,22,18,,,false
+2011,sf1,17,lt,Lithuania,Evelina Sašenko,C'est ma vie,81,5,,,true
+2011,sf1,18,az,Azerbaijan,Ell and Nikki,Running Scared,122,2,,,true
+2011,sf1,19,gr,Greece,Loukas Yorkas feat. Stereo Mike,Watch My Dance,133,1,,,true
+2011,sf2,1,ba,Bosnia and Herzegovina,Dino Merlin,Love in Rewind,109,5,,,true
+2011,sf2,2,at,Austria,Nadine Beiler,The Secret Is Love,69,7,,,true
+2011,sf2,3,nl,Netherlands,3JS,Never Alone,13,19,,,false
+2011,sf2,4,be,Belgium,Witloof Bay,With Love Baby,53,11,,,false
+2011,sf2,5,sk,Slovakia,Twiins,I'm Still Alive,48,13,,,false
+2011,sf2,6,ua,Ukraine,Mika Newton,Angel,81,6,,,true
+2011,sf2,7,md,Moldova,Zdob și Zdub,So Lucky,54,10,,,true
+2011,sf2,8,se,Sweden,Eric Saade,Popular,155,1,,,true
+2011,sf2,9,cy,Cyprus,Christos Mylordos,San aggelos s'agapisa,16,18,,,false
+2011,sf2,10,bg,Bulgaria,Poli Genova,Na inat,48,12,,,false
+2011,sf2,11,mk,North Macedonia,Vlatko Ilievski,Rusinka,36,16,,,false
+2011,sf2,12,il,Israel,Dana International,Ding Dong,38,15,,,false
+2011,sf2,13,si,Slovenia,Maja Keuc,No One,112,3,,,true
+2011,sf2,14,ro,Romania,Hotel FM,Change,111,4,,,true
+2011,sf2,15,ee,Estonia,Getter Jaani,Rockefeller Street,60,9,,,true
+2011,sf2,16,by,Belarus,Anastasia Vinnikova,I Love Belarus,45,14,,,false
+2011,sf2,17,lv,Latvia,Musiqq,Angel in Disguise,25,17,,,false
+2011,sf2,18,dk,Denmark,A Friend in London,New Tomorrow,135,2,,,true
+2011,sf2,19,ie,Ireland,Jedward,Lipstick,68,8,,,true
+2011,f,1,fi,Finland,Paradise Oskar,Da Da Dam,57,21,,,
+2011,f,2,ba,Bosnia and Herzegovina,Dino Merlin,Love in Rewind,125,6,,,
+2011,f,3,dk,Denmark,A Friend in London,New Tomorrow,134,5,,,
+2011,f,4,lt,Lithuania,Evelina Sašenko,C'est ma vie,63,19,,,
+2011,f,5,hu,Hungary,Kati Wolf,What About My Dreams?,53,22,,,
+2011,f,6,ie,Ireland,Jedward,Lipstick,119,8,,,
+2011,f,7,se,Sweden,Eric Saade,Popular,185,3,,,
+2011,f,8,ee,Estonia,Getter Jaani,Rockefeller Street,44,24,,,
+2011,f,9,gr,Greece,Loukas Yorkas feat. Stereo Mike,Watch My Dance,120,7,,,
+2011,f,10,ru,Russia,Alexey Vorobyov,Get You,77,16,,,
+2011,f,11,fr,France,Amaury Vassili,Sognu,82,15,,,
+2011,f,12,it,Italy,Raphael Gualazzi,Madness of Love,189,2,,,
+2011,f,13,ch,Switzerland,Anna Rossinelli,In Love for a While,19,25,,,
+2011,f,14,gb,United Kingdom,Blue,I Can,100,11,,,
+2011,f,15,md,Moldova,Zdob și Zdub,So Lucky,97,12,,,
+2011,f,16,de,Germany,Lena,Taken by a Stranger,107,10,,,
+2011,f,17,ro,Romania,Hotel FM,Change,77,17,,,
+2011,f,18,at,Austria,Nadine Beiler,The Secret Is Love,64,18,,,
+2011,f,19,az,Azerbaijan,Ell and Nikki,Running Scared,221,1,,,
+2011,f,20,si,Slovenia,Maja Keuc,No One,96,13,,,
+2011,f,21,is,Iceland,Sjonni's Friends,Coming Home,61,20,,,
+2011,f,22,es,Spain,Lucía Pérez,Que me quiten lo bailao,50,23,,,
+2011,f,23,ua,Ukraine,Mika Newton,Angel,159,4,,,
+2011,f,24,rs,Serbia,Nina,Čaroban,85,14,,,
+2011,f,25,ge,Georgia,Eldrine,One More Day,110,9,,,
+2012,sf1,1,me,Montenegro,Rambo Amadeus,Euro Neuro,20,15,,,false
+2012,sf1,2,is,Iceland,Greta Salóme and Jónsi,Never Forget,75,8,,,true
+2012,sf1,3,gr,Greece,Eleftheria Eleftheriou,Aphrodisiac,116,4,,,true
+2012,sf1,4,lv,Latvia,Anmary,Beautiful Song,17,16,,,false
+2012,sf1,5,al,Albania,Rona Nishliu,Suus,146,2,,,true
+2012,sf1,6,ro,Romania,Mandinga,Zaleilah,120,3,,,true
+2012,sf1,7,ch,Switzerland,Sinplus,Unbreakable,45,11,,,false
+2012,sf1,8,be,Belgium,Iris,Would You?,16,17,,,false
+2012,sf1,9,fi,Finland,Pernilla,När jag blundar,41,12,,,false
+2012,sf1,10,il,Israel,Izabo,Time,33,13,,,false
+2012,sf1,11,sm,San Marino,Valentina Monetta,The Social Network Song (Oh Oh – Uh – Oh Oh),31,14,,,false
+2012,sf1,12,cy,Cyprus,Ivi Adamou,La La Love,91,7,,,true
+2012,sf1,13,dk,Denmark,Soluna Samay,Should've Known Better,63,9,,,true
+2012,sf1,14,ru,Russia,Buranovskiye Babushki,Party for Everybody,152,1,,,true
+2012,sf1,15,hu,Hungary,Compact Disco,Sound of Our Hearts,52,10,,,true
+2012,sf1,16,at,Austria,Trackshittaz,Woki mit deim Popo,8,18,,,false
+2012,sf1,17,md,Moldova,Pasha Parfeny,Lăutar,100,5,,,true
+2012,sf1,18,ie,Ireland,Jedward,Waterline,92,6,,,true
+2012,sf2,1,rs,Serbia,Željko Joksimović,Nije ljubav stvar,159,2,,,true
+2012,sf2,2,mk,North Macedonia,Kaliopi,Crno i belo,53,9,,,true
+2012,sf2,3,nl,Netherlands,Joan Franka,You and Me,35,15,,,false
+2012,sf2,4,mt,Malta,Kurt Calleja,This Is the Night,70,7,,,true
+2012,sf2,5,by,Belarus,Litesound,We Are the Heroes,35,16,,,false
+2012,sf2,6,pt,Portugal,Filipa Sousa,Vida minha,39,13,,,false
+2012,sf2,7,ua,Ukraine,Gaitana,Be My Guest,64,8,,,true
+2012,sf2,8,bg,Bulgaria,Sofi Marinova,Love Unlimited,45,11,,,false
+2012,sf2,9,si,Slovenia,Eva Boto,Verjamem,31,17,,,false
+2012,sf2,10,hr,Croatia,Nina Badrić,Nebo,42,12,,,false
+2012,sf2,11,se,Sweden,Loreen,Euphoria,181,1,,,true
+2012,sf2,12,ge,Georgia,Anri Jokhadze,I'm a Joker,36,14,,,false
+2012,sf2,13,tr,Turkey,Can Bonomo,Love Me Back,80,5,,,true
+2012,sf2,14,ee,Estonia,Ott Lepland,Kuula,100,4,,,true
+2012,sf2,15,sk,Slovakia,Max Jason Mai,Don't Close Your Eyes,22,18,,,false
+2012,sf2,16,no,Norway,Tooji,Stay,45,10,,,true
+2012,sf2,17,ba,Bosnia and Herzegovina,Maya Sar,Korake ti znam,77,6,,,true
+2012,sf2,18,lt,Lithuania,Donny Montell,Love Is Blind,104,3,,,true
+2012,f,1,gb,United Kingdom,Engelbert Humperdinck,Love Will Set You Free,12,25,,,
+2012,f,2,hu,Hungary,Compact Disco,Sound of Our Hearts,19,24,,,
+2012,f,3,al,Albania,Rona Nishliu,Suus,146,5,,,
+2012,f,4,lt,Lithuania,Donny Montell,Love Is Blind,70,14,,,
+2012,f,5,ba,Bosnia and Herzegovina,Maya Sar,Korake ti znam,55,18,,,
+2012,f,6,ru,Russia,Buranovskiye Babushki,Party for Everybody,259,2,,,
+2012,f,7,is,Iceland,Greta Salóme and Jónsi,Never Forget,46,20,,,
+2012,f,8,cy,Cyprus,Ivi Adamou,La La Love,65,16,,,
+2012,f,9,fr,France,Anggun,Echo (You and I),21,22,,,
+2012,f,10,it,Italy,Nina Zilli,L'amore è femmina (Out of Love),101,9,,,
+2012,f,11,ee,Estonia,Ott Lepland,Kuula,120,6,,,
+2012,f,12,no,Norway,Tooji,Stay,7,26,,,
+2012,f,13,az,Azerbaijan,Sabina Babayeva,When the Music Dies,150,4,,,
+2012,f,14,ro,Romania,Mandinga,Zaleilah,71,12,,,
+2012,f,15,dk,Denmark,Soluna Samay,Should've Known Better,21,23,,,
+2012,f,16,gr,Greece,Eleftheria Eleftheriou,Aphrodisiac,64,17,,,
+2012,f,17,se,Sweden,Loreen,Euphoria,372,1,,,
+2012,f,18,tr,Turkey,Can Bonomo,Love Me Back,112,7,,,
+2012,f,19,es,Spain,Pastora Soler,Quédate conmigo,97,10,,,
+2012,f,20,de,Germany,Roman Lob,Standing Still,110,8,,,
+2012,f,21,mt,Malta,Kurt Calleja,This Is the Night,41,21,,,
+2012,f,22,mk,North Macedonia,Kaliopi,Crno i belo,71,13,,,
+2012,f,23,ie,Ireland,Jedward,Waterline,46,19,,,
+2012,f,24,rs,Serbia,Željko Joksimović,Nije ljubav stvar,214,3,,,
+2012,f,25,ua,Ukraine,Gaitana,Be My Guest,65,15,,,
+2012,f,26,md,Moldova,Pasha Parfeny,Lăutar,81,11,,,
+2013,sf1,1,at,Austria,Natália Kelly,Shine,27,14,,,false
+2013,sf1,2,ee,Estonia,Birgit,Et uus saaks alguse,52,10,,,true
+2013,sf1,3,si,Slovenia,Hannah,Straight into Love,8,16,,,false
+2013,sf1,4,hr,Croatia,Klapa s Mora,Mižerja,38,13,,,false
+2013,sf1,5,dk,Denmark,Emmelie de Forest,Only Teardrops,167,1,,,true
+2013,sf1,6,ru,Russia,Dina Garipova,What If,156,2,,,true
+2013,sf1,7,ua,Ukraine,Zlata Ognevich,Gravity,140,3,,,true
+2013,sf1,8,nl,Netherlands,Anouk,Birds,75,6,,,true
+2013,sf1,9,me,Montenegro,Who See,Igranka,41,12,,,false
+2013,sf1,10,lt,Lithuania,Andrius Pojavis,Something,53,9,,,true
+2013,sf1,11,by,Belarus,Alyona Lanskaya,Solayoh,64,7,,,true
+2013,sf1,12,md,Moldova,Aliona Moon,O mie,95,4,,,true
+2013,sf1,13,ie,Ireland,Ryan Dolan,Only Love Survives,54,8,,,true
+2013,sf1,14,cy,Cyprus,Despina Olympiou,An me thimasai,11,15,,,false
+2013,sf1,15,be,Belgium,Roberto Bellarosa,Love Kills,75,5,,,true
+2013,sf1,16,rs,Serbia,Moje 3,Ljubav je svuda,46,11,,,false
+2013,sf2,1,lv,Latvia,PeR,Here We Go,13,17,,,false
+2013,sf2,2,sm,San Marino,Valentina Monetta,Crisalide (Vola),47,11,,,false
+2013,sf2,3,mk,North Macedonia,Esma and Lozano,Pred da se razdeni,28,16,,,false
+2013,sf2,4,az,Azerbaijan,Farid Mammadov,Hold Me,139,1,,,true
+2013,sf2,5,fi,Finland,Krista Siegfrids,Marry Me,64,9,,,true
+2013,sf2,6,mt,Malta,Gianluca,Tomorrow,118,4,,,true
+2013,sf2,7,bg,Bulgaria,Elitsa Todorova and Stoyan Yankoulov,Samo shampioni,45,12,,,false
+2013,sf2,8,is,Iceland,Eythor Ingi,Ég á líf,72,6,,,true
+2013,sf2,9,gr,Greece,Koza Mostra feat. Agathon Iakovidis,Alcohol Is Free,121,2,,,true
+2013,sf2,10,il,Israel,Moran Mazor,Rak Bishvilo,40,14,,,false
+2013,sf2,11,am,Armenia,Dorians,Lonely Planet,69,7,,,true
+2013,sf2,12,hu,Hungary,ByeAlex,Kedvesem,66,8,,,true
+2013,sf2,13,no,Norway,Margaret Berger,I Feed You My Love,120,3,,,true
+2013,sf2,14,al,Albania,Adrian Lulgjuraj and Bledar Sejko,Identitet,31,15,,,false
+2013,sf2,15,ge,Georgia,Nodi Tatishvili and Sophie Gelovani,Waterfall,63,10,,,true
+2013,sf2,16,ch,Switzerland,Takasa,You and Me,41,13,,,false
+2013,sf2,17,ro,Romania,Cezar,It's My Life,83,5,,,true
+2013,f,1,fr,France,Amandine Bourgeois,L'Enfer et moi,14,23,,,
+2013,f,2,lt,Lithuania,Andrius Pojavis,Something,17,22,,,
+2013,f,3,md,Moldova,Aliona Moon,O mie,71,11,,,
+2013,f,4,fi,Finland,Krista Siegfrids,Marry Me,13,24,,,
+2013,f,5,es,Spain,ESDM,Contigo hasta el final,8,25,,,
+2013,f,6,be,Belgium,Roberto Bellarosa,Love Kills,71,12,,,
+2013,f,7,ee,Estonia,Birgit,Et uus saaks alguse,19,20,,,
+2013,f,8,by,Belarus,Alyona Lanskaya,Solayoh,48,16,,,
+2013,f,9,mt,Malta,Gianluca,Tomorrow,120,8,,,
+2013,f,10,ru,Russia,Dina Garipova,What If,174,5,,,
+2013,f,11,de,Germany,Cascada,Glorious,18,21,,,
+2013,f,12,am,Armenia,Dorians,Lonely Planet,41,18,,,
+2013,f,13,nl,Netherlands,Anouk,Birds,114,9,,,
+2013,f,14,ro,Romania,Cezar,It's My Life,65,13,,,
+2013,f,15,gb,United Kingdom,Bonnie Tyler,Believe in Me,23,19,,,
+2013,f,16,se,Sweden,Robin Stjernberg,You,62,14,,,
+2013,f,17,hu,Hungary,ByeAlex,Kedvesem,84,10,,,
+2013,f,18,dk,Denmark,Emmelie de Forest,Only Teardrops,281,1,,,
+2013,f,19,is,Iceland,Eythor Ingi,Ég á líf,47,17,,,
+2013,f,20,az,Azerbaijan,Farid Mammadov,Hold Me,234,2,,,
+2013,f,21,gr,Greece,Koza Mostra feat. Agathon Iakovidis,Alcohol Is Free,152,6,,,
+2013,f,22,ua,Ukraine,Zlata Ognevich,Gravity,214,3,,,
+2013,f,23,it,Italy,Marco Mengoni,L'essenziale,126,7,,,
+2013,f,24,no,Norway,Margaret Berger,I Feed You My Love,191,4,,,
+2013,f,25,ge,Georgia,Nodi Tatishvili and Sophie Gelovani,Waterfall,50,15,,,
+2013,f,26,ie,Ireland,Ryan Dolan,Only Love Survives,5,26,,,
+2014,sf1,1,am,Armenia,Aram Mp3,Not Alone,121,4,,,true
+2014,sf1,2,lv,Latvia,Aarzemnieki,Cake to Bake,33,13,,,false
+2014,sf1,3,ee,Estonia,Tanja,Amazing,36,12,,,false
+2014,sf1,4,se,Sweden,Sanna Nielsen,Undo,131,2,,,true
+2014,sf1,5,is,Iceland,Pollapönk,No Prejudice,61,8,,,true
+2014,sf1,6,al,Albania,Hersi,One Night's Anger,22,15,,,false
+2014,sf1,7,ru,Russia,Tolmachevy Sisters,Shine,63,6,,,true
+2014,sf1,8,az,Azerbaijan,Dilara Kazimova,Start a Fire,57,9,,,true
+2014,sf1,9,ua,Ukraine,Mariya Yaremchuk,Tick-Tock,118,5,,,true
+2014,sf1,10,be,Belgium,Axel Hirsoux,Mother,28,14,,,false
+2014,sf1,11,md,Moldova,Cristina Scarlat,Wild Soul,13,16,,,false
+2014,sf1,12,sm,San Marino,Valentina Monetta,Maybe,40,10,,,true
+2014,sf1,13,pt,Portugal,Suzy,Quero ser tua,39,11,,,false
+2014,sf1,14,nl,Netherlands,The Common Linnets,Calm After the Storm,150,1,,,true
+2014,sf1,15,me,Montenegro,Sergej Ćetković,Moj svijet,63,7,,,true
+2014,sf1,16,hu,Hungary,András Kállay-Saunders,Running,127,3,,,true
+2014,sf2,1,mt,Malta,Firelight,Coming Home,63,9,,,true
+2014,sf2,2,il,Israel,Mei Finegold,Same Heart,19,14,,,false
+2014,sf2,3,no,Norway,Carl Espen,Silent Storm,77,6,,,true
+2014,sf2,4,ge,Georgia,The Shin and Mariko,Three Minutes to Earth,15,15,,,false
+2014,sf2,5,pl,Poland,Donatan and Cleo,My Słowianie – We Are Slavic,70,8,,,true
+2014,sf2,6,at,Austria,Conchita Wurst,Rise Like a Phoenix,169,1,,,true
+2014,sf2,7,lt,Lithuania,Vilija,Attention,36,11,,,false
+2014,sf2,8,fi,Finland,Softengine,Something Better,97,3,,,true
+2014,sf2,9,ie,Ireland,Can-linn feat. Kasey Smith,Heartbeat,35,12,,,false
+2014,sf2,10,by,Belarus,Teo,Cheesecake,87,5,,,true
+2014,sf2,11,mk,North Macedonia,Tijana,To the Sky,33,13,,,false
+2014,sf2,12,ch,Switzerland,Sebalter,Hunter of Stars,92,4,,,true
+2014,sf2,13,gr,Greece,Freaky Fortune feat. RiskyKidd,Rise Up,74,7,,,true
+2014,sf2,14,si,Slovenia,Tinkara Kovač,Round and Round,52,10,,,true
+2014,sf2,15,ro,Romania,Paula Seling and Ovi,Miracle,125,2,,,true
+2014,f,1,ua,Ukraine,Mariya Yaremchuk,Tick-Tock,113,6,,,
+2014,f,2,by,Belarus,Teo,Cheesecake,43,16,,,
+2014,f,3,az,Azerbaijan,Dilara Kazimova,Start a Fire,33,22,,,
+2014,f,4,is,Iceland,Pollapönk,No Prejudice,58,15,,,
+2014,f,5,no,Norway,Carl Espen,Silent Storm,88,8,,,
+2014,f,6,ro,Romania,Paula Seling and Ovi,Miracle,72,12,,,
+2014,f,7,am,Armenia,Aram Mp3,Not Alone,174,4,,,
+2014,f,8,me,Montenegro,Sergej Ćetković,Moj svijet,37,19,,,
+2014,f,9,pl,Poland,Donatan and Cleo,My Słowianie – We Are Slavic,62,14,,,
+2014,f,10,gr,Greece,Freaky Fortune feat. RiskyKidd,Rise Up,35,20,,,
+2014,f,11,at,Austria,Conchita Wurst,Rise Like a Phoenix,290,1,,,
+2014,f,12,de,Germany,Elaiza,Is It Right,39,18,,,
+2014,f,13,se,Sweden,Sanna Nielsen,Undo,218,3,,,
+2014,f,14,fr,France,Twin Twin,Moustache,2,26,,,
+2014,f,15,ru,Russia,Tolmachevy Sisters,Shine,89,7,,,
+2014,f,16,it,Italy,Emma,La mia città,33,21,,,
+2014,f,17,si,Slovenia,Tinkara Kovač,Round and Round,9,25,,,
+2014,f,18,fi,Finland,Softengine,Something Better,72,11,,,
+2014,f,19,es,Spain,Ruth Lorenzo,Dancing in the Rain,74,10,,,
+2014,f,20,ch,Switzerland,Sebalter,Hunter of Stars,64,13,,,
+2014,f,21,hu,Hungary,András Kállay-Saunders,Running,143,5,,,
+2014,f,22,mt,Malta,Firelight,Coming Home,32,23,,,
+2014,f,23,dk,Denmark,Basim,Cliche Love Song,74,9,,,
+2014,f,24,nl,Netherlands,The Common Linnets,Calm After the Storm,238,2,,,
+2014,f,25,sm,San Marino,Valentina Monetta,Maybe,14,24,,,
+2014,f,26,gb,United Kingdom,Molly,Children of the Universe,40,17,,,
+2015,sf1,1,md,Moldova,Eduard Romanyuta,I Want Your Love,41,11,,,false
+2015,sf1,2,am,Armenia,Genealogy,Face the Shadow,77,7,,,true
+2015,sf1,3,be,Belgium,Loïc Nottet,Rhythm Inside,149,2,,,true
+2015,sf1,4,nl,Netherlands,Trijntje Oosterhuis,Walk Along,33,14,,,false
+2015,sf1,5,fi,Finland,Pertti Kurikan Nimipäivät,Aina mun pitää,13,16,,,false
+2015,sf1,6,gr,Greece,Maria Elena Kyriakou,One Last Breath,81,6,,,true
+2015,sf1,7,ee,Estonia,Elina Born and Stig Rästa,Goodbye to Yesterday,105,3,,,true
+2015,sf1,8,mk,North Macedonia,Daniel Kajmakoski,Autumn Leaves,28,15,,,false
+2015,sf1,9,rs,Serbia,Bojana Stamenov,Beauty Never Lies,63,9,,,true
+2015,sf1,10,hu,Hungary,Boggie,Wars for Nothing,67,8,,,true
+2015,sf1,11,by,Belarus,Uzari and Maimuna,Time,39,12,,,false
+2015,sf1,12,ru,Russia,Polina Gagarina,A Million Voices,182,1,,,true
+2015,sf1,13,dk,Denmark,Anti Social Media,The Way You Are,33,13,,,false
+2015,sf1,14,al,Albania,Elhaida Dani,I'm Alive,62,10,,,true
+2015,sf1,15,ro,Romania,Voltaj,De la capăt,89,5,,,true
+2015,sf1,16,ge,Georgia,Nina Sublatti,Warrior,98,4,,,true
+2015,sf2,1,lt,Lithuania,Monika Linkytė and Vaidas Baumila,This Time,67,7,,,true
+2015,sf2,2,ie,Ireland,Molly Sterling,Playing with Numbers,35,12,,,false
+2015,sf2,3,sm,San Marino,Anita Simoncini and Michele Perniola,Chain of Lights,11,16,,,false
+2015,sf2,4,me,Montenegro,Knez,Adio,57,9,,,true
+2015,sf2,5,mt,Malta,Amber,Warrior,43,11,,,false
+2015,sf2,6,no,Norway,Mørland and Debrah Scarlett,A Monster Like Me,123,4,,,true
+2015,sf2,7,pt,Portugal,Leonor Andrade,Há um mar que nos separa,19,14,,,false
+2015,sf2,8,cz,Czechia,Marta Jandová and Václav Noid Bárta,Hope Never Dies,33,13,,,false
+2015,sf2,9,il,Israel,Nadav Guedj,Golden Boy,151,3,,,true
+2015,sf2,10,lv,Latvia,Aminata,Love Injected,155,2,,,true
+2015,sf2,11,az,Azerbaijan,Elnur Hüseynov,Hour of the Wolf,53,10,,,true
+2015,sf2,12,is,Iceland,Maria Olafs,Unbroken,14,15,,,false
+2015,sf2,13,se,Sweden,Måns Zelmerlöw,Heroes,217,1,,,true
+2015,sf2,14,ch,Switzerland,Mélanie René,Time to Shine,4,17,,,false
+2015,sf2,15,cy,Cyprus,John Karayiannis,One Thing I Should Have Done,87,6,,,true
+2015,sf2,16,si,Slovenia,Maraaya,Here for You,92,5,,,true
+2015,sf2,17,pl,Poland,Monika Kuszyńska,In the Name of Love,57,8,,,true
+2015,f,1,si,Slovenia,Maraaya,Here for You,39,14,,,
+2015,f,2,fr,France,Lisa Angell,N'oubliez pas,4,25,,,
+2015,f,3,il,Israel,Nadav Guedj,Golden Boy,97,9,,,
+2015,f,4,ee,Estonia,Elina Born and Stig Rästa,Goodbye to Yesterday,106,7,,,
+2015,f,5,gb,United Kingdom,Electro Velvet,Still in Love with You,5,24,,,
+2015,f,6,am,Armenia,Genealogy,Face the Shadow,34,16,,,
+2015,f,7,lt,Lithuania,Monika Linkytė and Vaidas Baumila,This Time,30,18,,,
+2015,f,8,rs,Serbia,Bojana Stamenov,Beauty Never Lies,53,10,,,
+2015,f,9,no,Norway,Mørland and Debrah Scarlett,A Monster Like Me,102,8,,,
+2015,f,10,se,Sweden,Måns Zelmerlöw,Heroes,365,1,,,
+2015,f,11,cy,Cyprus,John Karayiannis,One Thing I Should Have Done,11,22,,,
+2015,f,12,au,Australia,Guy Sebastian,Tonight Again,196,5,,,
+2015,f,13,be,Belgium,Loïc Nottet,Rhythm Inside,217,4,,,
+2015,f,14,at,Austria,The Makemakes,I Am Yours,0,26,,,
+2015,f,15,gr,Greece,Maria Elena Kyriakou,One Last Breath,23,19,,,
+2015,f,16,me,Montenegro,Knez,Adio,44,13,,,
+2015,f,17,de,Germany,Ann Sophie,Black Smoke,0,27,,,
+2015,f,18,pl,Poland,Monika Kuszyńska,In the Name of Love,10,23,,,
+2015,f,19,lv,Latvia,Aminata,Love Injected,186,6,,,
+2015,f,20,ro,Romania,Voltaj,De la capăt,35,15,,,
+2015,f,21,es,Spain,Edurne,Amanecer,15,21,,,
+2015,f,22,hu,Hungary,Boggie,Wars for Nothing,19,20,,,
+2015,f,23,ge,Georgia,Nina Sublatti,Warrior,51,11,,,
+2015,f,24,az,Azerbaijan,Elnur Hüseynov,Hour of the Wolf,49,12,,,
+2015,f,25,ru,Russia,Polina Gagarina,A Million Voices,303,2,,,
+2015,f,26,al,Albania,Elhaida Dani,I'm Alive,34,17,,,
+2015,f,27,it,Italy,Il Volo,Grande amore,292,3,,,
+2016,sf1,1,fi,Finland,Sandhja,Sing It Away,51,15,35,16,false
+2016,sf1,2,gr,Greece,Argo,Utopian Land,44,16,22,22,false
+2016,sf1,3,md,Moldova,Lidia Isac,Falling Stars,33,17,24,9,false
+2016,sf1,4,hu,Hungary,Freddie,Pioneer,197,4,78,119,true
+2016,sf1,5,hr,Croatia,Nina Kraljić,Lighthouse,133,10,80,53,true
+2016,sf1,6,nl,Netherlands,Douwe Bob,Slow Down,197,5,102,95,true
+2016,sf1,7,am,Armenia,Iveta Mukuchyan,LoveWave,243,2,127,116,true
+2016,sf1,8,sm,San Marino,Serhat,I Didn't Know,68,12,19,49,false
+2016,sf1,9,ru,Russia,Sergey Lazarev,You Are the Only One,342,1,148,194,true
+2016,sf1,10,cz,Czechia,Gabriela Gunčíková,I Stand,161,9,120,41,true
+2016,sf1,11,cy,Cyprus,Minus One,Alter Ego,164,8,71,93,true
+2016,sf1,12,at,Austria,Zoë,Loin d'ici,170,7,37,133,true
+2016,sf1,13,ee,Estonia,Jüri Pootsmann,Play,24,18,9,15,false
+2016,sf1,14,az,Azerbaijan,Samra,Miracle,185,6,92,93,true
+2016,sf1,15,me,Montenegro,Highway,The Real Thing,60,13,46,14,false
+2016,sf1,16,is,Iceland,Greta Salóme,Hear Them Calling,51,14,27,24,false
+2016,sf1,17,ba,Bosnia and Herzegovina,Dalal and Deen feat. Ana Rucner and Jala,Ljubav je,104,11,26,78,false
+2016,sf1,18,mt,Malta,Ira Losco,Walk on Water,209,3,155,54,true
+2016,sf2,1,lv,Latvia,Justs,Heartbeat,132,8,64,68,true
+2016,sf2,2,pl,Poland,Michał Szpak,Color of Your Life,151,6,20,131,true
+2016,sf2,3,ch,Switzerland,Rykka,The Last of Our Kind,28,18,25,3,false
+2016,sf2,4,il,Israel,Hovi Star,Made of Stars,147,7,127,20,true
+2016,sf2,5,by,Belarus,Ivan,Help You Fly,84,12,32,52,false
+2016,sf2,6,rs,Serbia,Sanja Vučić Zaa,Goodbye (Shelter),105,10,55,50,true
+2016,sf2,7,ie,Ireland,Nicky Byrne,Sunlight,46,15,15,31,false
+2016,sf2,8,mk,North Macedonia,Kaliopi,Dona,88,11,34,54,false
+2016,sf2,9,lt,Lithuania,Donny Montell,I've Been Waiting for This Night,222,4,104,118,true
+2016,sf2,10,au,Australia,Dami Im,Sound of Silence,330,1,188,142,true
+2016,sf2,11,si,Slovenia,ManuElla,Blue and Red,57,14,49,8,false
+2016,sf2,12,bg,Bulgaria,Poli Genova,If Love Was a Crime,220,5,98,122,true
+2016,sf2,13,dk,Denmark,Lighthouse X,Soldiers of Love,34,17,10,24,false
+2016,sf2,14,ua,Ukraine,Jamala,1944,287,2,135,152,true
+2016,sf2,15,no,Norway,Agnete,Icebreaker,63,13,29,34,false
+2016,sf2,16,ge,Georgia,Nika Kocharov and Young Georgian Lolitaz,Midnight Gold,123,9,84,39,true
+2016,sf2,17,al,Albania,Eneda Tarifa,Fairytale,45,16,10,35,false
+2016,sf2,18,be,Belgium,Laura Tesoro,What's the Pressure,274,3,139,135,true
+2016,f,1,be,Belgium,Laura Tesoro,What's the Pressure,181,10,130,51,
+2016,f,2,cz,Czechia,Gabriela Gunčíková,I Stand,41,25,41,0,
+2016,f,3,nl,Netherlands,Douwe Bob,Slow Down,153,11,114,39,
+2016,f,4,az,Azerbaijan,Samra,Miracle,117,17,44,73,
+2016,f,5,hu,Hungary,Freddie,Pioneer,108,19,52,56,
+2016,f,6,it,Italy,Francesca Michielin,No Degree of Separation,124,16,90,34,
+2016,f,7,il,Israel,Hovi Star,Made of Stars,135,14,124,11,
+2016,f,8,bg,Bulgaria,Poli Genova,If Love Was a Crime,307,4,127,180,
+2016,f,9,se,Sweden,Frans,If I Were Sorry,261,5,122,139,
+2016,f,10,de,Germany,Jamie-Lee,Ghost,11,26,1,10,
+2016,f,11,fr,France,Amir,J'ai cherché,257,6,148,109,
+2016,f,12,pl,Poland,Michał Szpak,Color of Your Life,229,8,7,222,
+2016,f,13,au,Australia,Dami Im,Sound of Silence,511,2,320,191,
+2016,f,14,cy,Cyprus,Minus One,Alter Ego,96,21,43,53,
+2016,f,15,rs,Serbia,Sanja Vučić Zaa,Goodbye (Shelter),115,18,35,80,
+2016,f,16,lt,Lithuania,Donny Montell,I've Been Waiting for This Night,200,9,104,96,
+2016,f,17,hr,Croatia,Nina Kraljić,Lighthouse,73,23,40,33,
+2016,f,18,ru,Russia,Sergey Lazarev,You Are the Only One,491,3,130,361,
+2016,f,19,es,Spain,Barei,Say Yay!,77,22,67,10,
+2016,f,20,lv,Latvia,Justs,Heartbeat,132,15,69,63,
+2016,f,21,ua,Ukraine,Jamala,1944,534,1,211,323,
+2016,f,22,mt,Malta,Ira Losco,Walk on Water,153,12,137,16,
+2016,f,23,ge,Georgia,Nika Kocharov and Young Georgian Lolitaz,Midnight Gold,104,20,80,24,
+2016,f,24,at,Austria,Zoë,Loin d'ici,151,13,31,120,
+2016,f,25,gb,United Kingdom,Joe and Jake,You're Not Alone,62,24,54,8,
+2016,f,26,am,Armenia,Iveta Mukuchyan,LoveWave,249,7,115,134,
+2017,sf1,1,se,Sweden,Robin Bengtsson,I Can't Go On,227,3,124,103,true
+2017,sf1,2,ge,Georgia,Tamara Gachechiladze,Keep the Faith,99,11,62,37,false
+2017,sf1,3,au,Australia,Isaiah,Don't Come Easy,160,6,139,21,true
+2017,sf1,4,al,Albania,Lindita,World,76,14,38,38,false
+2017,sf1,5,be,Belgium,Blanche,City Lights,165,4,40,125,true
+2017,sf1,6,me,Montenegro,Slavko Kalezić,Space,56,16,17,39,false
+2017,sf1,7,fi,Finland,Norma John,Blackbird,92,12,41,51,false
+2017,sf1,8,az,Azerbaijan,Dihaj,Skeletons,150,8,87,63,true
+2017,sf1,9,pt,Portugal,Salvador Sobral,Amar pelos dois,370,1,173,197,true
+2017,sf1,10,gr,Greece,Demy,This Is Love,115,10,61,54,true
+2017,sf1,11,pl,Poland,Kasia Moś,Flashlight,119,9,50,69,true
+2017,sf1,12,md,Moldova,SunStroke Project,Hey Mamma,291,2,111,180,true
+2017,sf1,13,is,Iceland,Svala,Paper,60,15,29,31,false
+2017,sf1,14,cz,Czechia,Martina Bárta,My Turn,83,13,81,2,false
+2017,sf1,15,cy,Cyprus,Hovig,Gravity,164,5,61,103,true
+2017,sf1,16,am,Armenia,Artsvik,Fly with Me,152,7,87,65,true
+2017,sf1,17,si,Slovenia,Omar Naber,On My Way,36,17,16,20,false
+2017,sf1,18,lv,Latvia,Triana Park,Line,21,18,1,20,false
+2017,sf2,1,rs,Serbia,Tijana Bogićević,In Too Deep,98,11,53,45,false
+2017,sf2,2,at,Austria,Nathan Trent,Running on Air,147,7,115,32,true
+2017,sf2,3,mk,North Macedonia,Jana Burčeska,Dance Alone,69,15,29,40,false
+2017,sf2,4,mt,Malta,Claudia Faniello,Breathlessly,55,16,55,0,false
+2017,sf2,5,ro,Romania,Ilinca feat. Alex Florea,Yodel It!,174,6,26,148,true
+2017,sf2,6,nl,Netherlands,Og3ne,Lights and Shadows,200,4,149,51,true
+2017,sf2,7,hu,Hungary,Joci Pápai,Origo,231,2,66,165,true
+2017,sf2,8,dk,Denmark,Anja,Where I Am,101,10,96,5,true
+2017,sf2,9,ie,Ireland,Brendan Murray,Dying to Try,86,13,45,41,false
+2017,sf2,10,sm,San Marino,Valentina Monetta and Jimmie Wilson,Spirit of the Night,1,18,0,1,false
+2017,sf2,11,hr,Croatia,Jacques Houdek,My Friend,141,8,37,104,true
+2017,sf2,12,no,Norway,Jowst,Grab the Moment,189,5,137,52,true
+2017,sf2,13,ch,Switzerland,Timebelle,Apollo,97,12,48,49,false
+2017,sf2,14,by,Belarus,Naviband,Story of My Life,110,9,55,55,true
+2017,sf2,15,bg,Bulgaria,Kristian Kostov,Beautiful Mess,403,1,199,204,true
+2017,sf2,16,lt,Lithuania,Fusedmarc,Rain of Revolution,42,17,17,25,false
+2017,sf2,17,ee,Estonia,Koit Toome and Laura,Verona,85,14,16,69,false
+2017,sf2,18,il,Israel,Imri,I Feel Alive,207,3,75,132,true
+2017,f,1,il,Israel,Imri,I Feel Alive,39,23,34,5,
+2017,f,2,pl,Poland,Kasia Moś,Flashlight,64,22,23,41,
+2017,f,3,by,Belarus,Naviband,Story of My Life,83,17,50,33,
+2017,f,4,at,Austria,Nathan Trent,Running on Air,93,16,93,0,
+2017,f,5,am,Armenia,Artsvik,Fly with Me,79,18,58,21,
+2017,f,6,nl,Netherlands,Og3ne,Lights and Shadows,150,11,135,15,
+2017,f,7,md,Moldova,SunStroke Project,Hey Mamma,374,3,110,264,
+2017,f,8,hu,Hungary,Joci Pápai,Origo,200,8,48,152,
+2017,f,9,it,Italy,Francesco Gabbani,Occidentali's Karma,334,6,126,208,
+2017,f,10,dk,Denmark,Anja,Where I Am,77,20,69,8,
+2017,f,11,pt,Portugal,Salvador Sobral,Amar pelos dois,758,1,382,376,
+2017,f,12,az,Azerbaijan,Dihaj,Skeletons,120,14,78,42,
+2017,f,13,hr,Croatia,Jacques Houdek,My Friend,128,13,25,103,
+2017,f,14,au,Australia,Isaiah,Don't Come Easy,173,9,171,2,
+2017,f,15,gr,Greece,Demy,This Is Love,77,19,48,29,
+2017,f,16,es,Spain,Manel Navarro,Do It for Your Lover,5,26,0,5,
+2017,f,17,no,Norway,Jowst,Grab the Moment,158,10,129,29,
+2017,f,18,gb,United Kingdom,Lucie Jones,Never Give Up on You,111,15,99,12,
+2017,f,19,cy,Cyprus,Hovig,Gravity,68,21,36,32,
+2017,f,20,ro,Romania,Ilinca feat. Alex Florea,Yodel It!,282,7,58,224,
+2017,f,21,de,Germany,Levina,Perfect Life,6,25,3,3,
+2017,f,22,ua,Ukraine,O.Torvald,Time,36,24,12,24,
+2017,f,23,be,Belgium,Blanche,City Lights,363,4,108,255,
+2017,f,24,se,Sweden,Robin Bengtsson,I Can't Go On,344,5,218,126,
+2017,f,25,bg,Bulgaria,Kristian Kostov,Beautiful Mess,615,2,278,337,
+2017,f,26,fr,France,Alma,Requiem,135,12,45,90,
+2018,sf1,1,az,Azerbaijan,Aisel,X My Heart,94,11,47,47,false
+2018,sf1,2,is,Iceland,Ari Ólafsson,Our Choice,15,19,15,0,false
+2018,sf1,3,al,Albania,Eugent Bushpepa,Mall,162,8,114,48,true
+2018,sf1,4,be,Belgium,Sennek,A Matter of Time,91,12,71,20,false
+2018,sf1,5,cz,Czechia,Mikolas Josef,Lie to Me,232,3,98,134,true
+2018,sf1,6,lt,Lithuania,Ieva Zasimauskaitė,When We're Old,119,9,57,62,true
+2018,sf1,7,il,Israel,Netta,Toy,283,1,167,116,true
+2018,sf1,8,by,Belarus,Alekseev,Forever,65,16,20,45,false
+2018,sf1,9,ee,Estonia,Elina Nechayeva,La forza,201,5,81,120,true
+2018,sf1,10,bg,Bulgaria,Equinox,Bones,177,7,107,70,true
+2018,sf1,11,mk,North Macedonia,Eye Cue,Lost and Found,24,18,18,6,false
+2018,sf1,12,hr,Croatia,Franka,Crazy,63,17,46,17,false
+2018,sf1,13,at,Austria,Cesár Sampson,Nobody but You,231,4,115,116,true
+2018,sf1,14,gr,Greece,Yianna Terzi,Oniro mou,81,14,28,53,false
+2018,sf1,15,fi,Finland,Saara Aalto,Monsters,108,10,35,73,true
+2018,sf1,16,am,Armenia,Sevak Khanagyan,Qami,79,15,38,41,false
+2018,sf1,17,ch,Switzerland,Zibbz,Stones,86,13,59,27,false
+2018,sf1,18,ie,Ireland,Ryan O'Shaughnessy,Together,179,6,71,108,true
+2018,sf1,19,cy,Cyprus,Eleni Foureira,Fuego,262,2,89,173,true
+2018,sf2,1,no,Norway,Alexander Rybak,That's How You Write a Song,266,1,133,133,true
+2018,sf2,2,ro,Romania,The Humans,Goodbye,107,11,67,40,false
+2018,sf2,3,rs,Serbia,Sanja Ilić and Balkanika,Nova deca,117,9,45,72,true
+2018,sf2,4,sm,San Marino,Jessika feat. Jenifer Brening,Who We Are,28,17,14,14,false
+2018,sf2,5,dk,Denmark,Rasmussen,Higher Ground,204,5,40,164,true
+2018,sf2,6,ru,Russia,Julia Samoylova,I Won't Break,65,15,14,51,false
+2018,sf2,7,md,Moldova,DoReDoS,My Lucky Day,235,3,82,153,true
+2018,sf2,8,nl,Netherlands,Waylon,Outlaw in 'Em,174,7,127,47,true
+2018,sf2,9,au,Australia,Jessica Mauboy,We Got Love,212,4,130,82,true
+2018,sf2,10,ge,Georgia,Ethno-Jazz Band Iriao,For You,24,18,11,13,false
+2018,sf2,11,pl,Poland,Gromee feat. Lukas Meijer,Light Me Up,81,14,21,60,false
+2018,sf2,12,mt,Malta,Christabelle,Taboo,101,13,93,8,false
+2018,sf2,13,hu,Hungary,AWS,Viszlát nyár,111,10,23,88,true
+2018,sf2,14,lv,Latvia,Laura Rizzotto,Funny Girl,106,12,92,14,false
+2018,sf2,15,se,Sweden,Benjamin Ingrosso,Dance You Off,254,2,171,83,true
+2018,sf2,16,me,Montenegro,Vanja Radovanović,Inje,40,16,23,17,false
+2018,sf2,17,si,Slovenia,Lea Sirk,"Hvala, ne!",132,8,67,65,true
+2018,sf2,18,ua,Ukraine,Mélovin,Under the Ladder,179,6,65,114,true
+2018,f,1,ua,Ukraine,Mélovin,Under the Ladder,130,17,11,119,
+2018,f,2,es,Spain,Amaia and Alfred,Tu canción,61,23,43,18,
+2018,f,3,si,Slovenia,Lea Sirk,"Hvala, ne!",64,22,41,23,
+2018,f,4,lt,Lithuania,Ieva Zasimauskaitė,When We're Old,181,12,90,91,
+2018,f,5,at,Austria,Cesár Sampson,Nobody but You,342,3,271,71,
+2018,f,6,ee,Estonia,Elina Nechayeva,La forza,245,8,143,102,
+2018,f,7,no,Norway,Alexander Rybak,That's How You Write a Song,144,15,60,84,
+2018,f,8,pt,Portugal,Cláudia Pascoal,O jardim,39,26,21,18,
+2018,f,9,gb,United Kingdom,SuRie,Storm,48,24,23,25,
+2018,f,10,rs,Serbia,Sanja Ilić and Balkanika,Nova deca,113,19,38,75,
+2018,f,11,de,Germany,Michael Schulte,You Let Me Walk Alone,340,4,204,136,
+2018,f,12,al,Albania,Eugent Bushpepa,Mall,184,11,126,58,
+2018,f,13,fr,France,Madame Monsieur,Mercy,173,13,114,59,
+2018,f,14,cz,Czechia,Mikolas Josef,Lie to Me,281,6,66,215,
+2018,f,15,dk,Denmark,Rasmussen,Higher Ground,226,9,38,188,
+2018,f,16,au,Australia,Jessica Mauboy,We Got Love,99,20,90,9,
+2018,f,17,fi,Finland,Saara Aalto,Monsters,46,25,23,23,
+2018,f,18,bg,Bulgaria,Equinox,Bones,166,14,100,66,
+2018,f,19,md,Moldova,DoReDoS,My Lucky Day,209,10,94,115,
+2018,f,20,se,Sweden,Benjamin Ingrosso,Dance You Off,274,7,253,21,
+2018,f,21,hu,Hungary,AWS,Viszlát nyár,93,21,28,65,
+2018,f,22,il,Israel,Netta,Toy,529,1,212,317,
+2018,f,23,nl,Netherlands,Waylon,Outlaw in 'Em,121,18,89,32,
+2018,f,24,ie,Ireland,Ryan O'Shaughnessy,Together,136,16,74,62,
+2018,f,25,cy,Cyprus,Eleni Foureira,Fuego,436,2,183,253,
+2018,f,26,it,Italy,Ermal Meta and Fabrizio Moro,Non mi avete fatto niente,308,5,59,249,
+2019,sf1,1,cy,Cyprus,Tamta,Replay,149,9,95,54,true
+2019,sf1,2,me,Montenegro,D mol,Heaven,46,16,31,15,false
+2019,sf1,3,fi,Finland,Darude feat. Sebastian Rejman,Look Away,23,17,9,14,false
+2019,sf1,4,pl,Poland,Tulia,Fire of Love (Pali się),120,11,60,60,false
+2019,sf1,5,si,Slovenia,Zala Kralj and Gašper Šantl,Sebi,167,6,74,93,true
+2019,sf1,6,cz,Czechia,Lake Malawi,Friend of a Friend,242,2,157,85,true
+2019,sf1,7,hu,Hungary,Joci Pápai,Az én apám,97,12,65,32,false
+2019,sf1,8,by,Belarus,Zena,Like It,122,10,78,44,true
+2019,sf1,9,rs,Serbia,Nevena Božović,Kruna,156,7,91,65,true
+2019,sf1,10,be,Belgium,Eliot,Wake Up,70,13,50,20,false
+2019,sf1,11,ge,Georgia,Oto Nemsadze,Keep On Going,62,14,29,33,false
+2019,sf1,12,au,Australia,Kate Miller-Heidke,Zero Gravity,261,1,121,140,true
+2019,sf1,13,is,Iceland,Hatari,Hatrið mun sigra,221,3,70,151,true
+2019,sf1,14,ee,Estonia,Victor Crone,Storm,198,4,65,133,true
+2019,sf1,15,pt,Portugal,Conan Osíris,Telemóveis,51,15,8,43,false
+2019,sf1,16,gr,Greece,Katerine Duska,Better Love,185,5,131,54,true
+2019,sf1,17,sm,San Marino,Serhat,Say Na Na Na,150,8,26,124,true
+2019,sf2,1,am,Armenia,Srbuk,Walking Out,49,16,26,23,false
+2019,sf2,2,ie,Ireland,Sarah McTernan,22,16,18,13,3,false
+2019,sf2,3,md,Moldova,Anna Odobescu,Stay,85,12,58,27,false
+2019,sf2,4,ch,Switzerland,Luca Hänni,She Got Me,232,4,95,137,true
+2019,sf2,5,lv,Latvia,Carousel,That Night,50,15,37,13,false
+2019,sf2,6,ro,Romania,Ester Peony,On a Sunday,71,13,47,24,false
+2019,sf2,7,dk,Denmark,Leonora,Love Is Forever,94,10,53,41,true
+2019,sf2,8,se,Sweden,John Lundvik,Too Late for Love,238,3,150,88,true
+2019,sf2,9,at,Austria,Paenda,Limits,21,17,21,0,false
+2019,sf2,10,hr,Croatia,Roko,The Dream,64,14,26,38,false
+2019,sf2,11,mt,Malta,Michela,Chameleon,157,8,107,50,true
+2019,sf2,12,lt,Lithuania,Jurij Veklenko,Run with the Lions,93,11,16,77,false
+2019,sf2,13,ru,Russia,Sergey Lazarev,Scream,217,6,93,124,true
+2019,sf2,14,al,Albania,Jonida Maliqi,Ktheju tokës,96,9,38,58,true
+2019,sf2,15,no,Norway,Keiino,Spirit in the Sky,210,7,40,170,true
+2019,sf2,16,nl,Netherlands,Duncan Laurence,Arcade,280,1,140,140,true
+2019,sf2,17,mk,North Macedonia,Tamara Todevska,Proud,239,2,155,84,true
+2019,sf2,18,az,Azerbaijan,Chingiz,Truth,224,5,103,121,true
+2019,f,1,mt,Malta,Michela,Chameleon,107,14,87,20,
+2019,f,2,al,Albania,Jonida Maliqi,Ktheju tokës,90,17,43,47,
+2019,f,3,cz,Czechia,Lake Malawi,Friend of a Friend,157,11,150,7,
+2019,f,4,de,Germany,Sisters,Sister,24,25,24,0,
+2019,f,5,ru,Russia,Sergey Lazarev,Scream,370,3,126,244,
+2019,f,6,dk,Denmark,Leonora,Love Is Forever,120,12,69,51,
+2019,f,7,sm,San Marino,Serhat,Say Na Na Na,77,19,12,65,
+2019,f,8,mk,North Macedonia,Tamara Todevska,Proud,305,7,247,58,
+2019,f,9,se,Sweden,John Lundvik,Too Late for Love,334,5,241,93,
+2019,f,10,si,Slovenia,Zala Kralj and Gašper Šantl,Sebi,105,15,46,59,
+2019,f,11,cy,Cyprus,Tamta,Replay,109,13,77,32,
+2019,f,12,nl,Netherlands,Duncan Laurence,Arcade,498,1,237,261,
+2019,f,13,gr,Greece,Katerine Duska,Better Love,74,21,50,24,
+2019,f,14,il,Israel,Kobi Marimi,Home,35,23,0,35,
+2019,f,15,no,Norway,Keiino,Spirit in the Sky,331,6,40,291,
+2019,f,16,gb,United Kingdom,Michael Rice,Bigger than Us,11,26,8,3,
+2019,f,17,is,Iceland,Hatari,Hatrið mun sigra,232,10,46,186,
+2019,f,18,ee,Estonia,Victor Crone,Storm,76,20,28,48,
+2019,f,19,by,Belarus,Zena,Like It,31,24,18,13,
+2019,f,20,az,Azerbaijan,Chingiz,Truth,302,8,202,100,
+2019,f,21,fr,France,Bilal Hassani,Roi,105,16,67,38,
+2019,f,22,it,Italy,Mahmood,Soldi,472,2,219,253,
+2019,f,23,rs,Serbia,Nevena Božović,Kruna,89,18,35,54,
+2019,f,24,ch,Switzerland,Luca Hänni,She Got Me,364,4,152,212,
+2019,f,25,au,Australia,Kate Miller-Heidke,Zero Gravity,284,9,153,131,
+2019,f,26,es,Spain,Miki,La venda,54,22,1,53,
+2021,sf1,1,lt,Lithuania,The Roop,Discoteque,203,4,66,137,true
+2021,sf1,2,si,Slovenia,Ana Soklič,Amen,44,13,36,8,false
+2021,sf1,3,ru,Russia,Manizha,Russian Woman,225,3,117,108,true
+2021,sf1,4,se,Sweden,Tusse,Voices,142,7,91,51,true
+2021,sf1,5,au,Australia,Montaigne,Technicolour,28,14,26,2,false
+2021,sf1,6,mk,North Macedonia,Vasil,Here I Stand,23,15,12,11,false
+2021,sf1,7,ie,Ireland,Lesley Roy,Maps,20,16,16,4,false
+2021,sf1,8,cy,Cyprus,Elena Tsagrinou,El Diablo,170,6,92,78,true
+2021,sf1,9,no,Norway,Tix,Fallen Angel,115,10,38,77,true
+2021,sf1,10,hr,Croatia,Albina,Tick-Tock,110,11,57,53,false
+2021,sf1,11,be,Belgium,Hooverphonic,The Wrong Place,117,9,70,47,true
+2021,sf1,12,il,Israel,Eden Alene,Set Me Free,192,5,99,93,true
+2021,sf1,13,ro,Romania,Roxen,Amnesia,85,12,58,27,false
+2021,sf1,14,az,Azerbaijan,Efendi,Mata Hari,138,8,47,91,true
+2021,sf1,15,ua,Ukraine,Go_A,Shum,267,2,103,164,true
+2021,sf1,16,mt,Malta,Destiny,Je me casse,325,1,174,151,true
+2021,sf2,1,sm,San Marino,Senhit,Adrenalina,118,9,76,42,true
+2021,sf2,2,ee,Estonia,Uku Suviste,The Lucky One,58,13,29,29,false
+2021,sf2,3,cz,Czechia,Benny Cristo,Omaga,23,15,23,0,false
+2021,sf2,4,gr,Greece,Stefania,Last Dance,184,6,104,80,true
+2021,sf2,5,at,Austria,Vincent Bueno,Amen,66,12,53,13,false
+2021,sf2,6,pl,Poland,Rafał,The Ride,35,14,18,17,false
+2021,sf2,7,md,Moldova,Natalia Gordienko,Sugar,179,7,56,123,true
+2021,sf2,8,is,Iceland,Daði og Gagnamagnið,10 Years,288,2,140,148,true
+2021,sf2,9,rs,Serbia,Hurricane,Loco loco,124,8,56,68,true
+2021,sf2,10,ge,Georgia,Tornike Kipiani,You,16,16,1,15,false
+2021,sf2,11,al,Albania,Anxhela Peristeri,Karma,112,10,74,38,true
+2021,sf2,12,pt,Portugal,The Black Mamba,Love Is on My Side,239,4,128,111,true
+2021,sf2,13,bg,Bulgaria,Victoria,Growing Up Is Getting Old,250,3,149,101,true
+2021,sf2,14,fi,Finland,Blind Channel,Dark Side,234,5,84,150,true
+2021,sf2,15,lv,Latvia,Samanta Tīna,The Moon Is Rising,14,17,4,10,false
+2021,sf2,16,ch,Switzerland,Gjon's Tears,Tout l'univers,291,1,156,135,true
+2021,sf2,17,dk,Denmark,Fyr og Flamme,Øve os på hinanden,89,11,9,80,false
+2021,f,1,cy,Cyprus,Elena Tsagrinou,El Diablo,94,16,50,44,
+2021,f,2,al,Albania,Anxhela Peristeri,Karma,57,21,22,35,
+2021,f,3,il,Israel,Eden Alene,Set Me Free,93,17,73,20,
+2021,f,4,be,Belgium,Hooverphonic,The Wrong Place,74,19,71,3,
+2021,f,5,ru,Russia,Manizha,Russian Woman,204,9,104,100,
+2021,f,6,mt,Malta,Destiny,Je me casse,255,7,208,47,
+2021,f,7,pt,Portugal,The Black Mamba,Love Is on My Side,153,12,126,27,
+2021,f,8,rs,Serbia,Hurricane,Loco loco,102,15,20,82,
+2021,f,9,gb,United Kingdom,James Newman,Embers,0,26,0,0,
+2021,f,10,gr,Greece,Stefania,Last Dance,170,10,91,79,
+2021,f,11,ch,Switzerland,Gjon's Tears,Tout l'univers,432,3,267,165,
+2021,f,12,is,Iceland,Daði og Gagnamagnið,10 Years,378,4,198,180,
+2021,f,13,es,Spain,Blas Cantó,Voy a quedarme,6,24,6,0,
+2021,f,14,md,Moldova,Natalia Gordienko,Sugar,115,13,53,62,
+2021,f,15,de,Germany,Jendrik,I Don't Feel Hate,3,25,3,0,
+2021,f,16,fi,Finland,Blind Channel,Dark Side,301,6,83,218,
+2021,f,17,bg,Bulgaria,Victoria,Growing Up Is Getting Old,170,11,140,30,
+2021,f,18,lt,Lithuania,The Roop,Discoteque,220,8,55,165,
+2021,f,19,ua,Ukraine,Go_A,Shum,364,5,97,267,
+2021,f,20,fr,France,Barbara Pravi,Voilà,499,2,248,251,
+2021,f,21,az,Azerbaijan,Efendi,Mata Hari,65,20,32,33,
+2021,f,22,no,Norway,Tix,Fallen Angel,75,18,15,60,
+2021,f,23,nl,Netherlands,Jeangu Macrooy,Birth of a New Age,11,23,11,0,
+2021,f,24,it,Italy,Måneskin,Zitti e buoni,524,1,206,318,
+2021,f,25,se,Sweden,Tusse,Voices,109,14,46,63,
+2021,f,26,sm,San Marino,Senhit,Adrenalina,50,22,37,13,
+2022,sf1,1,al,Albania,Ronela Hajati,Sekret,58,12,12,46,false
+2022,sf1,2,lv,Latvia,Citi Zēni,Eat Your Salad,55,14,39,16,false
+2022,sf1,3,lt,Lithuania,Monika Liu,Sentimentai,159,7,56,103,true
+2022,sf1,4,ch,Switzerland,Marius Bear,Boys Do Cry,118,9,107,11,true
+2022,sf1,5,si,Slovenia,LPS,Disko,15,17,7,8,false
+2022,sf1,6,ua,Ukraine,Kalush Orchestra,Stefania,337,1,135,202,true
+2022,sf1,7,bg,Bulgaria,Intelligent Music Project,Intention,29,16,11,18,false
+2022,sf1,8,nl,Netherlands,S10,De diepte,221,2,142,79,true
+2022,sf1,9,md,Moldova,Zdob și Zdub and Advahov Brothers,Trenulețul,154,8,19,135,true
+2022,sf1,10,pt,Portugal,Maro,"Saudade, saudade",208,4,121,87,true
+2022,sf1,11,hr,Croatia,Mia Dimšić,Guilty Pleasure,75,11,42,33,false
+2022,sf1,12,dk,Denmark,Reddi,The Show,55,13,35,20,false
+2022,sf1,13,at,Austria,Lumix feat. Pia Maria,Halo,42,15,6,36,false
+2022,sf1,14,is,Iceland,Systur,Með hækkandi sól,103,10,64,39,true
+2022,sf1,15,gr,Greece,Amanda Georgiadi Tenfjord,Die Together,211,3,151,60,true
+2022,sf1,16,no,Norway,Subwoolfer,Give That Wolf a Banana,177,6,73,104,true
+2022,sf1,17,am,Armenia,Rosa Linn,Snap,187,5,82,105,true
+2022,sf2,1,fi,Finland,The Rasmus,Jezebel,162,7,63,99,true
+2022,sf2,2,il,Israel,Michael Ben David,I.M,61,13,34,27,false
+2022,sf2,3,rs,Serbia,Konstrakta,In corpore sano,237,3,63,174,true
+2022,sf2,4,az,Azerbaijan,Nadir Rustamli,Fade to Black,96,10,96,0,true
+2022,sf2,5,ge,Georgia,Circus Mircus,Lock Me In,22,18,13,9,false
+2022,sf2,6,mt,Malta,Emma Muscat,I Am What I Am,47,16,27,20,false
+2022,sf2,7,sm,San Marino,Achille Lauro,Stripper,50,14,21,29,false
+2022,sf2,8,au,Australia,Sheldon Riley,Not the Same,243,2,169,74,true
+2022,sf2,9,cy,Cyprus,Andromache,Ela,63,12,9,54,false
+2022,sf2,10,ie,Ireland,Brooke,That's Rich,47,15,12,35,false
+2022,sf2,11,mk,North Macedonia,Andrea,Circles,76,11,56,20,false
+2022,sf2,12,ee,Estonia,Stefan,Hope,209,5,113,96,true
+2022,sf2,13,ro,Romania,Wrs,Llámame,118,9,18,100,true
+2022,sf2,14,pl,Poland,Ochman,River,198,6,84,114,true
+2022,sf2,15,me,Montenegro,Vladana,Breathe,33,17,11,22,false
+2022,sf2,16,be,Belgium,Jérémie Makiese,Miss You,151,8,105,46,true
+2022,sf2,17,se,Sweden,Cornelia Jakobs,Hold Me Closer,396,1,222,174,true
+2022,sf2,18,cz,Czechia,We Are Domi,Lights Off,227,4,102,125,true
+2022,f,1,cz,Czechia,We Are Domi,Lights Off,38,22,33,5,
+2022,f,2,ro,Romania,Wrs,Llámame,65,18,12,53,
+2022,f,3,pt,Portugal,Maro,"Saudade, saudade",207,9,171,36,
+2022,f,4,fi,Finland,The Rasmus,Jezebel,38,21,12,26,
+2022,f,5,ch,Switzerland,Marius Bear,Boys Do Cry,78,17,78,0,
+2022,f,6,fr,France,Alvan and Ahez,Fulenn,17,24,9,8,
+2022,f,7,no,Norway,Subwoolfer,Give That Wolf a Banana,182,10,36,146,
+2022,f,8,am,Armenia,Rosa Linn,Snap,61,20,40,21,
+2022,f,9,it,Italy,Mahmood and Blanco,Brividi,268,6,158,110,
+2022,f,10,es,Spain,Chanel,SloMo,459,3,231,228,
+2022,f,11,nl,Netherlands,S10,De diepte,171,11,129,42,
+2022,f,12,ua,Ukraine,Kalush Orchestra,Stefania,631,1,192,439,
+2022,f,13,de,Germany,Malik Harris,Rockstars,6,25,0,6,
+2022,f,14,lt,Lithuania,Monika Liu,Sentimentai,128,14,35,93,
+2022,f,15,az,Azerbaijan,Nadir Rustamli,Fade to Black,106,16,103,3,
+2022,f,16,be,Belgium,Jérémie Makiese,Miss You,64,19,59,5,
+2022,f,17,gr,Greece,Amanda Georgiadi Tenfjord,Die Together,215,8,158,57,
+2022,f,18,is,Iceland,Systur,Með hækkandi sól,20,23,10,10,
+2022,f,19,md,Moldova,Zdob și Zdub and Advahov Brothers,Trenulețul,253,7,14,239,
+2022,f,20,se,Sweden,Cornelia Jakobs,Hold Me Closer,438,4,258,180,
+2022,f,21,au,Australia,Sheldon Riley,Not the Same,125,15,123,2,
+2022,f,22,gb,United Kingdom,Sam Ryder,Space Man,466,2,283,183,
+2022,f,23,pl,Poland,Ochman,River,151,12,46,105,
+2022,f,24,rs,Serbia,Konstrakta,In corpore sano,312,5,87,225,
+2022,f,25,ee,Estonia,Stefan,Hope,141,13,43,98,
+2023,sf1,1,no,Norway,Alessandra,Queen of Kings,102,6,,102,true
+2023,sf1,2,mt,Malta,The Busker,Dance (Our Own Party),3,15,,3,false
+2023,sf1,3,rs,Serbia,Luke Black,Samo mi se spava,37,10,,37,true
+2023,sf1,4,lv,Latvia,Sudden Lights,Aijā,34,11,,34,false
+2023,sf1,5,pt,Portugal,Mimicat,Ai coração,74,9,,74,true
+2023,sf1,6,ie,Ireland,Wild Youth,We Are One,10,12,,10,false
+2023,sf1,7,hr,Croatia,Let 3,Mama ŠČ!,76,8,,76,true
+2023,sf1,8,ch,Switzerland,Remo Forrer,Watergun,97,7,,97,true
+2023,sf1,9,il,Israel,Noa Kirel,Unicorn,127,3,,127,true
+2023,sf1,10,md,Moldova,Pasha Parfeni,Soarele și luna,109,5,,109,true
+2023,sf1,11,se,Sweden,Loreen,Tattoo,135,2,,135,true
+2023,sf1,12,az,Azerbaijan,TuralTuranX,Tell Me More,4,14,,4,false
+2023,sf1,13,cz,Czechia,Vesna,My Sister's Crown,110,4,,110,true
+2023,sf1,14,nl,Netherlands,Mia Nicolai and Dion Cooper,Burning Daylight,7,13,,7,false
+2023,sf1,15,fi,Finland,Käärijä,Cha Cha Cha,177,1,,177,true
+2023,sf2,1,dk,Denmark,Reiley,Breaking My Heart,6,14,,6,false
+2023,sf2,2,am,Armenia,Brunette,Future Lover,99,6,,99,true
+2023,sf2,3,ro,Romania,Theodor Andrei,D.G.T. (Off and On),0,15,,0,false
+2023,sf2,4,ee,Estonia,Alika,Bridges,74,10,,74,true
+2023,sf2,5,be,Belgium,Gustaph,Because of You,90,8,,90,true
+2023,sf2,6,cy,Cyprus,Andrew Lambrou,Break a Broken Heart,94,7,,94,true
+2023,sf2,7,is,Iceland,Diljá,Power,44,11,,44,false
+2023,sf2,8,gr,Greece,Victor Vernicos,What They Say,14,13,,14,false
+2023,sf2,9,pl,Poland,Blanka,Solo,124,3,,124,true
+2023,sf2,10,si,Slovenia,Joker Out,Carpe Diem,103,5,,103,true
+2023,sf2,11,ge,Georgia,Iru,Echo,33,12,,33,false
+2023,sf2,12,sm,San Marino,Piqued Jacks,Like an Animal,0,16,,0,false
+2023,sf2,13,at,Austria,Teya and Salena,Who the Hell Is Edgar?,137,2,,137,true
+2023,sf2,14,al,Albania,Albina and Familja Kelmendi,Duje,83,9,,83,true
+2023,sf2,15,lt,Lithuania,Monika Linkytė,Stay,110,4,,110,true
+2023,sf2,16,au,Australia,Voyager,Promise,149,1,,149,true
+2023,f,1,at,Austria,Teya and Salena,Who the Hell Is Edgar?,120,15,104,16,
+2023,f,2,pt,Portugal,Mimicat,Ai coração,59,23,43,16,
+2023,f,3,ch,Switzerland,Remo Forrer,Watergun,92,20,61,31,
+2023,f,4,pl,Poland,Blanka,Solo,93,19,12,81,
+2023,f,5,rs,Serbia,Luke Black,Samo mi se spava,30,24,14,16,
+2023,f,6,fr,France,La Zarra,Évidemment,104,16,54,50,
+2023,f,7,cy,Cyprus,Andrew Lambrou,Break a Broken Heart,126,12,68,58,
+2023,f,8,es,Spain,Blanca Paloma,Eaea,100,17,95,5,
+2023,f,9,se,Sweden,Loreen,Tattoo,583,1,340,243,
+2023,f,10,al,Albania,Albina and Familja Kelmendi,Duje,76,22,17,59,
+2023,f,11,it,Italy,Marco Mengoni,Due vite,350,4,176,174,
+2023,f,12,ee,Estonia,Alika,Bridges,168,8,146,22,
+2023,f,13,fi,Finland,Käärijä,Cha Cha Cha,526,2,150,376,
+2023,f,14,cz,Czechia,Vesna,My Sister's Crown,129,10,94,35,
+2023,f,15,au,Australia,Voyager,Promise,151,9,130,21,
+2023,f,16,be,Belgium,Gustaph,Because of You,182,7,127,55,
+2023,f,17,am,Armenia,Brunette,Future Lover,122,14,69,53,
+2023,f,18,md,Moldova,Pasha Parfeni,Soarele și luna,96,18,20,76,
+2023,f,19,ua,Ukraine,Tvorchi,Heart of Steel,243,6,54,189,
+2023,f,20,no,Norway,Alessandra,Queen of Kings,268,5,52,216,
+2023,f,21,de,Germany,Lord of the Lost,Blood & Glitter,18,26,3,15,
+2023,f,22,lt,Lithuania,Monika Linkytė,Stay,127,11,81,46,
+2023,f,23,il,Israel,Noa Kirel,Unicorn,362,3,177,185,
+2023,f,24,si,Slovenia,Joker Out,Carpe Diem,78,21,33,45,
+2023,f,25,hr,Croatia,Let 3,Mama ŠČ!,123,13,11,112,
+2023,f,26,gb,United Kingdom,Mae Muller,I Wrote a Song,24,25,15,9,
+2024,sf1,1,cy,Cyprus,Silia Kapsis,Liar,67,6,,67,true
+2024,sf1,2,rs,Serbia,Teya Dora,Ramonda,47,10,,47,true
+2024,sf1,3,lt,Lithuania,Silvester Belt,Luktelk,119,4,,119,true
+2024,sf1,4,ie,Ireland,Bambie Thug,Doomsday Blue,124,3,,124,true
+2024,sf1,5,ua,Ukraine,Alyona Alyona and Jerry Heil,Teresa & Maria,173,2,,173,true
+2024,sf1,6,pl,Poland,Luna,The Tower,35,12,,35,false
+2024,sf1,7,hr,Croatia,Baby Lasagna,Rim Tim Tagi Dim,177,1,,177,true
+2024,sf1,8,is,Iceland,Hera Björk,Scared of Heights,3,15,,3,false
+2024,sf1,9,si,Slovenia,Raiven,Veronika,51,9,,51,true
+2024,sf1,10,fi,Finland,Windows95man,No Rules!,59,7,,59,true
+2024,sf1,11,md,Moldova,Natalia Barbu,In the Middle,20,13,,20,false
+2024,sf1,12,az,Azerbaijan,Fahree feat. Ilkin Dovlatov,Özünlə apar,11,14,,11,false
+2024,sf1,13,au,Australia,Electric Fields,One Milkali (One Blood),41,11,,41,false
+2024,sf1,14,pt,Portugal,Iolanda,Grito,58,8,,58,true
+2024,sf1,15,lu,Luxembourg,Tali,Fighter,117,5,,117,true
+2024,sf2,1,mt,Malta,Sarah Bonnici,Loop,13,16,,13,false
+2024,sf2,2,al,Albania,Besa,Titan,14,15,,14,false
+2024,sf2,3,gr,Greece,Marina Satti,Zari,86,5,,86,true
+2024,sf2,4,ch,Switzerland,Nemo,The Code,132,4,,132,true
+2024,sf2,5,cz,Czechia,Aiko,Pedestal,38,11,,38,false
+2024,sf2,6,at,Austria,Kaleen,We Will Rave,46,9,,46,true
+2024,sf2,7,dk,Denmark,Saba,Sand,36,12,,36,false
+2024,sf2,8,am,Armenia,Ladaniva,Jako,137,3,,137,true
+2024,sf2,9,lv,Latvia,Dons,Hollow,72,7,,72,true
+2024,sf2,10,sm,San Marino,Megara,11:11,16,14,,16,false
+2024,sf2,11,ge,Georgia,Nutsa Buzaladze,Firefighter,54,8,,54,true
+2024,sf2,12,be,Belgium,Mustii,Before the Party's Over,18,13,,18,false
+2024,sf2,13,ee,Estonia,5miinust and Puuluup,(Nendest) narkootikumidest ei tea me (küll) midagi,79,6,,79,true
+2024,sf2,14,il,Israel,Eden Golan,Hurricane,194,1,,194,true
+2024,sf2,15,no,Norway,Gåte,Ulveham,43,10,,43,true
+2024,sf2,16,nl,Netherlands,Joost Klein,Europapa,182,2,,182,true
+2024,f,1,se,Sweden,Marcus & Martinus,Unforgettable,174,9,125,49,
+2024,f,2,ua,Ukraine,Alyona Alyona and Jerry Heil,Teresa & Maria,453,3,146,307,
+2024,f,3,de,Germany,Isaak,Always on the Run,117,12,99,18,
+2024,f,4,lu,Luxembourg,Tali,Fighter,103,13,83,20,
+2024,f,5,nl,Netherlands,Joost Klein,Europapa,,,,,
+2024,f,6,il,Israel,Eden Golan,Hurricane,375,5,52,323,
+2024,f,7,lt,Lithuania,Silvester Belt,Luktelk,90,14,32,58,
+2024,f,8,es,Spain,Nebulossa,Zorra,30,22,19,11,
+2024,f,9,ee,Estonia,5miinust and Puuluup,(Nendest) narkootikumidest ei tea me (küll) midagi,37,20,4,33,
+2024,f,10,ie,Ireland,Bambie Thug,Doomsday Blue,278,6,142,136,
+2024,f,11,lv,Latvia,Dons,Hollow,64,16,36,28,
+2024,f,12,gr,Greece,Marina Satti,Zari,126,11,41,85,
+2024,f,13,gb,United Kingdom,Olly Alexander,Dizzy,46,18,46,0,
+2024,f,14,no,Norway,Gåte,Ulveham,16,25,12,4,
+2024,f,15,it,Italy,Angelina Mango,La noia,268,7,164,104,
+2024,f,16,rs,Serbia,Teya Dora,Ramonda,54,17,22,32,
+2024,f,17,fi,Finland,Windows95man,No Rules!,38,19,7,31,
+2024,f,18,pt,Portugal,Iolanda,Grito,152,10,139,13,
+2024,f,19,am,Armenia,Ladaniva,Jako,183,8,101,82,
+2024,f,20,cy,Cyprus,Silia Kapsis,Liar,78,15,34,44,
+2024,f,21,ch,Switzerland,Nemo,The Code,591,1,365,226,
+2024,f,22,si,Slovenia,Raiven,Veronika,27,23,15,12,
+2024,f,23,hr,Croatia,Baby Lasagna,Rim Tim Tagi Dim,547,2,210,337,
+2024,f,24,ge,Georgia,Nutsa Buzaladze,Firefighter,34,21,15,19,
+2024,f,25,fr,France,Slimane,Mon amour,445,4,218,227,
+2024,f,26,at,Austria,Kaleen,We Will Rave,24,24,19,5,
+2025,sf1,1,is,Iceland,Væb,Róa,97,6,,97,true
+2025,sf1,2,pl,Poland,Justyna Steczkowska,Gaja,85,7,,85,true
+2025,sf1,3,si,Slovenia,Klemen,How Much Time Do We Have Left,23,13,,23,false
+2025,sf1,4,ee,Estonia,Tommy Cash,Espresso Macchiato,113,5,,113,true
+2025,sf1,5,ua,Ukraine,Ziferblat,Bird of Pray,137,1,,137,true
+2025,sf1,6,se,Sweden,KAJ,Bara bada bastu,118,4,,118,true
+2025,sf1,7,pt,Portugal,Napa,Deslocado,56,9,,56,true
+2025,sf1,8,no,Norway,Kyle Alessandro,Lighter,82,8,,82,true
+2025,sf1,9,be,Belgium,Red Sebastian,Strobe Lights,23,14,,23,false
+2025,sf1,10,az,Azerbaijan,Mamagama,Run with U,7,15,,7,false
+2025,sf1,11,sm,San Marino,Gabry Ponte,Tutta l'Italia,46,10,,46,true
+2025,sf1,12,al,Albania,Shkodra Elektronike,Zjerm,122,2,,122,true
+2025,sf1,13,nl,Netherlands,Claude,C'est la vie,121,3,,121,true
+2025,sf1,14,hr,Croatia,Marko Bošnjak,Poison Cake,28,12,,28,false
+2025,sf1,15,cy,Cyprus,Theo Evan,Shh,44,11,,44,false
+2025,sf2,1,au,Australia,Go-Jo,Milkshake Man,41,11,,41,false
+2025,sf2,2,me,Montenegro,Nina Žižić,Dobrodošli,12,16,,12,false
+2025,sf2,3,ie,Ireland,Emmy,Laika Party,28,13,,28,false
+2025,sf2,4,lv,Latvia,Tautumeitas,Bur man laimi,130,2,,130,true
+2025,sf2,5,am,Armenia,Parg,Survivor,51,10,,51,true
+2025,sf2,6,at,Austria,JJ,Wasted Love,104,5,,104,true
+2025,sf2,7,gr,Greece,Klavdia,Asteromata,112,4,,112,true
+2025,sf2,8,lt,Lithuania,Katarsis,Tavo akys,103,6,,103,true
+2025,sf2,9,mt,Malta,Miriana Conte,Serving,53,9,,53,true
+2025,sf2,10,ge,Georgia,Mariam Shengelia,Freedom,28,15,,28,false
+2025,sf2,11,dk,Denmark,Sissal,Hallucination,61,8,,61,true
+2025,sf2,12,cz,Czechia,Adonxs,Kiss Kiss Goodbye,29,12,,29,false
+2025,sf2,13,lu,Luxembourg,Laura Thorn,La poupée monte le son,62,7,,62,true
+2025,sf2,14,il,Israel,Yuval Raphael,New Day Will Rise,203,1,,203,true
+2025,sf2,15,rs,Serbia,Princ,Mila,28,14,,28,false
+2025,sf2,16,fi,Finland,Erika Vikman,Ich komme,115,3,,115,true
+2025,f,1,no,Norway,Kyle Alessandro,Lighter,89,18,22,67,
+2025,f,2,lu,Luxembourg,Laura Thorn,La poupée monte le son,47,22,23,24,
+2025,f,3,ee,Estonia,Tommy Cash,Espresso Macchiato,356,3,98,258,
+2025,f,4,il,Israel,Yuval Raphael,New Day Will Rise,357,2,60,297,
+2025,f,5,lt,Lithuania,Katarsis,Tavo akys,96,16,34,62,
+2025,f,6,es,Spain,Melody,Esa diva,37,24,27,10,
+2025,f,7,ua,Ukraine,Ziferblat,Bird of Pray,218,9,60,158,
+2025,f,8,gb,United Kingdom,Remember Monday,What the Hell Just Happened?,88,19,88,0,
+2025,f,9,at,Austria,JJ,Wasted Love,436,1,258,178,
+2025,f,10,is,Iceland,Væb,Róa,33,25,0,33,
+2025,f,11,lv,Latvia,Tautumeitas,Bur man laimi,158,13,116,42,
+2025,f,12,nl,Netherlands,Claude,C'est la vie,175,12,133,42,
+2025,f,13,fi,Finland,Erika Vikman,Ich komme,196,11,88,108,
+2025,f,14,it,Italy,Lucio Corsi,Volevo essere un duro,256,5,159,97,
+2025,f,15,pl,Poland,Justyna Steczkowska,Gaja,156,14,17,139,
+2025,f,16,de,Germany,Abor & Tynna,Baller,151,15,77,74,
+2025,f,17,gr,Greece,Klavdia,Asteromata,231,6,105,126,
+2025,f,18,am,Armenia,Parg,Survivor,72,20,42,30,
+2025,f,19,ch,Switzerland,Zoë Më,Voyage,214,10,214,0,
+2025,f,20,mt,Malta,Miriana Conte,Serving,91,17,83,8,
+2025,f,21,pt,Portugal,Napa,Deslocado,50,21,37,13,
+2025,f,22,dk,Denmark,Sissal,Hallucination,47,23,45,2,
+2025,f,23,se,Sweden,KAJ,Bara bada bastu,321,4,126,195,
+2025,f,24,fr,France,Louane,Maman,230,7,180,50,
+2025,f,25,sm,San Marino,Gabry Ponte,Tutta l'Italia,27,26,9,18,
+2025,f,26,al,Albania,Shkodra Elektronike,Zjerm,218,8,45,173,
+2026,sf1,1,md,Moldova,Satoshi,"Viva, Moldova!",208,4,62,146,true
+2026,sf1,2,se,Sweden,Felicia,My System,96,9,79,17,true
+2026,sf1,3,hr,Croatia,Lelek,Andromeda,175,6,85,90,true
+2026,sf1,4,gr,Greece,Akylas,Ferto,159,7,88,71,true
+2026,sf1,5,pt,Portugal,Bandidos do Cante,Rosa,74,12,39,35,false
+2026,sf1,6,ge,Georgia,Bzikebi,On Replay,5,15,3,2,false
+2026,sf1,7,fi,Finland,Linda Lampenius and Pete Parkkonen,Liekinheitin,227,3,127,100,true
+2026,sf1,8,me,Montenegro,Tamara Živković,Nova zora,71,13,26,45,false
+2026,sf1,9,ee,Estonia,Vanilla Ninja,Too Epic to Be True,79,11,33,46,false
+2026,sf1,10,il,Israel,Noam Bettan,Michelle,269,1,106,163,true
+2026,sf1,11,be,Belgium,Essyla,Dancing on the Ice,91,10,81,10,true
+2026,sf1,12,lt,Lithuania,Lion Ceccah,Sólo quiero más,101,8,46,55,true
+2026,sf1,13,sm,San Marino,Senhit,Superstar,41,14,18,23,false
+2026,sf1,14,pl,Poland,Alicja,Pray,247,2,137,110,true
+2026,sf1,15,rs,Serbia,Lavina,Kraj mene,187,5,56,131,true
+2026,sf2,1,bg,Bulgaria,Dara,Bangaranga,278,1,94,184,true
+2026,sf2,2,az,Azerbaijan,Jiva,Just Go,2,15,2,0,false
+2026,sf2,3,ro,Romania,Alexandra Căpitănescu,Choke Me,234,2,87,147,true
+2026,sf2,4,lu,Luxembourg,Eva Marija,Mother Nature,60,12,26,34,false
+2026,sf2,5,cz,Czechia,Daniel Zizka,Crossroads,142,9,108,34,true
+2026,sf2,6,am,Armenia,Simón,Paloma Rumba,49,14,30,19,false
+2026,sf2,7,ch,Switzerland,Veronica Fusaro,Alice,108,11,48,60,false
+2026,sf2,8,cy,Cyprus,Antigoni,Jalla,122,10,47,75,true
+2026,sf2,9,lv,Latvia,Atvara,Ēnā,49,13,28,21,false
+2026,sf2,10,dk,Denmark,Søren Torpegaard Lund,Før vi går hjem,199,5,124,75,true
+2026,sf2,11,au,Australia,Delta Goodrem,Eclipse,222,3,137,85,true
+2026,sf2,12,ua,Ukraine,Leléka,Ridnym,174,6,75,99,true
+2026,sf2,13,al,Albania,Alis,Nân,158,7,45,113,true
+2026,sf2,14,mt,Malta,Aidan,Bella,143,8,84,59,true
+2026,sf2,15,no,Norway,Jonas Lovv,Ya Ya Ya,206,4,109,97,true
+2026,f,1,dk,Denmark,Søren Torpegaard Lund,Før vi går hjem,243,7,165,78,
+2026,f,2,de,Germany,Sarah Engels,Fire,12,23,12,0,
+2026,f,3,il,Israel,Noam Bettan,Michelle,343,2,123,220,
+2026,f,4,be,Belgium,Essyla,Dancing on the Ice,36,21,36,0,
+2026,f,5,al,Albania,Alis,Nân,145,13,60,85,
+2026,f,6,gr,Greece,Akylas,Ferto,220,10,73,147,
+2026,f,7,ua,Ukraine,Leléka,Ridnym,221,9,54,167,
+2026,f,8,au,Australia,Delta Goodrem,Eclipse,287,4,165,122,
+2026,f,9,rs,Serbia,Lavina,Kraj mene,90,17,38,52,
+2026,f,10,mt,Malta,Aidan,Bella,89,18,81,8,
+2026,f,11,cz,Czechia,Daniel Zizka,Crossroads,113,16,104,9,
+2026,f,12,bg,Bulgaria,Dara,Bangaranga,516,1,204,312,
+2026,f,13,hr,Croatia,Lelek,Andromeda,124,15,53,71,
+2026,f,14,gb,United Kingdom,Look Mum No Computer,"Eins, Zwei, Drei",1,25,1,0,
+2026,f,15,fr,France,Monroe,Regarde!,158,11,144,14,
+2026,f,16,md,Moldova,Satoshi,"Viva, Moldova!",226,8,43,183,
+2026,f,17,fi,Finland,Linda Lampenius and Pete Parkkonen,Liekinheitin,279,6,141,138,
+2026,f,18,pl,Poland,Alicja,Pray,150,12,133,17,
+2026,f,19,lt,Lithuania,Lion Ceccah,Sólo quiero más,22,22,10,12,
+2026,f,20,se,Sweden,Felicia,My System,51,20,35,16,
+2026,f,21,cy,Cyprus,Antigoni,Jalla,75,19,41,34,
+2026,f,22,it,Italy,Sal Da Vinci,Per sempre sì,281,5,134,147,
+2026,f,23,no,Norway,Jonas Lovv,Ya Ya Ya,134,14,115,19,
+2026,f,24,ro,Romania,Alexandra Căpitănescu,Choke Me,296,3,64,232,
+2026,f,25,at,Austria,Cosmó,Tanzschein,6,24,1,5,

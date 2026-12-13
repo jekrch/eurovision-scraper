@@ -1,0 +1,442 @@
+{
+  "generator": "eurovision-scraper",
+  "version": "dev",
+  "generated_at": "2026-12-13T16:30:04Z",
+  "source": "English Wikipedia, https://en.wikipedia.org/",
+  "license": "Text and data derived from Wikipedia are available under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+  "pages": [
+    {
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1956",
+      "revision_id": 1390980216,
+      "fetched_at": "2026-12-13T16:20:51.305010931Z"
+    },
+    {
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1957",
+      "revision_id": 1390405718,
+      "fetched_at": "2026-12-13T16:20:52.127947975Z"
+    },
+    {
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1958",
+      "revision_id": 1390405735,
+      "fetched_at": "2026-12-13T16:20:53.126945608Z"
+    },
+    {
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1959",
+      "revision_id": 1390405747,
+      "fetched_at": "2026-12-13T16:20:54.116473081Z"
+    },
+    {
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1960",
+      "revision_id": 1390405763,
+      "fetched_at": "2026-12-13T16:20:55.124476908Z"
+    },
+    {
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1961",
+      "revision_id": 1390405775,
+      "fetched_at": "2026-12-13T16:20:56.130700537Z"
+    },
+    {
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1962",
+      "revision_id": 1390405787,
+      "fetched_at": "2026-12-13T16:20:57.111394081Z"
+    },
+    {
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1963",
+      "revision_id": 1390405800,
+      "fetched_at": "2026-12-13T16:20:58.154894018Z"
+    },
+    {
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1964",
+      "revision_id": 1390405820,
+      "fetched_at": "2026-12-13T16:20:59.162885757Z"
+    },
+    {
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1965",
+      "revision_id": 1390405837,
+      "fetched_at": "2026-12-13T16:21:00.158000693Z"
+    },
+    {
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1966",
+      "revision_id": 1390405852,
+      "fetched_at": "2026-12-13T16:21:01.126510214Z"
+    },
+    {
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1967",
+      "revision_id": 1390405871,
+      "fetched_at": "2026-12-13T16:21:02.171439711Z"
+    },
+    {
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1968",
+      "revision_id": 1390405882,
+      "fetched_at": "2026-12-13T16:21:03.148308784Z"
+    },
+    {
+      "year": 1969,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1969",
+      "revision_id": 1390405897,
+      "fetched_at": "2026-12-13T16:21:04.115703739Z"
+    },
+    {
+      "year": 1970,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1970",
+      "revision_id": 1390405916,
+      "fetched_at": "2026-12-13T16:21:05.152216071Z"
+    },
+    {
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1971",
+      "revision_id": 1391069467,
+      "fetched_at": "2026-12-13T16:21:06.132671536Z"
+    },
+    {
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1972",
+      "revision_id": 1390462176,
+      "fetched_at": "2026-12-13T16:21:07.132103748Z"
+    },
+    {
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1973",
+      "revision_id": 1390405968,
+      "fetched_at": "2026-12-13T16:21:08.159473274Z"
+    },
+    {
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1974",
+      "revision_id": 1390405982,
+      "fetched_at": "2026-12-13T16:21:09.116196398Z"
+    },
+    {
+      "year": 1975,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1975",
+      "revision_id": 1390405994,
+      "fetched_at": "2026-12-13T16:21:10.134727926Z"
+    },
+    {
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1976",
+      "revision_id": 1390406010,
+      "fetched_at": "2026-12-13T16:21:11.167497993Z"
+    },
+    {
+      "year": 1977,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1977",
+      "revision_id": 1390406024,
+      "fetched_at": "2026-12-13T16:21:12.129902029Z"
+    },
+    {
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1978",
+      "revision_id": 1390406038,
+      "fetched_at": "2026-12-13T16:21:13.129608211Z"
+    },
+    {
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1979",
+      "revision_id": 1390406055,
+      "fetched_at": "2026-12-13T16:21:14.125409523Z"
+    },
+    {
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1980",
+      "revision_id": 1390406077,
+      "fetched_at": "2026-12-13T16:21:15.17364478Z"
+    },
+    {
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1981",
+      "revision_id": 1390406092,
+      "fetched_at": "2026-12-13T16:21:16.174947861Z"
+    },
+    {
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1982",
+      "revision_id": 1390406106,
+      "fetched_at": "2026-12-13T16:21:17.170095445Z"
+    },
+    {
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1983",
+      "revision_id": 1390406126,
+      "fetched_at": "2026-12-13T16:21:18.113592082Z"
+    },
+    {
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1984",
+      "revision_id": 1390406140,
+      "fetched_at": "2026-12-13T16:21:19.1326877Z"
+    },
+    {
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1985",
+      "revision_id": 1390406156,
+      "fetched_at": "2026-12-13T16:21:20.171438741Z"
+    },
+    {
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1986",
+      "revision_id": 1390406170,
+      "fetched_at": "2026-12-13T16:21:21.131401132Z"
+    },
+    {
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1987",
+      "revision_id": 1390406181,
+      "fetched_at": "2026-12-13T16:21:22.113660862Z"
+    },
+    {
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1988",
+      "revision_id": 1390406200,
+      "fetched_at": "2026-12-13T16:21:23.122374842Z"
+    },
+    {
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1989",
+      "revision_id": 1390406218,
+      "fetched_at": "2026-12-13T16:21:24.112757978Z"
+    },
+    {
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1990",
+      "revision_id": 1390406236,
+      "fetched_at": "2026-12-13T16:21:25.114811889Z"
+    },
+    {
+      "year": 1991,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1991",
+      "revision_id": 1390406246,
+      "fetched_at": "2026-12-13T16:21:26.164137542Z"
+    },
+    {
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1992",
+      "revision_id": 1390535043,
+      "fetched_at": "2026-12-13T16:21:27.134057597Z"
+    },
+    {
+      "year": 1993,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1993",
+      "revision_id": 1390535060,
+      "fetched_at": "2026-12-13T16:21:28.112131024Z"
+    },
+    {
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1994",
+      "revision_id": 1390406281,
+      "fetched_at": "2026-12-13T16:21:29.137082023Z"
+    },
+    {
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1995",
+      "revision_id": 1390535064,
+      "fetched_at": "2026-12-13T16:21:30.134831872Z"
+    },
+    {
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1996",
+      "revision_id": 1390406309,
+      "fetched_at": "2026-12-13T16:21:31.142349688Z"
+    },
+    {
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1997",
+      "revision_id": 1390406326,
+      "fetched_at": "2026-12-13T16:21:32.169160065Z"
+    },
+    {
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1998",
+      "revision_id": 1390406355,
+      "fetched_at": "2026-12-13T16:21:33.143085519Z"
+    },
+    {
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1999",
+      "revision_id": 1390406375,
+      "fetched_at": "2026-12-13T16:21:34.114814423Z"
+    },
+    {
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2000",
+      "revision_id": 1391219391,
+      "fetched_at": "2026-12-13T16:21:35.113944228Z"
+    },
+    {
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2001",
+      "revision_id": 1390406413,
+      "fetched_at": "2026-12-13T16:21:36.11158506Z"
+    },
+    {
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2002",
+      "revision_id": 1390406431,
+      "fetched_at": "2026-12-13T16:21:37.11181091Z"
+    },
+    {
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2003",
+      "revision_id": 1390406446,
+      "fetched_at": "2026-12-13T16:21:38.113179705Z"
+    },
+    {
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2004",
+      "revision_id": 1390406466,
+      "fetched_at": "2026-12-13T16:21:39.375366484Z"
+    },
+    {
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2005",
+      "revision_id": 1390779143,
+      "fetched_at": "2026-12-13T16:21:40.114140055Z"
+    },
+    {
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2006",
+      "revision_id": 1390406501,
+      "fetched_at": "2026-12-13T16:21:41.116278285Z"
+    },
+    {
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2007",
+      "revision_id": 1390406521,
+      "fetched_at": "2026-12-13T16:21:42.116085658Z"
+    },
+    {
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2008",
+      "revision_id": 1390702651,
+      "fetched_at": "2026-12-13T16:21:43.116587615Z"
+    },
+    {
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2009",
+      "revision_id": 1390406557,
+      "fetched_at": "2026-12-13T16:21:44.117355316Z"
+    },
+    {
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2010",
+      "revision_id": 1390535087,
+      "fetched_at": "2026-12-13T16:21:45.115625407Z"
+    },
+    {
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2011",
+      "revision_id": 1390535116,
+      "fetched_at": "2026-12-13T16:21:46.121675038Z"
+    },
+    {
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2012",
+      "revision_id": 1390406585,
+      "fetched_at": "2026-12-13T16:21:47.11634629Z"
+    },
+    {
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2013",
+      "revision_id": 1390406610,
+      "fetched_at": "2026-12-13T16:21:48.120201866Z"
+    },
+    {
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2014",
+      "revision_id": 1390406631,
+      "fetched_at": "2026-12-13T16:21:49.117067593Z"
+    },
+    {
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2015",
+      "revision_id": 1390406662,
+      "fetched_at": "2026-12-13T16:21:50.114719646Z"
+    },
+    {
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2016",
+      "revision_id": 1391035502,
+      "fetched_at": "2026-12-13T16:21:51.124458119Z"
+    },
+    {
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2017",
+      "revision_id": 1391035674,
+      "fetched_at": "2026-12-13T16:21:52.120961363Z"
+    },
+    {
+      "year": 2018,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2018",
+      "revision_id": 1390406720,
+      "fetched_at": "2026-12-13T16:21:53.116833218Z"
+    },
+    {
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2019",
+      "revision_id": 1390535153,
+      "fetched_at": "2026-12-13T16:21:54.219672337Z"
+    },
+    {
+      "year": 2020,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2020",
+      "revision_id": 1390535167,
+      "fetched_at": "2026-12-13T16:21:55.112646899Z"
+    },
+    {
+      "year": 2021,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2021",
+      "revision_id": 1390406776,
+      "fetched_at": "2026-12-13T16:21:56.117760629Z"
+    },
+    {
+      "year": 2022,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2022",
+      "revision_id": 1390406803,
+      "fetched_at": "2026-12-13T16:21:57.186361213Z"
+    },
+    {
+      "year": 2023,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2023",
+      "revision_id": 1390406827,
+      "fetched_at": "2026-12-13T16:21:58.183097105Z"
+    },
+    {
+      "year": 2024,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2024",
+      "revision_id": 1390428789,
+      "fetched_at": "2026-12-13T16:21:59.192628572Z"
+    },
+    {
+      "year": 2025,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2025",
+      "revision_id": 1390406856,
+      "fetched_at": "2026-12-13T16:22:00.119243975Z"
+    },
+    {
+      "year": 2026,
+      "url": "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2026",
+      "revision_id": 1390827611,
+      "fetched_at": "2026-12-13T16:22:01.120389969Z"
+    }
+  ],
+  "counts": {
+    "contests": 71,
+    "participants": 1837,
+    "results": 2218,
+    "votes": 55229
+  },
+  "issues": []
+}
