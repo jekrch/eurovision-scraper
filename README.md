@@ -1,6 +1,8 @@
 # Eurovision Scraper
 
+[![Release](https://img.shields.io/github/v/release/jekrch/eurovision-scraper?label=version&color=blue)](https://github.com/jekrch/eurovision-scraper/releases/latest)
 [![ci](https://github.com/jekrch/eurovision-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/jekrch/eurovision-scraper/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A command-line tool that collects Eurovision Song Contest data from English
 Wikipedia: every contest from 1956 to today, with its participants, the
@@ -13,8 +15,10 @@ the votes received according to the scoreboard. The current dataset
 
 ## Quick start
 
-Download the data directly from [`data/`](data/), or run the scraper yourself
-(Go 1.26 or later):
+Download the data directly from [`data/`](data/), or run the scraper yourself.
+Prebuilt binaries for Linux, macOS and Windows are attached to each
+[release](https://github.com/jekrch/eurovision-scraper/releases/latest), or
+install with Go 1.26 or later:
 
 ```sh
 go install github.com/jekrch/eurovision-scraper/cmd/eurovision-scraper@latest
@@ -214,6 +218,21 @@ make data        # fetch current articles into the cache
 make fixtures    # rebuild internal/parser/testdata from the cache
 make test        # if the golden summary changed on purpose: make golden
 ```
+
+### Releasing
+
+Versions are semver tags (`v1.0.0`), which `go install ...@v1.0.0` needs.
+Tag the commit, then publish a release with notes:
+
+```sh
+git tag v1.1.0 && git push origin v1.1.0
+gh release create v1.1.0 --title v1.1.0 --notes-file notes.md
+```
+
+Publishing the release runs [`release.yml`](.github/workflows/release.yml),
+which tests the tagged commit, builds binaries for each platform with the
+version embedded, and attaches them with a `checksums.txt`. The version badge
+follows the latest release on its own.
 
 ### Layout
 

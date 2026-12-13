@@ -1,7 +1,7 @@
 {
   "generator": "eurovision-scraper",
-  "version": "dev",
-  "generated_at": "2026-12-13T16:30:04Z",
+  "version": "v1.0.0",
+  "generated_at": "2026-12-13T16:57:10Z",
   "source": "English Wikipedia, https://en.wikipedia.org/",
   "license": "Text and data derived from Wikipedia are available under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
   "pages": [
